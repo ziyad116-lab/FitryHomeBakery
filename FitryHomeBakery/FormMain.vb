@@ -27,6 +27,8 @@ Public Class FormMain
     Private pnlBeranda As Panel
     Private halamanAktif As UserControl
     Private daftarTombol As List(Of Button)
+    Private subPesananTerbuka As Boolean = False
+    Private ReadOnly warnaSubMenu As Color = Color.FromArgb(58, 40, 34)
 
     ' Nama berbeda dari FormMain_Load lama, jadi tidak bentrok
     Private Sub SiapkanNavigasi(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -67,6 +69,7 @@ Public Class FormMain
         RapikanBeranda(Nothing, EventArgs.Empty)
 
         TampilkanHalaman(Nothing, "Beranda", btnBeranda)
+        AturPosisiMenu()
     End Sub
 
     Private Sub RapikanBeranda(sender As Object, e As EventArgs)
@@ -108,6 +111,12 @@ Public Class FormMain
 
         For Each b In daftarTombol
             b.BackColor = If(b Is tombol, warnaAktif, warnaNormal)
+        Next
+
+        For Each b In daftarTombol
+            Dim isSub As Boolean = (b Is btnTambahPesanan OrElse b Is btnDataPesanan OrElse b Is btnCustomPesanan)
+            Dim dasar As Color = If(isSub, warnaSubMenu, warnaNormal)
+            b.BackColor = If(b Is tombol, warnaAktif, dasar)
         Next
 
         pnlContent.ResumeLayout()
@@ -327,5 +336,32 @@ Public Class FormMain
 
     Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) Handles pnlHeader.Paint
 
+    End Sub
+
+    Private Sub btnMenuPesanan_Click(sender As Object, e As EventArgs) Handles btnMenuPesanan.Click
+        subPesananTerbuka = Not subPesananTerbuka
+        AturPosisiMenu()
+    End Sub
+
+    Private Sub AturPosisiMenu()
+        Dim jarak As Integer = btnBeranda.Height + CInt(btnBeranda.Height * 0.13)
+        Dim y As Integer = btnMenuPesanan.Top + jarak
+
+        btnMenuPesanan.Text = If(subPesananTerbuka, "Pesanan   ▲", "Pesanan   ▼")
+
+        For Each subBtn As Button In New Button() {btnTambahPesanan, btnDataPesanan, btnCustomPesanan}
+            subBtn.Visible = subPesananTerbuka
+            If subPesananTerbuka Then
+                subBtn.Top = y
+                y += subBtn.Height + 4
+            End If
+        Next
+
+        If subPesananTerbuka Then y += 4
+
+        For Each menuBawah As Button In New Button() {btnManajemenProduk, btnPembayaran, btnPengaturan}
+            menuBawah.Top = y
+            y += jarak
+        Next
     End Sub
 End Class

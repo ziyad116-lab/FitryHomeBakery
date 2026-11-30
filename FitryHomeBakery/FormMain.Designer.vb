@@ -25,23 +25,24 @@ Partial Class FormMain
         Dim lblDeskripsiPesananMendatang As Label
         Dim lblDeskripsiRingkasanPenjualan As Label
         Dim lblDeskripsiProdukTerlaris As Label
-        Dim DataGridViewCellStyle17 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle18 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle22 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle19 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle20 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle21 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle23 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle24 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle32 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle25 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle26 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle27 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle28 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle29 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle30 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DataGridViewCellStyle31 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle1 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle2 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle6 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle3 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle4 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle5 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle7 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle8 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle16 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle9 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle10 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle11 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle12 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle13 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle14 As DataGridViewCellStyle = New DataGridViewCellStyle()
+        Dim DataGridViewCellStyle15 As DataGridViewCellStyle = New DataGridViewCellStyle()
         pnlSidebar = New Panel()
+        btnMenuPesanan = New Button()
         btnPengaturan = New Button()
         btnPembayaran = New Button()
         btnManajemenProduk = New Button()
@@ -167,6 +168,7 @@ Partial Class FormMain
         ' pnlSidebar
         ' 
         pnlSidebar.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        pnlSidebar.Controls.Add(btnMenuPesanan)
         pnlSidebar.Controls.Add(btnPengaturan)
         pnlSidebar.Controls.Add(btnPembayaran)
         pnlSidebar.Controls.Add(btnManajemenProduk)
@@ -182,6 +184,23 @@ Partial Class FormMain
         pnlSidebar.Size = New Size(240, 682)
         pnlSidebar.TabIndex = 0
         ' 
+        ' btnMenuPesanan
+        ' 
+        btnMenuPesanan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnMenuPesanan.Cursor = Cursors.Hand
+        btnMenuPesanan.FlatAppearance.BorderSize = 0
+        btnMenuPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnMenuPesanan.FlatStyle = FlatStyle.Flat
+        btnMenuPesanan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnMenuPesanan.ForeColor = Color.White
+        btnMenuPesanan.Location = New Point(16, 121)
+        btnMenuPesanan.Name = "btnMenuPesanan"
+        btnMenuPesanan.Size = New Size(210, 45)
+        btnMenuPesanan.TabIndex = 8
+        btnMenuPesanan.Text = "Pesanan   ▼"
+        btnMenuPesanan.TextAlign = ContentAlignment.MiddleLeft
+        btnMenuPesanan.UseVisualStyleBackColor = False
+        ' 
         ' btnPengaturan
         ' 
         btnPengaturan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
@@ -191,7 +210,7 @@ Partial Class FormMain
         btnPengaturan.FlatStyle = FlatStyle.Flat
         btnPengaturan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnPengaturan.ForeColor = Color.White
-        btnPengaturan.Location = New Point(16, 376)
+        btnPengaturan.Location = New Point(16, 274)
         btnPengaturan.Name = "btnPengaturan"
         btnPengaturan.Size = New Size(210, 45)
         btnPengaturan.TabIndex = 7
@@ -208,7 +227,7 @@ Partial Class FormMain
         btnPembayaran.FlatStyle = FlatStyle.Flat
         btnPembayaran.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnPembayaran.ForeColor = Color.White
-        btnPembayaran.Location = New Point(16, 325)
+        btnPembayaran.Location = New Point(16, 223)
         btnPembayaran.Name = "btnPembayaran"
         btnPembayaran.Size = New Size(210, 45)
         btnPembayaran.TabIndex = 6
@@ -225,7 +244,7 @@ Partial Class FormMain
         btnManajemenProduk.FlatStyle = FlatStyle.Flat
         btnManajemenProduk.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnManajemenProduk.ForeColor = Color.White
-        btnManajemenProduk.Location = New Point(16, 274)
+        btnManajemenProduk.Location = New Point(16, 172)
         btnManajemenProduk.Name = "btnManajemenProduk"
         btnManajemenProduk.Size = New Size(210, 45)
         btnManajemenProduk.TabIndex = 5
@@ -235,7 +254,7 @@ Partial Class FormMain
         ' 
         ' btnCustomPesanan
         ' 
-        btnCustomPesanan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnCustomPesanan.BackColor = Color.FromArgb(CByte(58), CByte(40), CByte(34))
         btnCustomPesanan.Cursor = Cursors.Hand
         btnCustomPesanan.FlatAppearance.BorderSize = 0
         btnCustomPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
@@ -244,15 +263,17 @@ Partial Class FormMain
         btnCustomPesanan.ForeColor = Color.White
         btnCustomPesanan.Location = New Point(16, 223)
         btnCustomPesanan.Name = "btnCustomPesanan"
+        btnCustomPesanan.Padding = New Padding(20, 0, 0, 0)
         btnCustomPesanan.Size = New Size(210, 45)
         btnCustomPesanan.TabIndex = 4
         btnCustomPesanan.Text = "Custom Pesanan"
         btnCustomPesanan.TextAlign = ContentAlignment.MiddleLeft
         btnCustomPesanan.UseVisualStyleBackColor = False
+        btnCustomPesanan.Visible = False
         ' 
         ' btnDataPesanan
         ' 
-        btnDataPesanan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnDataPesanan.BackColor = Color.FromArgb(CByte(58), CByte(40), CByte(34))
         btnDataPesanan.Cursor = Cursors.Hand
         btnDataPesanan.FlatAppearance.BorderSize = 0
         btnDataPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
@@ -261,15 +282,17 @@ Partial Class FormMain
         btnDataPesanan.ForeColor = Color.White
         btnDataPesanan.Location = New Point(16, 172)
         btnDataPesanan.Name = "btnDataPesanan"
+        btnDataPesanan.Padding = New Padding(20, 0, 0, 0)
         btnDataPesanan.Size = New Size(210, 45)
         btnDataPesanan.TabIndex = 3
         btnDataPesanan.Text = "Data Pesanan"
         btnDataPesanan.TextAlign = ContentAlignment.MiddleLeft
         btnDataPesanan.UseVisualStyleBackColor = False
+        btnDataPesanan.Visible = False
         ' 
         ' btnTambahPesanan
         ' 
-        btnTambahPesanan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnTambahPesanan.BackColor = Color.FromArgb(CByte(58), CByte(40), CByte(34))
         btnTambahPesanan.Cursor = Cursors.Hand
         btnTambahPesanan.FlatAppearance.BorderSize = 0
         btnTambahPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
@@ -278,11 +301,13 @@ Partial Class FormMain
         btnTambahPesanan.ForeColor = Color.White
         btnTambahPesanan.Location = New Point(16, 121)
         btnTambahPesanan.Name = "btnTambahPesanan"
+        btnTambahPesanan.Padding = New Padding(20, 0, 0, 0)
         btnTambahPesanan.Size = New Size(210, 45)
         btnTambahPesanan.TabIndex = 2
         btnTambahPesanan.Text = "Tambah Pesanan"
         btnTambahPesanan.TextAlign = ContentAlignment.MiddleLeft
         btnTambahPesanan.UseVisualStyleBackColor = False
+        btnTambahPesanan.Visible = False
         ' 
         ' btnBeranda
         ' 
@@ -384,33 +409,33 @@ Partial Class FormMain
         ' 
         dgvProdukTerlaris.AllowUserToAddRows = False
         dgvProdukTerlaris.AllowUserToDeleteRows = False
-        DataGridViewCellStyle17.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        DataGridViewCellStyle17.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        DataGridViewCellStyle17.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        dgvProdukTerlaris.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle17
+        DataGridViewCellStyle1.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
+        DataGridViewCellStyle1.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle1.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        dgvProdukTerlaris.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
         dgvProdukTerlaris.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
         dgvProdukTerlaris.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         dgvProdukTerlaris.BackgroundColor = Color.White
         dgvProdukTerlaris.BorderStyle = BorderStyle.None
         dgvProdukTerlaris.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
-        DataGridViewCellStyle18.Alignment = DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle18.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle18.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        DataGridViewCellStyle18.ForeColor = Color.White
-        DataGridViewCellStyle18.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle18.SelectionForeColor = SystemColors.HighlightText
-        DataGridViewCellStyle18.WrapMode = DataGridViewTriState.False
-        dgvProdukTerlaris.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle18
+        DataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle2.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle2.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle2.ForeColor = Color.White
+        DataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText
+        DataGridViewCellStyle2.WrapMode = DataGridViewTriState.False
+        dgvProdukTerlaris.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
         dgvProdukTerlaris.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvProdukTerlaris.Columns.AddRange(New DataGridViewColumn() {No, NamaProduk, JumlahTerjual})
-        DataGridViewCellStyle22.Alignment = DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle22.BackColor = Color.White
-        DataGridViewCellStyle22.Font = New Font("Segoe UI", 10F)
-        DataGridViewCellStyle22.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle22.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        DataGridViewCellStyle22.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle22.WrapMode = DataGridViewTriState.True
-        dgvProdukTerlaris.DefaultCellStyle = DataGridViewCellStyle22
+        DataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle6.BackColor = Color.White
+        DataGridViewCellStyle6.Font = New Font("Segoe UI", 10F)
+        DataGridViewCellStyle6.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
+        DataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle6.WrapMode = DataGridViewTriState.True
+        dgvProdukTerlaris.DefaultCellStyle = DataGridViewCellStyle6
         dgvProdukTerlaris.EnableHeadersVisualStyles = False
         dgvProdukTerlaris.GridColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
         dgvProdukTerlaris.Location = New Point(15, 72)
@@ -427,8 +452,8 @@ Partial Class FormMain
         ' No
         ' 
         No.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle19.Alignment = DataGridViewContentAlignment.MiddleCenter
-        No.DefaultCellStyle = DataGridViewCellStyle19
+        DataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleCenter
+        No.DefaultCellStyle = DataGridViewCellStyle3
         No.HeaderText = "No."
         No.MinimumWidth = 8
         No.Name = "No"
@@ -438,8 +463,8 @@ Partial Class FormMain
         ' NamaProduk
         ' 
         NamaProduk.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle20.Alignment = DataGridViewContentAlignment.MiddleLeft
-        NamaProduk.DefaultCellStyle = DataGridViewCellStyle20
+        DataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft
+        NamaProduk.DefaultCellStyle = DataGridViewCellStyle4
         NamaProduk.HeaderText = "Nama Produk"
         NamaProduk.MinimumWidth = 8
         NamaProduk.Name = "NamaProduk"
@@ -449,8 +474,8 @@ Partial Class FormMain
         ' JumlahTerjual
         ' 
         JumlahTerjual.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle21.Alignment = DataGridViewContentAlignment.MiddleCenter
-        JumlahTerjual.DefaultCellStyle = DataGridViewCellStyle21
+        DataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleCenter
+        JumlahTerjual.DefaultCellStyle = DataGridViewCellStyle5
         JumlahTerjual.HeaderText = "Jumlah Terjual"
         JumlahTerjual.MinimumWidth = 8
         JumlahTerjual.Name = "JumlahTerjual"
@@ -657,33 +682,33 @@ Partial Class FormMain
         ' 
         dgvPesananMendatang.AllowUserToAddRows = False
         dgvPesananMendatang.AllowUserToDeleteRows = False
-        DataGridViewCellStyle23.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        DataGridViewCellStyle23.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        DataGridViewCellStyle23.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        dgvPesananMendatang.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle23
+        DataGridViewCellStyle7.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
+        DataGridViewCellStyle7.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle7.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        dgvPesananMendatang.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle7
         dgvPesananMendatang.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
         dgvPesananMendatang.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
         dgvPesananMendatang.BackgroundColor = Color.White
         dgvPesananMendatang.BorderStyle = BorderStyle.None
         dgvPesananMendatang.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
-        DataGridViewCellStyle24.Alignment = DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle24.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle24.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        DataGridViewCellStyle24.ForeColor = Color.White
-        DataGridViewCellStyle24.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle24.SelectionForeColor = SystemColors.HighlightText
-        DataGridViewCellStyle24.WrapMode = DataGridViewTriState.False
-        dgvPesananMendatang.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle24
+        DataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle8.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle8.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle8.ForeColor = Color.White
+        DataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle8.SelectionForeColor = SystemColors.HighlightText
+        DataGridViewCellStyle8.WrapMode = DataGridViewTriState.False
+        dgvPesananMendatang.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle8
         dgvPesananMendatang.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
         dgvPesananMendatang.Columns.AddRange(New DataGridViewColumn() {NoPesanan, NamaPelanggan, Produk, Jumlah, TanggalAmbil, JamAmbil, StatusPesanan})
-        DataGridViewCellStyle32.Alignment = DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle32.BackColor = Color.White
-        DataGridViewCellStyle32.Font = New Font("Segoe UI", 10F)
-        DataGridViewCellStyle32.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle32.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        DataGridViewCellStyle32.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle32.WrapMode = DataGridViewTriState.True
-        dgvPesananMendatang.DefaultCellStyle = DataGridViewCellStyle32
+        DataGridViewCellStyle16.Alignment = DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle16.BackColor = Color.White
+        DataGridViewCellStyle16.Font = New Font("Segoe UI", 10F)
+        DataGridViewCellStyle16.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle16.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
+        DataGridViewCellStyle16.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle16.WrapMode = DataGridViewTriState.True
+        dgvPesananMendatang.DefaultCellStyle = DataGridViewCellStyle16
         dgvPesananMendatang.EnableHeadersVisualStyles = False
         dgvPesananMendatang.GridColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
         dgvPesananMendatang.Location = New Point(15, 72)
@@ -700,8 +725,8 @@ Partial Class FormMain
         ' NoPesanan
         ' 
         NoPesanan.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle25.Alignment = DataGridViewContentAlignment.MiddleCenter
-        NoPesanan.DefaultCellStyle = DataGridViewCellStyle25
+        DataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleCenter
+        NoPesanan.DefaultCellStyle = DataGridViewCellStyle9
         NoPesanan.HeaderText = "No. Pesanan"
         NoPesanan.MinimumWidth = 8
         NoPesanan.Name = "NoPesanan"
@@ -711,8 +736,8 @@ Partial Class FormMain
         ' 
         NamaPelanggan.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
         NamaPelanggan.DataPropertyName = "nama_pelanggan"
-        DataGridViewCellStyle26.Alignment = DataGridViewContentAlignment.MiddleLeft
-        NamaPelanggan.DefaultCellStyle = DataGridViewCellStyle26
+        DataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft
+        NamaPelanggan.DefaultCellStyle = DataGridViewCellStyle10
         NamaPelanggan.HeaderText = "Nama Pelanggan"
         NamaPelanggan.MinimumWidth = 8
         NamaPelanggan.Name = "NamaPelanggan"
@@ -721,8 +746,8 @@ Partial Class FormMain
         ' Produk
         ' 
         Produk.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle27.Alignment = DataGridViewContentAlignment.MiddleLeft
-        Produk.DefaultCellStyle = DataGridViewCellStyle27
+        DataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleLeft
+        Produk.DefaultCellStyle = DataGridViewCellStyle11
         Produk.HeaderText = "Produk"
         Produk.MinimumWidth = 8
         Produk.Name = "Produk"
@@ -731,8 +756,8 @@ Partial Class FormMain
         ' Jumlah
         ' 
         Jumlah.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle28.Alignment = DataGridViewContentAlignment.MiddleCenter
-        Jumlah.DefaultCellStyle = DataGridViewCellStyle28
+        DataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleCenter
+        Jumlah.DefaultCellStyle = DataGridViewCellStyle12
         Jumlah.HeaderText = "Jumlah"
         Jumlah.MinimumWidth = 8
         Jumlah.Name = "Jumlah"
@@ -741,8 +766,8 @@ Partial Class FormMain
         ' TanggalAmbil
         ' 
         TanggalAmbil.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle29.Alignment = DataGridViewContentAlignment.MiddleCenter
-        TanggalAmbil.DefaultCellStyle = DataGridViewCellStyle29
+        DataGridViewCellStyle13.Alignment = DataGridViewContentAlignment.MiddleCenter
+        TanggalAmbil.DefaultCellStyle = DataGridViewCellStyle13
         TanggalAmbil.HeaderText = "Tanggal Pengambilan"
         TanggalAmbil.MinimumWidth = 8
         TanggalAmbil.Name = "TanggalAmbil"
@@ -751,8 +776,8 @@ Partial Class FormMain
         ' JamAmbil
         ' 
         JamAmbil.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle30.Alignment = DataGridViewContentAlignment.MiddleCenter
-        JamAmbil.DefaultCellStyle = DataGridViewCellStyle30
+        DataGridViewCellStyle14.Alignment = DataGridViewContentAlignment.MiddleCenter
+        JamAmbil.DefaultCellStyle = DataGridViewCellStyle14
         JamAmbil.HeaderText = "Jam Pengambilan"
         JamAmbil.MinimumWidth = 8
         JamAmbil.Name = "JamAmbil"
@@ -761,8 +786,8 @@ Partial Class FormMain
         ' StatusPesanan
         ' 
         StatusPesanan.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle31.Alignment = DataGridViewContentAlignment.MiddleCenter
-        StatusPesanan.DefaultCellStyle = DataGridViewCellStyle31
+        DataGridViewCellStyle15.Alignment = DataGridViewContentAlignment.MiddleCenter
+        StatusPesanan.DefaultCellStyle = DataGridViewCellStyle15
         StatusPesanan.HeaderText = "Status Pesanan"
         StatusPesanan.MinimumWidth = 8
         StatusPesanan.Name = "StatusPesanan"
@@ -1146,5 +1171,6 @@ Partial Class FormMain
     Friend WithEvents JumlahTerjual As DataGridViewTextBoxColumn
     Friend WithEvents lblBelumAdaProduk As Label
     Friend WithEvents pnlBannerBeranda As Panel
+    Friend WithEvents btnMenuPesanan As Button
 
 End Class
