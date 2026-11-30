@@ -67,17 +67,24 @@ Public Class UcTambahPesanan
         PasangKartu(Panel5, lblNamaPizzaMini, lblHargaPizzaMini, Label7, Button12, Button6)
 
         ' ===== 2. KERANJANG (Panel7) =====
-        ' isi tiruan dari Designer disembunyikan, diganti keranjang yang berisi pesanan sebenarnya
         For Each l In New Label() {Label9, Label10, Label11, Label12, Label13, Label14, Label15, Label16, Label17}
             l.Visible = False
         Next
 
-        Panel7.Padding = New Padding(0, 52, 0, 16)
+        Panel7.Padding = New Padding(0)
+
+        Label8.AutoSize = False
+        Label8.Dock = DockStyle.Top
+        Label8.Height = 52
+        Label8.BackColor = Color.White
+        Label8.TextAlign = ContentAlignment.MiddleCenter
+
         FlowLayoutPanel1.Dock = DockStyle.Bottom
+        FlowLayoutPanel1.Height = 46
         FlowLayoutPanel1.WrapContents = False
         AddHandler FlowLayoutPanel1.SizeChanged, AddressOf SesuaikanTotal
-        AddHandler Panel7.Resize,
-            Sub(s, ev) Label8.Left = (Panel7.ClientSize.Width - Label8.Width) \ 2
+
+        Dim warnaHeaderTabel As Color = Color.White
 
         Dim pnlIsi As New Panel With {.Dock = DockStyle.Fill, .BackColor = Color.White}
         flpKeranjang = New FlowLayoutPanel With {
@@ -86,16 +93,29 @@ Public Class UcTambahPesanan
             .WrapContents = False,
             .AutoScroll = True,
             .BackColor = Color.White,
-            .Padding = New Padding(12, 4, 12, 4)
+            .Padding = New Padding(12, 8, 12, 4)
         }
-        Dim pnlJudulKolom As New Panel With {.Dock = DockStyle.Top, .Height = 34, .BackColor = Tema.Krem, .Padding = New Padding(12, 0, 12, 0)}
+        Dim pnlJudulKolom As New Panel With {
+            .Dock = DockStyle.Top,
+            .Height = 36,
+            .BackColor = warnaHeaderTabel,
+            .Padding = New Padding(12, 0, 12, 0)
+        }
         Dim barisJudul As TableLayoutPanel = BuatBaris("Produk", "Qty", "Subtotal", True, 100)
         barisJudul.Dock = DockStyle.Fill
+        barisJudul.BackColor = warnaHeaderTabel
         pnlJudulKolom.Controls.Add(barisJudul)
+
         pnlIsi.Controls.Add(flpKeranjang)
         pnlIsi.Controls.Add(pnlJudulKolom)
+        flpKeranjang.BringToFront()
+
+        ' Urutan Z-Order agar Label8 & FlowLayoutPanel1 tidak ketutup pnlIsi
         Panel7.Controls.Add(pnlIsi)
-        pnlIsi.BringToFront()
+        Panel7.Controls.SetChildIndex(pnlIsi, 0)
+        Panel7.Controls.SetChildIndex(FlowLayoutPanel1, 1)
+        Panel7.Controls.SetChildIndex(Label8, 2)
+
         AddHandler flpKeranjang.SizeChanged, Sub(s, ev) PerbaruiKeranjang()
 
         ' ===== 3. KERANGKA 2 KOLOM =====
