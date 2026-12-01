@@ -43,9 +43,9 @@ Partial Class FormMain
         Dim DataGridViewCellStyle15 As DataGridViewCellStyle = New DataGridViewCellStyle()
         pnlSidebar = New Panel()
         btnMenuPesanan = New Button()
+        btnLaporan = New Button()
         btnPengaturan = New Button()
         btnPembayaran = New Button()
-        btnLaporan = New Button()
         btnManajemenProduk = New Button()
         btnCustomPesanan = New Button()
         btnDataPesanan = New Button()
@@ -132,7 +132,7 @@ Partial Class FormMain
         lblDeskripsiPesananMendatang.AutoSize = True
         lblDeskripsiPesananMendatang.BackColor = Color.Transparent
         lblDeskripsiPesananMendatang.Dock = DockStyle.Top
-        lblDeskripsiPesananMendatang.Font = New Font("Segoe UI", 9F)
+        lblDeskripsiPesananMendatang.Font = New Font("Segoe UI", 9.0F)
         lblDeskripsiPesananMendatang.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
         lblDeskripsiPesananMendatang.Location = New Point(15, 47)
         lblDeskripsiPesananMendatang.Name = "lblDeskripsiPesananMendatang"
@@ -145,7 +145,7 @@ Partial Class FormMain
         lblDeskripsiRingkasanPenjualan.AutoSize = True
         lblDeskripsiRingkasanPenjualan.BackColor = Color.Transparent
         lblDeskripsiRingkasanPenjualan.Dock = DockStyle.Top
-        lblDeskripsiRingkasanPenjualan.Font = New Font("Segoe UI", 9F)
+        lblDeskripsiRingkasanPenjualan.Font = New Font("Segoe UI", 9.0F)
         lblDeskripsiRingkasanPenjualan.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
         lblDeskripsiRingkasanPenjualan.Location = New Point(15, 47)
         lblDeskripsiRingkasanPenjualan.Name = "lblDeskripsiRingkasanPenjualan"
@@ -158,7 +158,7 @@ Partial Class FormMain
         lblDeskripsiProdukTerlaris.AutoSize = True
         lblDeskripsiProdukTerlaris.BackColor = Color.Transparent
         lblDeskripsiProdukTerlaris.Dock = DockStyle.Top
-        lblDeskripsiProdukTerlaris.Font = New Font("Segoe UI", 9F)
+        lblDeskripsiProdukTerlaris.Font = New Font("Segoe UI", 9.0F)
         lblDeskripsiProdukTerlaris.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
         lblDeskripsiProdukTerlaris.Location = New Point(15, 47)
         lblDeskripsiProdukTerlaris.Name = "lblDeskripsiProdukTerlaris"
@@ -186,6 +186,23 @@ Partial Class FormMain
         pnlSidebar.Size = New Size(240, 682)
         pnlSidebar.TabIndex = 0
         ' 
+        ' btnMenuPesanan
+        ' 
+        btnMenuPesanan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnMenuPesanan.Cursor = Cursors.Hand
+        btnMenuPesanan.FlatAppearance.BorderSize = 0
+        btnMenuPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnMenuPesanan.FlatStyle = FlatStyle.Flat
+        btnMenuPesanan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnMenuPesanan.ForeColor = Color.White
+        btnMenuPesanan.Location = New Point(16, 121)
+        btnMenuPesanan.Name = "btnMenuPesanan"
+        btnMenuPesanan.Size = New Size(210, 45)
+        btnMenuPesanan.TabIndex = 8
+        btnMenuPesanan.Text = "Pesanan   ▼"
+        btnMenuPesanan.TextAlign = ContentAlignment.MiddleLeft
+        btnMenuPesanan.UseVisualStyleBackColor = False
+        ' 
         ' btnLaporan
         ' 
         btnLaporan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
@@ -202,23 +219,6 @@ Partial Class FormMain
         btnLaporan.Text = "Laporan"
         btnLaporan.TextAlign = ContentAlignment.MiddleLeft
         btnLaporan.UseVisualStyleBackColor = False
-        ' 
-        ' btnMenuPesanan
-        ' 
-        btnMenuPesanan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnMenuPesanan.Cursor = Cursors.Hand
-        btnMenuPesanan.FlatAppearance.BorderSize = 0
-        btnMenuPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
-        btnMenuPesanan.FlatStyle = FlatStyle.Flat
-        btnMenuPesanan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnMenuPesanan.ForeColor = Color.White
-        btnMenuPesanan.Location = New Point(16, 121)
-        btnMenuPesanan.Name = "btnMenuPesanan"
-        btnMenuPesanan.Size = New Size(210, 45)
-        btnMenuPesanan.TabIndex = 8
-        btnMenuPesanan.Text = "Pesanan   ▼"
-        btnMenuPesanan.TextAlign = ContentAlignment.MiddleLeft
-        btnMenuPesanan.UseVisualStyleBackColor = False
         ' 
         ' btnPengaturan
         ' 
