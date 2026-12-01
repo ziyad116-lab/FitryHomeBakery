@@ -44,9 +44,8 @@ Partial Class FormMain
         pnlSidebar = New Panel()
         btnMenuPesanan = New Button()
         btnLaporan = New Button()
-        btnPengaturan = New Button()
         btnPembayaran = New Button()
-        btnManajemenProduk = New Button()
+        btnDataProduk = New Button()
         btnCustomPesanan = New Button()
         btnDataPesanan = New Button()
         btnTambahPesanan = New Button()
@@ -133,7 +132,7 @@ Partial Class FormMain
         lblDeskripsiPesananMendatang.BackColor = Color.Transparent
         lblDeskripsiPesananMendatang.Dock = DockStyle.Top
         lblDeskripsiPesananMendatang.Font = New Font("Segoe UI", 9.0F)
-        lblDeskripsiPesananMendatang.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblDeskripsiPesananMendatang.ForeColor = Color.FromArgb(117, 107, 101)
         lblDeskripsiPesananMendatang.Location = New Point(15, 47)
         lblDeskripsiPesananMendatang.Name = "lblDeskripsiPesananMendatang"
         lblDeskripsiPesananMendatang.Size = New Size(510, 25)
@@ -146,7 +145,7 @@ Partial Class FormMain
         lblDeskripsiRingkasanPenjualan.BackColor = Color.Transparent
         lblDeskripsiRingkasanPenjualan.Dock = DockStyle.Top
         lblDeskripsiRingkasanPenjualan.Font = New Font("Segoe UI", 9.0F)
-        lblDeskripsiRingkasanPenjualan.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblDeskripsiRingkasanPenjualan.ForeColor = Color.FromArgb(117, 107, 101)
         lblDeskripsiRingkasanPenjualan.Location = New Point(15, 47)
         lblDeskripsiRingkasanPenjualan.Name = "lblDeskripsiRingkasanPenjualan"
         lblDeskripsiRingkasanPenjualan.Size = New Size(337, 25)
@@ -159,7 +158,7 @@ Partial Class FormMain
         lblDeskripsiProdukTerlaris.BackColor = Color.Transparent
         lblDeskripsiProdukTerlaris.Dock = DockStyle.Top
         lblDeskripsiProdukTerlaris.Font = New Font("Segoe UI", 9.0F)
-        lblDeskripsiProdukTerlaris.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblDeskripsiProdukTerlaris.ForeColor = Color.FromArgb(117, 107, 101)
         lblDeskripsiProdukTerlaris.Location = New Point(15, 47)
         lblDeskripsiProdukTerlaris.Name = "lblDeskripsiProdukTerlaris"
         lblDeskripsiProdukTerlaris.Size = New Size(405, 25)
@@ -168,12 +167,11 @@ Partial Class FormMain
         ' 
         ' pnlSidebar
         ' 
-        pnlSidebar.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        pnlSidebar.BackColor = Color.FromArgb(73, 51, 43)
         pnlSidebar.Controls.Add(btnMenuPesanan)
         pnlSidebar.Controls.Add(btnLaporan)
-        pnlSidebar.Controls.Add(btnPengaturan)
         pnlSidebar.Controls.Add(btnPembayaran)
-        pnlSidebar.Controls.Add(btnManajemenProduk)
+        pnlSidebar.Controls.Add(btnDataProduk)
         pnlSidebar.Controls.Add(btnCustomPesanan)
         pnlSidebar.Controls.Add(btnDataPesanan)
         pnlSidebar.Controls.Add(btnTambahPesanan)
@@ -188,12 +186,12 @@ Partial Class FormMain
         ' 
         ' btnMenuPesanan
         ' 
-        btnMenuPesanan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnMenuPesanan.BackColor = Color.FromArgb(73, 51, 43)
         btnMenuPesanan.Cursor = Cursors.Hand
         btnMenuPesanan.FlatAppearance.BorderSize = 0
-        btnMenuPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnMenuPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
         btnMenuPesanan.FlatStyle = FlatStyle.Flat
-        btnMenuPesanan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnMenuPesanan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         btnMenuPesanan.ForeColor = Color.White
         btnMenuPesanan.Location = New Point(16, 121)
         btnMenuPesanan.Name = "btnMenuPesanan"
@@ -205,14 +203,14 @@ Partial Class FormMain
         ' 
         ' btnLaporan
         ' 
-        btnLaporan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnLaporan.BackColor = Color.FromArgb(73, 51, 43)
         btnLaporan.Cursor = Cursors.Hand
         btnLaporan.FlatAppearance.BorderSize = 0
-        btnLaporan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnLaporan.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
         btnLaporan.FlatStyle = FlatStyle.Flat
-        btnLaporan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnLaporan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         btnLaporan.ForeColor = Color.White
-        btnLaporan.Location = New Point(16, 325)
+        btnLaporan.Location = New Point(16, 275)
         btnLaporan.Name = "btnLaporan"
         btnLaporan.Size = New Size(210, 45)
         btnLaporan.TabIndex = 9
@@ -220,65 +218,48 @@ Partial Class FormMain
         btnLaporan.TextAlign = ContentAlignment.MiddleLeft
         btnLaporan.UseVisualStyleBackColor = False
         ' 
-        ' btnPengaturan
-        ' 
-        btnPengaturan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnPengaturan.Cursor = Cursors.Hand
-        btnPengaturan.FlatAppearance.BorderSize = 0
-        btnPengaturan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
-        btnPengaturan.FlatStyle = FlatStyle.Flat
-        btnPengaturan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnPengaturan.ForeColor = Color.White
-        btnPengaturan.Location = New Point(16, 274)
-        btnPengaturan.Name = "btnPengaturan"
-        btnPengaturan.Size = New Size(210, 45)
-        btnPengaturan.TabIndex = 7
-        btnPengaturan.Text = "Pengaturan"
-        btnPengaturan.TextAlign = ContentAlignment.MiddleLeft
-        btnPengaturan.UseVisualStyleBackColor = False
-        ' 
         ' btnPembayaran
         ' 
-        btnPembayaran.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnPembayaran.BackColor = Color.FromArgb(73, 51, 43)
         btnPembayaran.Cursor = Cursors.Hand
         btnPembayaran.FlatAppearance.BorderSize = 0
-        btnPembayaran.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnPembayaran.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
         btnPembayaran.FlatStyle = FlatStyle.Flat
-        btnPembayaran.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnPembayaran.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         btnPembayaran.ForeColor = Color.White
         btnPembayaran.Location = New Point(16, 223)
         btnPembayaran.Name = "btnPembayaran"
         btnPembayaran.Size = New Size(210, 45)
         btnPembayaran.TabIndex = 6
-        btnPembayaran.Text = "Pembayaran"
+        btnPembayaran.Text = "Pelunasan"
         btnPembayaran.TextAlign = ContentAlignment.MiddleLeft
         btnPembayaran.UseVisualStyleBackColor = False
         ' 
-        ' btnManajemenProduk
+        ' btnDataProduk
         ' 
-        btnManajemenProduk.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnManajemenProduk.Cursor = Cursors.Hand
-        btnManajemenProduk.FlatAppearance.BorderSize = 0
-        btnManajemenProduk.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
-        btnManajemenProduk.FlatStyle = FlatStyle.Flat
-        btnManajemenProduk.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnManajemenProduk.ForeColor = Color.White
-        btnManajemenProduk.Location = New Point(16, 172)
-        btnManajemenProduk.Name = "btnManajemenProduk"
-        btnManajemenProduk.Size = New Size(210, 45)
-        btnManajemenProduk.TabIndex = 5
-        btnManajemenProduk.Text = "Manajemen Produk"
-        btnManajemenProduk.TextAlign = ContentAlignment.MiddleLeft
-        btnManajemenProduk.UseVisualStyleBackColor = False
+        btnDataProduk.BackColor = Color.FromArgb(73, 51, 43)
+        btnDataProduk.Cursor = Cursors.Hand
+        btnDataProduk.FlatAppearance.BorderSize = 0
+        btnDataProduk.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
+        btnDataProduk.FlatStyle = FlatStyle.Flat
+        btnDataProduk.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        btnDataProduk.ForeColor = Color.White
+        btnDataProduk.Location = New Point(16, 172)
+        btnDataProduk.Name = "btnDataProduk"
+        btnDataProduk.Size = New Size(210, 45)
+        btnDataProduk.TabIndex = 5
+        btnDataProduk.Text = "Data Produk"
+        btnDataProduk.TextAlign = ContentAlignment.MiddleLeft
+        btnDataProduk.UseVisualStyleBackColor = False
         ' 
         ' btnCustomPesanan
         ' 
-        btnCustomPesanan.BackColor = Color.FromArgb(CByte(58), CByte(40), CByte(34))
+        btnCustomPesanan.BackColor = Color.FromArgb(58, 40, 34)
         btnCustomPesanan.Cursor = Cursors.Hand
         btnCustomPesanan.FlatAppearance.BorderSize = 0
-        btnCustomPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnCustomPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
         btnCustomPesanan.FlatStyle = FlatStyle.Flat
-        btnCustomPesanan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnCustomPesanan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         btnCustomPesanan.ForeColor = Color.White
         btnCustomPesanan.Location = New Point(16, 223)
         btnCustomPesanan.Name = "btnCustomPesanan"
@@ -292,12 +273,12 @@ Partial Class FormMain
         ' 
         ' btnDataPesanan
         ' 
-        btnDataPesanan.BackColor = Color.FromArgb(CByte(58), CByte(40), CByte(34))
+        btnDataPesanan.BackColor = Color.FromArgb(58, 40, 34)
         btnDataPesanan.Cursor = Cursors.Hand
         btnDataPesanan.FlatAppearance.BorderSize = 0
-        btnDataPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnDataPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
         btnDataPesanan.FlatStyle = FlatStyle.Flat
-        btnDataPesanan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnDataPesanan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         btnDataPesanan.ForeColor = Color.White
         btnDataPesanan.Location = New Point(16, 172)
         btnDataPesanan.Name = "btnDataPesanan"
@@ -311,12 +292,12 @@ Partial Class FormMain
         ' 
         ' btnTambahPesanan
         ' 
-        btnTambahPesanan.BackColor = Color.FromArgb(CByte(58), CByte(40), CByte(34))
+        btnTambahPesanan.BackColor = Color.FromArgb(58, 40, 34)
         btnTambahPesanan.Cursor = Cursors.Hand
         btnTambahPesanan.FlatAppearance.BorderSize = 0
-        btnTambahPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnTambahPesanan.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
         btnTambahPesanan.FlatStyle = FlatStyle.Flat
-        btnTambahPesanan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnTambahPesanan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         btnTambahPesanan.ForeColor = Color.White
         btnTambahPesanan.Location = New Point(16, 121)
         btnTambahPesanan.Name = "btnTambahPesanan"
@@ -330,12 +311,12 @@ Partial Class FormMain
         ' 
         ' btnBeranda
         ' 
-        btnBeranda.BackColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        btnBeranda.BackColor = Color.FromArgb(121, 85, 72)
         btnBeranda.Cursor = Cursors.Hand
         btnBeranda.FlatAppearance.BorderSize = 0
-        btnBeranda.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnBeranda.FlatAppearance.MouseOverBackColor = Color.FromArgb(96, 68, 58)
         btnBeranda.FlatStyle = FlatStyle.Flat
-        btnBeranda.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnBeranda.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         btnBeranda.ForeColor = Color.White
         btnBeranda.Location = New Point(16, 70)
         btnBeranda.Name = "btnBeranda"
@@ -350,7 +331,7 @@ Partial Class FormMain
         lblNamaUsaha.AutoSize = True
         lblNamaUsaha.Cursor = Cursors.Hand
         lblNamaUsaha.FlatStyle = FlatStyle.Flat
-        lblNamaUsaha.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblNamaUsaha.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         lblNamaUsaha.ForeColor = Color.White
         lblNamaUsaha.Location = New Point(16, 23)
         lblNamaUsaha.Name = "lblNamaUsaha"
@@ -361,7 +342,7 @@ Partial Class FormMain
         ' 
         ' pnlHeader
         ' 
-        pnlHeader.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        pnlHeader.BackColor = Color.FromArgb(73, 51, 43)
         pnlHeader.Controls.Add(lblJudulHalaman)
         pnlHeader.Dock = DockStyle.Top
         pnlHeader.Location = New Point(240, 0)
@@ -372,7 +353,7 @@ Partial Class FormMain
         ' lblJudulHalaman
         ' 
         lblJudulHalaman.AutoSize = True
-        lblJudulHalaman.Font = New Font("Segoe UI", 16F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblJudulHalaman.Font = New Font("Segoe UI", 16.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         lblJudulHalaman.ForeColor = Color.White
         lblJudulHalaman.Location = New Point(16, 13)
         lblJudulHalaman.Name = "lblJudulHalaman"
@@ -384,7 +365,7 @@ Partial Class FormMain
         ' 
         pnlContent.AutoScroll = True
         pnlContent.AutoScrollMargin = New Size(0, 24)
-        pnlContent.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
+        pnlContent.BackColor = Color.FromArgb(248, 244, 238)
         pnlContent.Controls.Add(pnlProdukTerlaris)
         pnlContent.Controls.Add(pnlRingkasanPenjualan)
         pnlContent.Controls.Add(pnlPesananMendatang)
@@ -416,7 +397,7 @@ Partial Class FormMain
         ' 
         lblBelumAdaProduk.Anchor = AnchorStyles.Top
         lblBelumAdaProduk.BackColor = Color.Transparent
-        lblBelumAdaProduk.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblBelumAdaProduk.ForeColor = Color.FromArgb(117, 107, 101)
         lblBelumAdaProduk.Location = New Point(171, 130)
         lblBelumAdaProduk.Name = "lblBelumAdaProduk"
         lblBelumAdaProduk.Size = New Size(425, 38)
@@ -428,9 +409,9 @@ Partial Class FormMain
         ' 
         dgvProdukTerlaris.AllowUserToAddRows = False
         dgvProdukTerlaris.AllowUserToDeleteRows = False
-        DataGridViewCellStyle1.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        DataGridViewCellStyle1.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        DataGridViewCellStyle1.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle1.BackColor = Color.FromArgb(248, 244, 238)
+        DataGridViewCellStyle1.Font = New Font("Segoe UI", 10.0F, FontStyle.Regular, GraphicsUnit.Point, 0)
+        DataGridViewCellStyle1.ForeColor = Color.FromArgb(73, 51, 43)
         dgvProdukTerlaris.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
         dgvProdukTerlaris.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
         dgvProdukTerlaris.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
@@ -438,10 +419,10 @@ Partial Class FormMain
         dgvProdukTerlaris.BorderStyle = BorderStyle.None
         dgvProdukTerlaris.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
         DataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle2.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle2.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle2.BackColor = Color.FromArgb(73, 51, 43)
+        DataGridViewCellStyle2.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         DataGridViewCellStyle2.ForeColor = Color.White
-        DataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(73, 51, 43)
         DataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText
         DataGridViewCellStyle2.WrapMode = DataGridViewTriState.False
         dgvProdukTerlaris.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
@@ -449,14 +430,14 @@ Partial Class FormMain
         dgvProdukTerlaris.Columns.AddRange(New DataGridViewColumn() {No, NamaProduk, JumlahTerjual})
         DataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft
         DataGridViewCellStyle6.BackColor = Color.White
-        DataGridViewCellStyle6.Font = New Font("Segoe UI", 10F)
-        DataGridViewCellStyle6.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        DataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle6.Font = New Font("Segoe UI", 10.0F)
+        DataGridViewCellStyle6.ForeColor = Color.FromArgb(73, 51, 43)
+        DataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(233, 222, 211)
+        DataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(73, 51, 43)
         DataGridViewCellStyle6.WrapMode = DataGridViewTriState.True
         dgvProdukTerlaris.DefaultCellStyle = DataGridViewCellStyle6
         dgvProdukTerlaris.EnableHeadersVisualStyles = False
-        dgvProdukTerlaris.GridColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
+        dgvProdukTerlaris.GridColor = Color.FromArgb(233, 222, 211)
         dgvProdukTerlaris.Location = New Point(15, 72)
         dgvProdukTerlaris.MultiSelect = False
         dgvProdukTerlaris.Name = "dgvProdukTerlaris"
@@ -506,8 +487,8 @@ Partial Class FormMain
         lblJudulProdukTerlaris.AutoSize = True
         lblJudulProdukTerlaris.BackColor = Color.Transparent
         lblJudulProdukTerlaris.Dock = DockStyle.Top
-        lblJudulProdukTerlaris.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblJudulProdukTerlaris.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblJudulProdukTerlaris.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblJudulProdukTerlaris.ForeColor = Color.FromArgb(73, 51, 43)
         lblJudulProdukTerlaris.Location = New Point(15, 15)
         lblJudulProdukTerlaris.Name = "lblJudulProdukTerlaris"
         lblJudulProdukTerlaris.Size = New Size(187, 32)
@@ -535,7 +516,7 @@ Partial Class FormMain
         ' pnlGrafikPenjualan
         ' 
         pnlGrafikPenjualan.Anchor = AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
-        pnlGrafikPenjualan.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
+        pnlGrafikPenjualan.BackColor = Color.FromArgb(248, 244, 238)
         pnlGrafikPenjualan.Controls.Add(lblKeteranganGrafik)
         pnlGrafikPenjualan.Controls.Add(pnlBatangPenjualan4)
         pnlGrafikPenjualan.Controls.Add(pnlBatangPenjualan3)
@@ -551,8 +532,8 @@ Partial Class FormMain
         ' 
         lblKeteranganGrafik.AutoSize = True
         lblKeteranganGrafik.BackColor = Color.Transparent
-        lblKeteranganGrafik.Font = New Font("Segoe UI", 9F)
-        lblKeteranganGrafik.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblKeteranganGrafik.Font = New Font("Segoe UI", 9.0F)
+        lblKeteranganGrafik.ForeColor = Color.FromArgb(117, 107, 101)
         lblKeteranganGrafik.Location = New Point(15, 44)
         lblKeteranganGrafik.Name = "lblKeteranganGrafik"
         lblKeteranganGrafik.Size = New Size(340, 25)
@@ -562,7 +543,7 @@ Partial Class FormMain
         ' pnlBatangPenjualan4
         ' 
         pnlBatangPenjualan4.Anchor = AnchorStyles.Bottom
-        pnlBatangPenjualan4.BackColor = Color.FromArgb(CByte(184), CByte(111), CByte(82))
+        pnlBatangPenjualan4.BackColor = Color.FromArgb(184, 111, 82)
         pnlBatangPenjualan4.Location = New Point(552, 138)
         pnlBatangPenjualan4.Name = "pnlBatangPenjualan4"
         pnlBatangPenjualan4.Size = New Size(35, 113)
@@ -571,7 +552,7 @@ Partial Class FormMain
         ' pnlBatangPenjualan3
         ' 
         pnlBatangPenjualan3.Anchor = AnchorStyles.Bottom
-        pnlBatangPenjualan3.BackColor = Color.FromArgb(CByte(184), CByte(111), CByte(82))
+        pnlBatangPenjualan3.BackColor = Color.FromArgb(184, 111, 82)
         pnlBatangPenjualan3.Location = New Point(408, 215)
         pnlBatangPenjualan3.Name = "pnlBatangPenjualan3"
         pnlBatangPenjualan3.Size = New Size(35, 36)
@@ -580,7 +561,7 @@ Partial Class FormMain
         ' pnlBatangPenjualan2
         ' 
         pnlBatangPenjualan2.Anchor = AnchorStyles.Bottom
-        pnlBatangPenjualan2.BackColor = Color.FromArgb(CByte(184), CByte(111), CByte(82))
+        pnlBatangPenjualan2.BackColor = Color.FromArgb(184, 111, 82)
         pnlBatangPenjualan2.Location = New Point(280, 154)
         pnlBatangPenjualan2.Name = "pnlBatangPenjualan2"
         pnlBatangPenjualan2.Size = New Size(35, 97)
@@ -589,7 +570,7 @@ Partial Class FormMain
         ' pnlBatangPenjualan1
         ' 
         pnlBatangPenjualan1.Anchor = AnchorStyles.Bottom
-        pnlBatangPenjualan1.BackColor = Color.FromArgb(CByte(184), CByte(111), CByte(82))
+        pnlBatangPenjualan1.BackColor = Color.FromArgb(184, 111, 82)
         pnlBatangPenjualan1.Location = New Point(136, 186)
         pnlBatangPenjualan1.Name = "pnlBatangPenjualan1"
         pnlBatangPenjualan1.Size = New Size(35, 65)
@@ -599,8 +580,8 @@ Partial Class FormMain
         ' 
         lblJudulGrafikPenjualan.AutoSize = True
         lblJudulGrafikPenjualan.BackColor = Color.Transparent
-        lblJudulGrafikPenjualan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblJudulGrafikPenjualan.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblJudulGrafikPenjualan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblJudulGrafikPenjualan.ForeColor = Color.FromArgb(73, 51, 43)
         lblJudulGrafikPenjualan.Location = New Point(15, 12)
         lblJudulGrafikPenjualan.Name = "lblJudulGrafikPenjualan"
         lblJudulGrafikPenjualan.Size = New Size(168, 28)
@@ -612,8 +593,8 @@ Partial Class FormMain
         cmbPeriodePenjualan.Anchor = AnchorStyles.Top Or AnchorStyles.Right
         cmbPeriodePenjualan.BackColor = Color.White
         cmbPeriodePenjualan.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbPeriodePenjualan.Font = New Font("Segoe UI", 9F)
-        cmbPeriodePenjualan.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        cmbPeriodePenjualan.Font = New Font("Segoe UI", 9.0F)
+        cmbPeriodePenjualan.ForeColor = Color.FromArgb(73, 51, 43)
         cmbPeriodePenjualan.FormattingEnabled = True
         cmbPeriodePenjualan.Items.AddRange(New Object() {"Hari Ini", "Minggu Ini", "Bulan Ini", "Bulan Lalu", "Tahun Ini"})
         cmbPeriodePenjualan.Location = New Point(603, 18)
@@ -625,8 +606,8 @@ Partial Class FormMain
         ' 
         lblPeriodePenjualan.AutoSize = True
         lblPeriodePenjualan.BackColor = Color.Transparent
-        lblPeriodePenjualan.Font = New Font("Segoe UI", 9F)
-        lblPeriodePenjualan.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblPeriodePenjualan.Font = New Font("Segoe UI", 9.0F)
+        lblPeriodePenjualan.ForeColor = Color.FromArgb(117, 107, 101)
         lblPeriodePenjualan.Location = New Point(15, 159)
         lblPeriodePenjualan.Name = "lblPeriodePenjualan"
         lblPeriodePenjualan.Size = New Size(247, 25)
@@ -637,8 +618,8 @@ Partial Class FormMain
         ' 
         lblNominalPenjualan.AutoSize = True
         lblNominalPenjualan.BackColor = Color.Transparent
-        lblNominalPenjualan.Font = New Font("Segoe UI", 20F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblNominalPenjualan.ForeColor = Color.FromArgb(CByte(184), CByte(111), CByte(82))
+        lblNominalPenjualan.Font = New Font("Segoe UI", 20.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblNominalPenjualan.ForeColor = Color.FromArgb(184, 111, 82)
         lblNominalPenjualan.Location = New Point(15, 105)
         lblNominalPenjualan.Name = "lblNominalPenjualan"
         lblNominalPenjualan.Size = New Size(97, 54)
@@ -649,8 +630,8 @@ Partial Class FormMain
         ' 
         lblTotalPenjualan.AutoSize = True
         lblTotalPenjualan.BackColor = Color.Transparent
-        lblTotalPenjualan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblTotalPenjualan.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblTotalPenjualan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblTotalPenjualan.ForeColor = Color.FromArgb(73, 51, 43)
         lblTotalPenjualan.Location = New Point(15, 80)
         lblTotalPenjualan.Name = "lblTotalPenjualan"
         lblTotalPenjualan.Size = New Size(157, 28)
@@ -662,8 +643,8 @@ Partial Class FormMain
         lblJudulRingkasanPenjualan.AutoSize = True
         lblJudulRingkasanPenjualan.BackColor = Color.Transparent
         lblJudulRingkasanPenjualan.Dock = DockStyle.Top
-        lblJudulRingkasanPenjualan.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblJudulRingkasanPenjualan.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblJudulRingkasanPenjualan.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblJudulRingkasanPenjualan.ForeColor = Color.FromArgb(73, 51, 43)
         lblJudulRingkasanPenjualan.Location = New Point(15, 15)
         lblJudulRingkasanPenjualan.Name = "lblJudulRingkasanPenjualan"
         lblJudulRingkasanPenjualan.Size = New Size(251, 32)
@@ -689,7 +670,7 @@ Partial Class FormMain
         ' 
         lblBelumAdaPesanan.Anchor = AnchorStyles.Top
         lblBelumAdaPesanan.BackColor = Color.Transparent
-        lblBelumAdaPesanan.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblBelumAdaPesanan.ForeColor = Color.FromArgb(117, 107, 101)
         lblBelumAdaPesanan.Location = New Point(171, 130)
         lblBelumAdaPesanan.Name = "lblBelumAdaPesanan"
         lblBelumAdaPesanan.Size = New Size(425, 38)
@@ -701,9 +682,9 @@ Partial Class FormMain
         ' 
         dgvPesananMendatang.AllowUserToAddRows = False
         dgvPesananMendatang.AllowUserToDeleteRows = False
-        DataGridViewCellStyle7.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        DataGridViewCellStyle7.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        DataGridViewCellStyle7.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle7.BackColor = Color.FromArgb(248, 244, 238)
+        DataGridViewCellStyle7.Font = New Font("Segoe UI", 10.0F, FontStyle.Regular, GraphicsUnit.Point, 0)
+        DataGridViewCellStyle7.ForeColor = Color.FromArgb(73, 51, 43)
         dgvPesananMendatang.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle7
         dgvPesananMendatang.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
         dgvPesananMendatang.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
@@ -711,10 +692,10 @@ Partial Class FormMain
         dgvPesananMendatang.BorderStyle = BorderStyle.None
         dgvPesananMendatang.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
         DataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle8.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle8.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle8.BackColor = Color.FromArgb(73, 51, 43)
+        DataGridViewCellStyle8.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
         DataGridViewCellStyle8.ForeColor = Color.White
-        DataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(73, 51, 43)
         DataGridViewCellStyle8.SelectionForeColor = SystemColors.HighlightText
         DataGridViewCellStyle8.WrapMode = DataGridViewTriState.False
         dgvPesananMendatang.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle8
@@ -722,14 +703,14 @@ Partial Class FormMain
         dgvPesananMendatang.Columns.AddRange(New DataGridViewColumn() {NoPesanan, NamaPelanggan, Produk, Jumlah, TanggalAmbil, JamAmbil, StatusPesanan})
         DataGridViewCellStyle16.Alignment = DataGridViewContentAlignment.MiddleLeft
         DataGridViewCellStyle16.BackColor = Color.White
-        DataGridViewCellStyle16.Font = New Font("Segoe UI", 10F)
-        DataGridViewCellStyle16.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle16.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        DataGridViewCellStyle16.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        DataGridViewCellStyle16.Font = New Font("Segoe UI", 10.0F)
+        DataGridViewCellStyle16.ForeColor = Color.FromArgb(73, 51, 43)
+        DataGridViewCellStyle16.SelectionBackColor = Color.FromArgb(233, 222, 211)
+        DataGridViewCellStyle16.SelectionForeColor = Color.FromArgb(73, 51, 43)
         DataGridViewCellStyle16.WrapMode = DataGridViewTriState.True
         dgvPesananMendatang.DefaultCellStyle = DataGridViewCellStyle16
         dgvPesananMendatang.EnableHeadersVisualStyles = False
-        dgvPesananMendatang.GridColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
+        dgvPesananMendatang.GridColor = Color.FromArgb(233, 222, 211)
         dgvPesananMendatang.Location = New Point(15, 72)
         dgvPesananMendatang.MultiSelect = False
         dgvPesananMendatang.Name = "dgvPesananMendatang"
@@ -817,8 +798,8 @@ Partial Class FormMain
         lblJudulPesananMendatang.AutoSize = True
         lblJudulPesananMendatang.BackColor = Color.Transparent
         lblJudulPesananMendatang.Dock = DockStyle.Top
-        lblJudulPesananMendatang.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblJudulPesananMendatang.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblJudulPesananMendatang.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblJudulPesananMendatang.ForeColor = Color.FromArgb(73, 51, 43)
         lblJudulPesananMendatang.Location = New Point(15, 15)
         lblJudulPesananMendatang.Name = "lblJudulPesananMendatang"
         lblJudulPesananMendatang.Size = New Size(246, 32)
@@ -829,8 +810,8 @@ Partial Class FormMain
         ' tlpKartuRingkasan
         ' 
         tlpKartuRingkasan.ColumnCount = 2
-        tlpKartuRingkasan.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 50F))
-        tlpKartuRingkasan.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 50F))
+        tlpKartuRingkasan.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 50.0F))
+        tlpKartuRingkasan.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 50.0F))
         tlpKartuRingkasan.Controls.Add(pnlBelumLunas, 1, 1)
         tlpKartuRingkasan.Controls.Add(pnlBelumSelesai, 0, 1)
         tlpKartuRingkasan.Controls.Add(pnlPesananBesok, 1, 0)
@@ -840,8 +821,8 @@ Partial Class FormMain
         tlpKartuRingkasan.Name = "tlpKartuRingkasan"
         tlpKartuRingkasan.Padding = New Padding(24, 16, 24, 0)
         tlpKartuRingkasan.RowCount = 2
-        tlpKartuRingkasan.RowStyles.Add(New RowStyle(SizeType.Percent, 50F))
-        tlpKartuRingkasan.RowStyles.Add(New RowStyle(SizeType.Percent, 50F))
+        tlpKartuRingkasan.RowStyles.Add(New RowStyle(SizeType.Percent, 50.0F))
+        tlpKartuRingkasan.RowStyles.Add(New RowStyle(SizeType.Percent, 50.0F))
         tlpKartuRingkasan.Size = New Size(816, 286)
         tlpKartuRingkasan.TabIndex = 3
         ' 
@@ -862,8 +843,8 @@ Partial Class FormMain
         ' lblKeteranganBelumLunas
         ' 
         lblKeteranganBelumLunas.Dock = DockStyle.Bottom
-        lblKeteranganBelumLunas.Font = New Font("Segoe UI", 9F)
-        lblKeteranganBelumLunas.ForeColor = Color.FromArgb(CByte(180), CByte(110), CByte(0))
+        lblKeteranganBelumLunas.Font = New Font("Segoe UI", 9.0F)
+        lblKeteranganBelumLunas.ForeColor = Color.FromArgb(180, 110, 0)
         lblKeteranganBelumLunas.Location = New Point(15, 81)
         lblKeteranganBelumLunas.Name = "lblKeteranganBelumLunas"
         lblKeteranganBelumLunas.Size = New Size(342, 30)
@@ -873,8 +854,8 @@ Partial Class FormMain
         ' lblNamaBelumLunas
         ' 
         lblNamaBelumLunas.Dock = DockStyle.Top
-        lblNamaBelumLunas.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblNamaBelumLunas.ForeColor = Color.FromArgb(CByte(180), CByte(110), CByte(0))
+        lblNamaBelumLunas.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblNamaBelumLunas.ForeColor = Color.FromArgb(180, 110, 0)
         lblNamaBelumLunas.Location = New Point(15, 12)
         lblNamaBelumLunas.Name = "lblNamaBelumLunas"
         lblNamaBelumLunas.Size = New Size(342, 30)
@@ -885,8 +866,8 @@ Partial Class FormMain
         ' 
         lblAngkaBelumLunas.AutoSize = True
         lblAngkaBelumLunas.BackColor = Color.Transparent
-        lblAngkaBelumLunas.Font = New Font("Segoe UI", 22F, FontStyle.Bold)
-        lblAngkaBelumLunas.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblAngkaBelumLunas.Font = New Font("Segoe UI", 22.0F, FontStyle.Bold)
+        lblAngkaBelumLunas.ForeColor = Color.FromArgb(73, 51, 43)
         lblAngkaBelumLunas.Location = New Point(18, 31)
         lblAngkaBelumLunas.Name = "lblAngkaBelumLunas"
         lblAngkaBelumLunas.Size = New Size(50, 60)
@@ -910,8 +891,8 @@ Partial Class FormMain
         ' lblKeteranganBelumSelesai
         ' 
         lblKeteranganBelumSelesai.Dock = DockStyle.Bottom
-        lblKeteranganBelumSelesai.Font = New Font("Segoe UI", 9F)
-        lblKeteranganBelumSelesai.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblKeteranganBelumSelesai.Font = New Font("Segoe UI", 9.0F)
+        lblKeteranganBelumSelesai.ForeColor = Color.FromArgb(117, 107, 101)
         lblKeteranganBelumSelesai.Location = New Point(15, 81)
         lblKeteranganBelumSelesai.Name = "lblKeteranganBelumSelesai"
         lblKeteranganBelumSelesai.Size = New Size(342, 30)
@@ -921,8 +902,8 @@ Partial Class FormMain
         ' lblNamaBelumSelesai
         ' 
         lblNamaBelumSelesai.Dock = DockStyle.Top
-        lblNamaBelumSelesai.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblNamaBelumSelesai.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        lblNamaBelumSelesai.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblNamaBelumSelesai.ForeColor = Color.FromArgb(121, 85, 72)
         lblNamaBelumSelesai.Location = New Point(15, 12)
         lblNamaBelumSelesai.Name = "lblNamaBelumSelesai"
         lblNamaBelumSelesai.Size = New Size(342, 30)
@@ -933,8 +914,8 @@ Partial Class FormMain
         ' 
         lblAngkaBelumSelesai.AutoSize = True
         lblAngkaBelumSelesai.BackColor = Color.Transparent
-        lblAngkaBelumSelesai.Font = New Font("Segoe UI", 22F, FontStyle.Bold)
-        lblAngkaBelumSelesai.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblAngkaBelumSelesai.Font = New Font("Segoe UI", 22.0F, FontStyle.Bold)
+        lblAngkaBelumSelesai.ForeColor = Color.FromArgb(73, 51, 43)
         lblAngkaBelumSelesai.Location = New Point(18, 31)
         lblAngkaBelumSelesai.Name = "lblAngkaBelumSelesai"
         lblAngkaBelumSelesai.Size = New Size(50, 60)
@@ -958,8 +939,8 @@ Partial Class FormMain
         ' lblKeteranganPesananBesok
         ' 
         lblKeteranganPesananBesok.Dock = DockStyle.Bottom
-        lblKeteranganPesananBesok.Font = New Font("Segoe UI", 9F)
-        lblKeteranganPesananBesok.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblKeteranganPesananBesok.Font = New Font("Segoe UI", 9.0F)
+        lblKeteranganPesananBesok.ForeColor = Color.FromArgb(117, 107, 101)
         lblKeteranganPesananBesok.Location = New Point(15, 81)
         lblKeteranganPesananBesok.Name = "lblKeteranganPesananBesok"
         lblKeteranganPesananBesok.Size = New Size(342, 30)
@@ -969,8 +950,8 @@ Partial Class FormMain
         ' lblNamaPesananBesok
         ' 
         lblNamaPesananBesok.Dock = DockStyle.Top
-        lblNamaPesananBesok.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblNamaPesananBesok.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        lblNamaPesananBesok.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblNamaPesananBesok.ForeColor = Color.FromArgb(121, 85, 72)
         lblNamaPesananBesok.Location = New Point(15, 12)
         lblNamaPesananBesok.Name = "lblNamaPesananBesok"
         lblNamaPesananBesok.Size = New Size(342, 30)
@@ -981,8 +962,8 @@ Partial Class FormMain
         ' 
         lblAngkaPesananBesok.AutoSize = True
         lblAngkaPesananBesok.BackColor = Color.Transparent
-        lblAngkaPesananBesok.Font = New Font("Segoe UI", 22F, FontStyle.Bold)
-        lblAngkaPesananBesok.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblAngkaPesananBesok.Font = New Font("Segoe UI", 22.0F, FontStyle.Bold)
+        lblAngkaPesananBesok.ForeColor = Color.FromArgb(73, 51, 43)
         lblAngkaPesananBesok.Location = New Point(18, 29)
         lblAngkaPesananBesok.Name = "lblAngkaPesananBesok"
         lblAngkaPesananBesok.Size = New Size(50, 60)
@@ -1006,8 +987,8 @@ Partial Class FormMain
         ' lblKeteranganPesananHariIni
         ' 
         lblKeteranganPesananHariIni.Dock = DockStyle.Bottom
-        lblKeteranganPesananHariIni.Font = New Font("Segoe UI", 9F)
-        lblKeteranganPesananHariIni.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
+        lblKeteranganPesananHariIni.Font = New Font("Segoe UI", 9.0F)
+        lblKeteranganPesananHariIni.ForeColor = Color.FromArgb(117, 107, 101)
         lblKeteranganPesananHariIni.Location = New Point(15, 81)
         lblKeteranganPesananHariIni.Name = "lblKeteranganPesananHariIni"
         lblKeteranganPesananHariIni.Size = New Size(342, 30)
@@ -1017,8 +998,8 @@ Partial Class FormMain
         ' lblNamaPesananHariIni
         ' 
         lblNamaPesananHariIni.Dock = DockStyle.Top
-        lblNamaPesananHariIni.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblNamaPesananHariIni.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        lblNamaPesananHariIni.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblNamaPesananHariIni.ForeColor = Color.FromArgb(121, 85, 72)
         lblNamaPesananHariIni.Location = New Point(15, 12)
         lblNamaPesananHariIni.Name = "lblNamaPesananHariIni"
         lblNamaPesananHariIni.Size = New Size(342, 30)
@@ -1029,8 +1010,8 @@ Partial Class FormMain
         ' 
         lblAngkaPesananHariIni.AutoSize = True
         lblAngkaPesananHariIni.BackColor = Color.Transparent
-        lblAngkaPesananHariIni.Font = New Font("Segoe UI", 22F, FontStyle.Bold)
-        lblAngkaPesananHariIni.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblAngkaPesananHariIni.Font = New Font("Segoe UI", 22.0F, FontStyle.Bold)
+        lblAngkaPesananHariIni.ForeColor = Color.FromArgb(73, 51, 43)
         lblAngkaPesananHariIni.Location = New Point(18, 29)
         lblAngkaPesananHariIni.Name = "lblAngkaPesananHariIni"
         lblAngkaPesananHariIni.Size = New Size(50, 60)
@@ -1050,8 +1031,8 @@ Partial Class FormMain
         ' 
         lblRingkasanAktivitas.AutoSize = True
         lblRingkasanAktivitas.Dock = DockStyle.Top
-        lblRingkasanAktivitas.Font = New Font("Segoe UI", 20F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblRingkasanAktivitas.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblRingkasanAktivitas.Font = New Font("Segoe UI", 20.0F, FontStyle.Bold, GraphicsUnit.Point, 0)
+        lblRingkasanAktivitas.ForeColor = Color.FromArgb(73, 51, 43)
         lblRingkasanAktivitas.Location = New Point(0, 48)
         lblRingkasanAktivitas.Name = "lblRingkasanAktivitas"
         lblRingkasanAktivitas.Size = New Size(394, 54)
@@ -1061,7 +1042,7 @@ Partial Class FormMain
         ' 
         ' pnlBannerBeranda
         ' 
-        pnlBannerBeranda.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        pnlBannerBeranda.BackColor = Color.FromArgb(73, 51, 43)
         pnlBannerBeranda.Controls.Add(lblDeskripsiDashboard)
         pnlBannerBeranda.Dock = DockStyle.Top
         pnlBannerBeranda.Location = New Point(0, 0)
@@ -1073,7 +1054,7 @@ Partial Class FormMain
         ' 
         lblDeskripsiDashboard.AutoSize = True
         lblDeskripsiDashboard.Font = New Font("Segoe UI", 10.5F)
-        lblDeskripsiDashboard.ForeColor = Color.FromArgb(CByte(238), CByte(228), CByte(220))
+        lblDeskripsiDashboard.ForeColor = Color.FromArgb(238, 228, 220)
         lblDeskripsiDashboard.Location = New Point(24, 10)
         lblDeskripsiDashboard.Name = "lblDeskripsiDashboard"
         lblDeskripsiDashboard.Size = New Size(525, 30)
@@ -1082,9 +1063,8 @@ Partial Class FormMain
         ' 
         ' FormMain
         ' 
-        AutoScaleDimensions = New SizeF(144F, 144F)
-        AutoScaleMode = AutoScaleMode.Dpi
-        BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
+        AutoScaleMode = AutoScaleMode.None
+        BackColor = Color.FromArgb(248, 244, 238)
         ClientSize = New Size(1082, 682)
         Controls.Add(pnlContent)
         Controls.Add(pnlHeader)
@@ -1132,9 +1112,8 @@ Partial Class FormMain
     Friend WithEvents btnBeranda As Button
     Friend WithEvents btnDataPesanan As Button
     Friend WithEvents btnTambahPesanan As Button
-    Friend WithEvents btnPengaturan As Button
     Friend WithEvents btnPembayaran As Button
-    Friend WithEvents btnManajemenProduk As Button
+    Friend WithEvents btnDataProduk As Button
     Friend WithEvents btnCustomPesanan As Button
     Friend WithEvents lblJudulHalaman As Label
     Friend WithEvents lblRingkasanAktivitas As Label

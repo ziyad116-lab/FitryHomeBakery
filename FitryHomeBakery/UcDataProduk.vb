@@ -7,7 +7,7 @@ Imports System.Drawing
 Imports System.Windows.Forms
 Imports System.Linq
 
-Partial Public Class UcManajemenProduk
+Partial Public Class UcDataProduk
 
     Private ReadOnly produk As New BindingList(Of ProdukItem)
 
