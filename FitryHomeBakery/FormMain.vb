@@ -34,7 +34,7 @@ Public Class FormMain
     Private Sub SiapkanNavigasi(sender As Object, e As EventArgs) Handles MyBase.Load
         daftarTombol = New List(Of Button) From {
             btnBeranda, btnTambahPesanan, btnDataPesanan,
-            btnCustomPesanan, btnPembayaran, btnManajemenProduk, btnPengaturan
+            btnCustomPesanan, btnPembayaran, btnManajemenProduk, btnLaporan, btnPengaturan
         }
 
         ' Bungkus isi dashboard ke dalam pnlBeranda
@@ -334,6 +334,10 @@ Public Class FormMain
         TampilkanHalaman(New UcPembayaran(), "Pembayaran", btnPembayaran)
     End Sub
 
+    Private Sub btnLaporan_Click(sender As Object, e As EventArgs) Handles btnLaporan.Click
+        TampilkanHalaman(New UcLaporanPenjualan(), "Laporan Penjualan", btnLaporan)
+    End Sub
+
     Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) Handles pnlHeader.Paint
 
     End Sub
@@ -359,7 +363,7 @@ Public Class FormMain
 
         If subPesananTerbuka Then y += 4
 
-        For Each menuBawah As Button In New Button() {btnManajemenProduk, btnPembayaran, btnPengaturan}
+        For Each menuBawah As Button In New Button() {btnManajemenProduk, btnPembayaran, btnLaporan, btnPengaturan}
             menuBawah.Top = y
             y += jarak
         Next
