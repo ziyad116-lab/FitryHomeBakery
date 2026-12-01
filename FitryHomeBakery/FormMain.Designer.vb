@@ -45,6 +45,7 @@ Partial Class FormMain
         btnMenuPesanan = New Button()
         btnPengaturan = New Button()
         btnPembayaran = New Button()
+        btnLaporan = New Button()
         btnManajemenProduk = New Button()
         btnCustomPesanan = New Button()
         btnDataPesanan = New Button()
@@ -169,6 +170,7 @@ Partial Class FormMain
         ' 
         pnlSidebar.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
         pnlSidebar.Controls.Add(btnMenuPesanan)
+        pnlSidebar.Controls.Add(btnLaporan)
         pnlSidebar.Controls.Add(btnPengaturan)
         pnlSidebar.Controls.Add(btnPembayaran)
         pnlSidebar.Controls.Add(btnManajemenProduk)
@@ -183,6 +185,23 @@ Partial Class FormMain
         pnlSidebar.Name = "pnlSidebar"
         pnlSidebar.Size = New Size(240, 682)
         pnlSidebar.TabIndex = 0
+        ' 
+        ' btnLaporan
+        ' 
+        btnLaporan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnLaporan.Cursor = Cursors.Hand
+        btnLaporan.FlatAppearance.BorderSize = 0
+        btnLaporan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnLaporan.FlatStyle = FlatStyle.Flat
+        btnLaporan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnLaporan.ForeColor = Color.White
+        btnLaporan.Location = New Point(16, 325)
+        btnLaporan.Name = "btnLaporan"
+        btnLaporan.Size = New Size(210, 45)
+        btnLaporan.TabIndex = 9
+        btnLaporan.Text = "Laporan"
+        btnLaporan.TextAlign = ContentAlignment.MiddleLeft
+        btnLaporan.UseVisualStyleBackColor = False
         ' 
         ' btnMenuPesanan
         ' 
@@ -1172,5 +1191,6 @@ Partial Class FormMain
     Friend WithEvents lblBelumAdaProduk As Label
     Friend WithEvents pnlBannerBeranda As Panel
     Friend WithEvents btnMenuPesanan As Button
+    Friend WithEvents btnLaporan As Button
 
 End Class
