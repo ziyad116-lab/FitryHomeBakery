@@ -34,7 +34,7 @@ Public Class FormMain
     Private Sub SiapkanNavigasi(sender As Object, e As EventArgs) Handles MyBase.Load
         daftarTombol = New List(Of Button) From {
             btnBeranda, btnTambahPesanan, btnDataPesanan,
-            btnCustomPesanan, btnPembayaran, btnManajemenProduk, btnPengaturan
+            btnCustomPesanan, btnPembayaran, btnDataProduk, btnLaporan
         }
 
         ' Bungkus isi dashboard ke dalam pnlBeranda
@@ -322,16 +322,16 @@ Public Class FormMain
         TampilkanHalaman(New UcCustomPesanan(), "Custom Pesanan", btnCustomPesanan)
     End Sub
 
-    Private Sub btnManajemenProduk_Click(sender As Object, e As EventArgs) Handles btnManajemenProduk.Click
-        TampilkanHalaman(New UcManajemenProduk(), "Manajemen Produk", btnManajemenProduk)
-    End Sub
-
-    Private Sub btnPengaturan_Click(sender As Object, e As EventArgs) Handles btnPengaturan.Click
-        TampilkanHalaman(New UcPengaturan(), "Pengaturan", btnPengaturan)
+    Private Sub btnDataProduk_Click(sender As Object, e As EventArgs) Handles btnDataProduk.Click
+        TampilkanHalaman(New UcDataProduk(), "Data Produk", btnDataProduk)
     End Sub
 
     Private Sub btnPembayaran_Click(sender As Object, e As EventArgs) Handles btnPembayaran.Click
-        TampilkanHalaman(New UcPembayaran(), "Pembayaran", btnPembayaran)
+        TampilkanHalaman(New UcPembayaran(), "Pelunasan", btnPembayaran)
+    End Sub
+
+    Private Sub btnLaporan_Click(sender As Object, e As EventArgs) Handles btnLaporan.Click
+        TampilkanHalaman(New UcLaporanPenjualan(), "Laporan Penjualan", btnLaporan)
     End Sub
 
     Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) Handles pnlHeader.Paint
@@ -359,7 +359,7 @@ Public Class FormMain
 
         If subPesananTerbuka Then y += 4
 
-        For Each menuBawah As Button In New Button() {btnManajemenProduk, btnPembayaran, btnPengaturan}
+        For Each menuBawah As Button In New Button() {btnDataProduk, btnPembayaran, btnLaporan}
             menuBawah.Top = y
             y += jarak
         Next
