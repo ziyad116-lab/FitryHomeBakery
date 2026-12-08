@@ -3,6 +3,9 @@
 Public Class FormMain
     Private Sub FormMain_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
+        Tema.Terapkan(Me)
+        Tema.TerapkanJudul(Me)
+
         dgvPesananMendatang.RowTemplate.Height = 35
         dgvPesananMendatang.RowHeadersVisible = False
         dgvPesananMendatang.AllowUserToAddRows = False
@@ -21,14 +24,14 @@ Public Class FormMain
     End Sub
 
     ' ===== Warna tombol sidebar =====
-    Private ReadOnly warnaNormal As Color = Tema.CoklatTua
-    Private ReadOnly warnaAktif As Color = Tema.CoklatSedang
+    Private ReadOnly warnaNormal As Color = Tema.LatarSidebar
+    Private ReadOnly warnaAktif As Color = Tema.TombolUtama
 
     Private pnlBeranda As Panel
     Private halamanAktif As UserControl
     Private daftarTombol As List(Of Button)
     Private subPesananTerbuka As Boolean = False
-    Private ReadOnly warnaSubMenu As Color = Color.FromArgb(58, 40, 34)
+    Private ReadOnly warnaSubMenu As Color = Tema.LatarSubMenu
 
     ' Nama berbeda dari FormMain_Load lama, jadi tidak bentrok
     Private Sub SiapkanNavigasi(sender As Object, e As EventArgs) Handles MyBase.Load

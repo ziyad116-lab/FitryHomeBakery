@@ -162,11 +162,109 @@ Public Class UcTambahPesanan
         ComboBox1.Items.AddRange(New Object() {"Belum Bayar", "DP", "Lunas"})
         SetelAwalForm()
 
+        ' Perubahan ini hanya mengatur warna kontrol; ukuran, posisi,
+        ' alur pesanan, dan nilai tanggal awal tetap mengikuti kode lama.
+        TerapkanTemaVisual()
+
         Me.ResumeLayout(True)
 
         ' keranjang dikosongkan lebih dulu (Rp0), baru nomor pesanan dimuat
         PerbaruiKeranjang()
         MuatIdPesanan()
+    End Sub
+
+    ' ============================================================
+    '  TEMA VISUAL - HANYA WARNA KONTROL
+    '  Tidak mengubah ukuran, posisi, Dock, Margin, tanggal, atau event.
+    ' ============================================================
+    Private Sub TerapkanTemaVisual()
+        Me.BackColor = Tema.Krem
+
+        pnlHeader.BackColor = Tema.Krem
+        lblDeskripsiHalaman.BackColor = Color.Transparent
+        lblDeskripsiHalaman.ForeColor = Tema.TeksRedup
+
+        pnlKatalog.BackColor = Tema.Krem
+        Label1.BackColor = Tema.Krem
+        Label1.ForeColor = Tema.CoklatTua
+
+        For Each kartu As Panel In New Panel() {
+            Panel1, Panel2, Panel3, Panel4, Panel5, Panel6
+        }
+            kartu.BackColor = Tema.Kartu
+
+            For Each kontrol As Control In kartu.Controls
+                If TypeOf kontrol Is PictureBox Then
+                    kontrol.BackColor = Tema.Krem
+
+                ElseIf TypeOf kontrol Is Button Then
+                    Dim tombol As Button = DirectCast(kontrol, Button)
+                    tombol.BackColor = Tema.Aksen
+                    tombol.ForeColor = Tema.TeksTerang
+                    tombol.FlatStyle = FlatStyle.Flat
+                    tombol.FlatAppearance.BorderSize = 0
+                    tombol.FlatAppearance.MouseOverBackColor = Tema.TombolHover
+                    tombol.FlatAppearance.MouseDownBackColor = Tema.TombolHover
+                    tombol.UseVisualStyleBackColor = False
+
+                ElseIf TypeOf kontrol Is Label Then
+                    Dim lbl As Label = DirectCast(kontrol, Label)
+
+                    If lbl.Name.StartsWith("lblHarga", StringComparison.OrdinalIgnoreCase) Then
+                        lbl.ForeColor = Tema.Aksen
+                        lbl.BackColor = Color.Transparent
+                    ElseIf lbl.Name.StartsWith("lblNama", StringComparison.OrdinalIgnoreCase) Then
+                        lbl.ForeColor = Tema.TeksUtama
+                        lbl.BackColor = Color.Transparent
+                    Else
+                        lbl.BackColor = Tema.Krem
+                        lbl.ForeColor = Tema.TeksUtama
+                    End If
+                End If
+            Next
+        Next
+
+        Panel7.BackColor = Tema.Kartu
+        Label8.BackColor = Tema.Kartu
+        Label8.ForeColor = Tema.CoklatTua
+
+        FlowLayoutPanel1.BackColor = Tema.Aksen
+        FlowLayoutPanel1.ForeColor = Tema.TeksTerang
+        Label18.BackColor = Tema.Aksen
+        Label18.ForeColor = Tema.TeksTerang
+        Label19.BackColor = Tema.Aksen
+        Label19.ForeColor = Tema.TeksTerang
+
+        Panel8.BackColor = Tema.Kartu
+        Label20.ForeColor = Tema.CoklatTua
+
+        For Each lbl As Label In New Label() {
+            Label21, Label22, Label23, Label25, Label26, lblJamAmbil
+        }
+            lbl.ForeColor = Tema.CoklatSedang
+        Next
+
+        For Each kontrol As Control In New Control() {
+            TextBox1, TextBox2, ComboBox1, DateTimePicker1, DateTimePicker2, dtpJamAmbil
+        }
+            kontrol.BackColor = Tema.Kartu
+            kontrol.ForeColor = Tema.TeksUtama
+        Next
+
+        btnBatal.BackColor = Tema.Pasir
+        btnBatal.ForeColor = Tema.TeksUtama
+        btnBatal.FlatStyle = FlatStyle.Flat
+        btnBatal.FlatAppearance.BorderSize = 0
+        btnBatal.FlatAppearance.MouseOverBackColor = Tema.CoklatHover
+        btnBatal.UseVisualStyleBackColor = False
+
+        btnSimpan.BackColor = Tema.Aksen
+        btnSimpan.ForeColor = Tema.TeksTerang
+        btnSimpan.FlatStyle = FlatStyle.Flat
+        btnSimpan.FlatAppearance.BorderSize = 0
+        btnSimpan.FlatAppearance.MouseOverBackColor = Tema.TombolHover
+        btnSimpan.FlatAppearance.MouseDownBackColor = Tema.TombolHover
+        btnSimpan.UseVisualStyleBackColor = False
     End Sub
 
     ' ============================================================
@@ -231,7 +329,7 @@ Public Class UcTambahPesanan
             .Height = If(header, 34, 32),
             .Width = lebar,
             .Margin = New Padding(0),
-            .BackColor = If(header, Tema.Krem, Color.White)
+            .BackColor = If(header, Tema.LatarTabelHeader, Tema.Kartu)
         }
         baris.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 50.0F))
         baris.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 15.0F))
@@ -239,7 +337,7 @@ Public Class UcTambahPesanan
         baris.RowStyles.Add(New RowStyle(SizeType.Percent, 100.0F))
 
         Dim fon As New Font("Segoe UI", 9.5F, If(header, FontStyle.Bold, FontStyle.Regular))
-        Dim warna As Color = If(header, Tema.CoklatSedang, Tema.CoklatTua)
+        Dim warna As Color = If(header, Tema.TeksTabelHeader, Tema.TeksUtama)
         baris.Controls.Add(BuatSel(nama, ContentAlignment.MiddleLeft, fon, warna), 0, 0)
         baris.Controls.Add(BuatSel(qty, ContentAlignment.MiddleCenter, fon, warna), 1, 0)
         baris.Controls.Add(BuatSel(subtotal, ContentAlignment.MiddleRight, fon, warna), 2, 0)
@@ -271,7 +369,7 @@ Public Class UcTambahPesanan
             flpKeranjang.Controls.Add(New Label With {
                 .Text = "Keranjang masih kosong." & vbCrLf & "Atur jumlah produk di katalog.",
                 .AutoSize = False, .Width = lebar, .Height = 60,
-                .TextAlign = ContentAlignment.MiddleCenter, .ForeColor = Tema.TeksRedup
+                .TextAlign = ContentAlignment.MiddleCenter, .ForeColor = Tema.TeksRedup, .BackColor = Tema.Kartu
             })
         End If
 
