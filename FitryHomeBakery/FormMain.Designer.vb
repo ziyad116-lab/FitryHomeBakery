@@ -43,10 +43,9 @@ Partial Class FormMain
         Dim DataGridViewCellStyle15 As DataGridViewCellStyle = New DataGridViewCellStyle()
         pnlSidebar = New Panel()
         btnMenuPesanan = New Button()
-        btnPengaturan = New Button()
-        btnPembayaran = New Button()
         btnLaporan = New Button()
-        btnManajemenProduk = New Button()
+        btnPembayaran = New Button()
+        btnDataProduk = New Button()
         btnCustomPesanan = New Button()
         btnDataPesanan = New Button()
         btnTambahPesanan = New Button()
@@ -171,9 +170,8 @@ Partial Class FormMain
         pnlSidebar.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
         pnlSidebar.Controls.Add(btnMenuPesanan)
         pnlSidebar.Controls.Add(btnLaporan)
-        pnlSidebar.Controls.Add(btnPengaturan)
         pnlSidebar.Controls.Add(btnPembayaran)
-        pnlSidebar.Controls.Add(btnManajemenProduk)
+        pnlSidebar.Controls.Add(btnDataProduk)
         pnlSidebar.Controls.Add(btnCustomPesanan)
         pnlSidebar.Controls.Add(btnDataPesanan)
         pnlSidebar.Controls.Add(btnTambahPesanan)
@@ -185,23 +183,6 @@ Partial Class FormMain
         pnlSidebar.Name = "pnlSidebar"
         pnlSidebar.Size = New Size(240, 682)
         pnlSidebar.TabIndex = 0
-        ' 
-        ' btnLaporan
-        ' 
-        btnLaporan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnLaporan.Cursor = Cursors.Hand
-        btnLaporan.FlatAppearance.BorderSize = 0
-        btnLaporan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
-        btnLaporan.FlatStyle = FlatStyle.Flat
-        btnLaporan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnLaporan.ForeColor = Color.White
-        btnLaporan.Location = New Point(16, 325)
-        btnLaporan.Name = "btnLaporan"
-        btnLaporan.Size = New Size(210, 45)
-        btnLaporan.TabIndex = 9
-        btnLaporan.Text = "Laporan"
-        btnLaporan.TextAlign = ContentAlignment.MiddleLeft
-        btnLaporan.UseVisualStyleBackColor = False
         ' 
         ' btnMenuPesanan
         ' 
@@ -220,22 +201,22 @@ Partial Class FormMain
         btnMenuPesanan.TextAlign = ContentAlignment.MiddleLeft
         btnMenuPesanan.UseVisualStyleBackColor = False
         ' 
-        ' btnPengaturan
+        ' btnLaporan
         ' 
-        btnPengaturan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnPengaturan.Cursor = Cursors.Hand
-        btnPengaturan.FlatAppearance.BorderSize = 0
-        btnPengaturan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
-        btnPengaturan.FlatStyle = FlatStyle.Flat
-        btnPengaturan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnPengaturan.ForeColor = Color.White
-        btnPengaturan.Location = New Point(16, 274)
-        btnPengaturan.Name = "btnPengaturan"
-        btnPengaturan.Size = New Size(210, 45)
-        btnPengaturan.TabIndex = 7
-        btnPengaturan.Text = "Pengaturan"
-        btnPengaturan.TextAlign = ContentAlignment.MiddleLeft
-        btnPengaturan.UseVisualStyleBackColor = False
+        btnLaporan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnLaporan.Cursor = Cursors.Hand
+        btnLaporan.FlatAppearance.BorderSize = 0
+        btnLaporan.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnLaporan.FlatStyle = FlatStyle.Flat
+        btnLaporan.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnLaporan.ForeColor = Color.White
+        btnLaporan.Location = New Point(16, 275)
+        btnLaporan.Name = "btnLaporan"
+        btnLaporan.Size = New Size(210, 45)
+        btnLaporan.TabIndex = 9
+        btnLaporan.Text = "Laporan"
+        btnLaporan.TextAlign = ContentAlignment.MiddleLeft
+        btnLaporan.UseVisualStyleBackColor = False
         ' 
         ' btnPembayaran
         ' 
@@ -250,26 +231,26 @@ Partial Class FormMain
         btnPembayaran.Name = "btnPembayaran"
         btnPembayaran.Size = New Size(210, 45)
         btnPembayaran.TabIndex = 6
-        btnPembayaran.Text = "Pembayaran"
+        btnPembayaran.Text = "Pelunasan"
         btnPembayaran.TextAlign = ContentAlignment.MiddleLeft
         btnPembayaran.UseVisualStyleBackColor = False
         ' 
-        ' btnManajemenProduk
+        ' btnDataProduk
         ' 
-        btnManajemenProduk.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnManajemenProduk.Cursor = Cursors.Hand
-        btnManajemenProduk.FlatAppearance.BorderSize = 0
-        btnManajemenProduk.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
-        btnManajemenProduk.FlatStyle = FlatStyle.Flat
-        btnManajemenProduk.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnManajemenProduk.ForeColor = Color.White
-        btnManajemenProduk.Location = New Point(16, 172)
-        btnManajemenProduk.Name = "btnManajemenProduk"
-        btnManajemenProduk.Size = New Size(210, 45)
-        btnManajemenProduk.TabIndex = 5
-        btnManajemenProduk.Text = "Manajemen Produk"
-        btnManajemenProduk.TextAlign = ContentAlignment.MiddleLeft
-        btnManajemenProduk.UseVisualStyleBackColor = False
+        btnDataProduk.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnDataProduk.Cursor = Cursors.Hand
+        btnDataProduk.FlatAppearance.BorderSize = 0
+        btnDataProduk.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnDataProduk.FlatStyle = FlatStyle.Flat
+        btnDataProduk.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnDataProduk.ForeColor = Color.White
+        btnDataProduk.Location = New Point(16, 172)
+        btnDataProduk.Name = "btnDataProduk"
+        btnDataProduk.Size = New Size(210, 45)
+        btnDataProduk.TabIndex = 5
+        btnDataProduk.Text = "Data Produk"
+        btnDataProduk.TextAlign = ContentAlignment.MiddleLeft
+        btnDataProduk.UseVisualStyleBackColor = False
         ' 
         ' btnCustomPesanan
         ' 
@@ -1082,9 +1063,7 @@ Partial Class FormMain
         ' 
         ' FormMain
         ' 
-        AutoScaleDimensions = New SizeF(144F, 144F)
-        AutoScaleMode = AutoScaleMode.Dpi
-        BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
+        AutoScaleMode = AutoScaleMode.None
         ClientSize = New Size(1082, 682)
         Controls.Add(pnlContent)
         Controls.Add(pnlHeader)
@@ -1132,9 +1111,8 @@ Partial Class FormMain
     Friend WithEvents btnBeranda As Button
     Friend WithEvents btnDataPesanan As Button
     Friend WithEvents btnTambahPesanan As Button
-    Friend WithEvents btnPengaturan As Button
     Friend WithEvents btnPembayaran As Button
-    Friend WithEvents btnManajemenProduk As Button
+    Friend WithEvents btnDataProduk As Button
     Friend WithEvents btnCustomPesanan As Button
     Friend WithEvents lblJudulHalaman As Label
     Friend WithEvents lblRingkasanAktivitas As Label

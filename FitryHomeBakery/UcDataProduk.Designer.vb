@@ -1,5 +1,5 @@
 <Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
-Partial Class UcManajemenProduk
+Partial Class UcDataProduk
     Inherits System.Windows.Forms.UserControl
 
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
@@ -30,45 +30,10 @@ Partial Class UcManajemenProduk
         lblKolomStatus = New Label()
         lblDaftarProduk = New Label()
         lblDeskripsiProduk = New Label()
-        lblJudulManajemenProduk = New Label()
         pnlHeader = New Panel()
         pnlKartuDaftar.SuspendLayout()
         pnlHeader.SuspendLayout()
         SuspendLayout()
-        ' 
-        ' pnlHeader
-        ' 
-        pnlHeader.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        pnlHeader.Controls.Add(lblJudulManajemenProduk)
-        pnlHeader.Controls.Add(lblDeskripsiProduk)
-        pnlHeader.Dock = DockStyle.Top
-        pnlHeader.Location = New Point(0, 0)
-        pnlHeader.Name = "pnlHeader"
-        pnlHeader.Size = New Size(1138, 48)
-        pnlHeader.TabIndex = 0
-        ' 
-        ' lblDeskripsiProduk
-        ' 
-        lblDeskripsiProduk.AutoSize = True
-        lblDeskripsiProduk.Font = New Font("Segoe UI", 10.5F)
-        lblDeskripsiProduk.ForeColor = Color.FromArgb(CByte(238), CByte(228), CByte(220))
-        lblDeskripsiProduk.Location = New Point(24, 10)
-        lblDeskripsiProduk.Name = "lblDeskripsiProduk"
-        lblDeskripsiProduk.Size = New Size(374, 28)
-        lblDeskripsiProduk.TabIndex = 1
-        lblDeskripsiProduk.Text = "Kelola daftar produk Fitry Homebakery."
-        ' 
-        ' lblJudulManajemenProduk (judul sudah tampil di header utama, jadi disembunyikan)
-        ' 
-        lblJudulManajemenProduk.AutoSize = True
-        lblJudulManajemenProduk.Font = New Font("Segoe UI", 20.0F, FontStyle.Bold)
-        lblJudulManajemenProduk.ForeColor = Color.White
-        lblJudulManajemenProduk.Location = New Point(24, 8)
-        lblJudulManajemenProduk.Name = "lblJudulManajemenProduk"
-        lblJudulManajemenProduk.Size = New Size(392, 54)
-        lblJudulManajemenProduk.TabIndex = 0
-        lblJudulManajemenProduk.Text = "Manajemen Produk"
-        lblJudulManajemenProduk.Visible = False
         ' 
         ' txtCariProduk
         ' 
@@ -100,7 +65,7 @@ Partial Class UcManajemenProduk
         btnTambahProduk.Cursor = Cursors.Hand
         btnTambahProduk.FlatAppearance.BorderSize = 0
         btnTambahProduk.FlatStyle = FlatStyle.Flat
-        btnTambahProduk.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
+        btnTambahProduk.Font = New Font("Segoe UI", 10F, FontStyle.Bold)
         btnTambahProduk.ForeColor = Color.White
         btnTambahProduk.Location = New Point(914, 64)
         btnTambahProduk.Name = "btnTambahProduk"
@@ -124,52 +89,6 @@ Partial Class UcManajemenProduk
         pnlKartuDaftar.Size = New Size(1090, 581)
         pnlKartuDaftar.TabIndex = 4
         ' 
-        ' lblDaftarProduk
-        ' 
-        lblDaftarProduk.AutoSize = True
-        lblDaftarProduk.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold)
-        lblDaftarProduk.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblDaftarProduk.Location = New Point(12, 12)
-        lblDaftarProduk.Name = "lblDaftarProduk"
-        lblDaftarProduk.Size = New Size(160, 32)
-        lblDaftarProduk.TabIndex = 0
-        lblDaftarProduk.Text = "Daftar Produk"
-        ' 
-        ' lblKolomNama
-        ' 
-        lblKolomNama.AutoSize = True
-        lblKolomNama.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-        lblKolomNama.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblKolomNama.Location = New Point(12, 59)
-        lblKolomNama.Name = "lblKolomNama"
-        lblKolomNama.Size = New Size(141, 28)
-        lblKolomNama.TabIndex = 1
-        lblKolomNama.Text = "Nama Produk"
-        ' 
-        ' lblKolomHarga
-        ' 
-        lblKolomHarga.Anchor = AnchorStyles.Top
-        lblKolomHarga.AutoSize = True
-        lblKolomHarga.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-        lblKolomHarga.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblKolomHarga.Location = New Point(542, 59)
-        lblKolomHarga.Name = "lblKolomHarga"
-        lblKolomHarga.Size = New Size(69, 28)
-        lblKolomHarga.TabIndex = 2
-        lblKolomHarga.Text = "Harga"
-        ' 
-        ' lblKolomStatus
-        ' 
-        lblKolomStatus.Anchor = AnchorStyles.Top Or AnchorStyles.Right
-        lblKolomStatus.AutoSize = True
-        lblKolomStatus.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-        lblKolomStatus.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblKolomStatus.Location = New Point(1000, 59)
-        lblKolomStatus.Name = "lblKolomStatus"
-        lblKolomStatus.Size = New Size(71, 28)
-        lblKolomStatus.TabIndex = 3
-        lblKolomStatus.Text = "Status"
-        ' 
         ' pnlBarisProduk
         ' 
         pnlBarisProduk.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
@@ -181,6 +100,73 @@ Partial Class UcManajemenProduk
         pnlBarisProduk.TabIndex = 4
         pnlBarisProduk.WrapContents = False
         ' 
+        ' lblKolomNama
+        ' 
+        lblKolomNama.AutoSize = True
+        lblKolomNama.Font = New Font("Segoe UI", 10F, FontStyle.Bold)
+        lblKolomNama.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        lblKolomNama.Location = New Point(12, 59)
+        lblKolomNama.Name = "lblKolomNama"
+        lblKolomNama.Size = New Size(141, 28)
+        lblKolomNama.TabIndex = 1
+        lblKolomNama.Text = "Nama Produk"
+        ' 
+        ' lblKolomHarga
+        ' 
+        lblKolomHarga.Anchor = AnchorStyles.Top
+        lblKolomHarga.AutoSize = True
+        lblKolomHarga.Font = New Font("Segoe UI", 10F, FontStyle.Bold)
+        lblKolomHarga.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        lblKolomHarga.Location = New Point(542, 59)
+        lblKolomHarga.Name = "lblKolomHarga"
+        lblKolomHarga.Size = New Size(69, 28)
+        lblKolomHarga.TabIndex = 2
+        lblKolomHarga.Text = "Harga"
+        ' 
+        ' lblKolomStatus
+        ' 
+        lblKolomStatus.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+        lblKolomStatus.AutoSize = True
+        lblKolomStatus.Font = New Font("Segoe UI", 10F, FontStyle.Bold)
+        lblKolomStatus.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        lblKolomStatus.Location = New Point(1000, 59)
+        lblKolomStatus.Name = "lblKolomStatus"
+        lblKolomStatus.Size = New Size(71, 28)
+        lblKolomStatus.TabIndex = 3
+        lblKolomStatus.Text = "Status"
+        ' 
+        ' lblDaftarProduk
+        ' 
+        lblDaftarProduk.AutoSize = True
+        lblDaftarProduk.Font = New Font("Segoe UI", 12F, FontStyle.Bold)
+        lblDaftarProduk.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        lblDaftarProduk.Location = New Point(12, 12)
+        lblDaftarProduk.Name = "lblDaftarProduk"
+        lblDaftarProduk.Size = New Size(176, 32)
+        lblDaftarProduk.TabIndex = 0
+        lblDaftarProduk.Text = "Daftar Produk"
+        ' 
+        ' lblDeskripsiProduk
+        ' 
+        lblDeskripsiProduk.AutoSize = True
+        lblDeskripsiProduk.Font = New Font("Segoe UI", 10.5F)
+        lblDeskripsiProduk.ForeColor = Color.FromArgb(CByte(238), CByte(228), CByte(220))
+        lblDeskripsiProduk.Location = New Point(24, 10)
+        lblDeskripsiProduk.Name = "lblDeskripsiProduk"
+        lblDeskripsiProduk.Size = New Size(374, 30)
+        lblDeskripsiProduk.TabIndex = 1
+        lblDeskripsiProduk.Text = "Kelola daftar produk Fitry Homebakery."
+        ' 
+        ' pnlHeader
+        ' 
+        pnlHeader.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        pnlHeader.Controls.Add(lblDeskripsiProduk)
+        pnlHeader.Dock = DockStyle.Top
+        pnlHeader.Location = New Point(0, 0)
+        pnlHeader.Name = "pnlHeader"
+        pnlHeader.Size = New Size(1138, 48)
+        pnlHeader.TabIndex = 0
+        ' 
         ' UcManajemenProduk
         ' 
         AutoScaleMode = AutoScaleMode.Inherit
@@ -191,7 +177,7 @@ Partial Class UcManajemenProduk
         Controls.Add(cmbFilterKategori)
         Controls.Add(txtCariProduk)
         Controls.Add(pnlHeader)
-        Font = New Font("Segoe UI", 10.0F)
+        Font = New Font("Segoe UI", 10F)
         Name = "UcManajemenProduk"
         Size = New Size(1138, 721)
         pnlKartuDaftar.ResumeLayout(False)
@@ -203,6 +189,5 @@ Partial Class UcManajemenProduk
     End Sub
 
     Friend WithEvents lblDeskripsiProduk As Label
-    Friend WithEvents lblJudulManajemenProduk As Label
     Friend WithEvents pnlHeader As Panel
 End Class
