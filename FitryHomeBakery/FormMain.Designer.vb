@@ -1064,6 +1064,7 @@ Partial Class FormMain
         ' FormMain
         ' 
         AutoScaleMode = AutoScaleMode.None
+        BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
         ClientSize = New Size(1082, 682)
         Controls.Add(pnlContent)
         Controls.Add(pnlHeader)

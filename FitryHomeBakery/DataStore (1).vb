@@ -2,7 +2,9 @@ Imports System.Globalization
 Imports System.IO
 
 ''' <summary>Satu item di keranjang / pesanan.</summary>
+''' <summary>Satu item di keranjang / pesanan.</summary>
 Public Class ItemKeranjang
+    Public Property IdProduk As Integer
     Public Property Nama As String = ""
     Public Property Harga As Decimal
     Public Property Qty As Integer

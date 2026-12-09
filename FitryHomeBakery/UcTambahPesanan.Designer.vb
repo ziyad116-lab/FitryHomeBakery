@@ -274,6 +274,7 @@ Partial Class UcTambahPesanan
         ' 
         Panel8.BackColor = Color.White
         Panel8.Controls.Add(lblIdPesanan)
+
         Panel8.Controls.Add(btnBatal)
         Panel8.Controls.Add(lblJamAmbil)
         Panel8.Controls.Add(dtpJamAmbil)
@@ -310,7 +311,7 @@ Partial Class UcTambahPesanan
         ' btnBatal
         ' 
         btnBatal.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
-        btnBatal.BackColor = Color.FromArgb(CByte(176), CByte(58), CByte(46))
+        btnBatal.BackColor = Color.FromArgb(CByte(230), CByte(231), CByte(236))
         btnBatal.Cursor = Cursors.Hand
         btnBatal.FlatAppearance.BorderSize = 0
         btnBatal.FlatStyle = FlatStyle.Flat
@@ -327,7 +328,7 @@ Partial Class UcTambahPesanan
         ' 
         lblJamAmbil.AutoSize = True
         lblJamAmbil.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblJamAmbil.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        lblJamAmbil.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
         lblJamAmbil.Location = New Point(410, 154)
         lblJamAmbil.Name = "lblJamAmbil"
         lblJamAmbil.Size = New Size(101, 25)
@@ -346,7 +347,7 @@ Partial Class UcTambahPesanan
         ' btnSimpan
         ' 
         btnSimpan.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
-        btnSimpan.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnSimpan.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
         btnSimpan.Cursor = Cursors.Hand
         btnSimpan.FlatAppearance.BorderSize = 0
         btnSimpan.FlatStyle = FlatStyle.Flat
@@ -371,7 +372,7 @@ Partial Class UcTambahPesanan
         ' 
         Label26.AutoSize = True
         Label26.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label26.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        Label26.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
         Label26.Location = New Point(410, 106)
         Label26.Name = "Label26"
         Label26.Size = New Size(92, 25)
@@ -390,7 +391,7 @@ Partial Class UcTambahPesanan
         ' 
         Label25.AutoSize = True
         Label25.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label25.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        Label25.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
         Label25.Location = New Point(410, 58)
         Label25.Name = "Label25"
         Label25.Size = New Size(91, 25)
@@ -427,7 +428,7 @@ Partial Class UcTambahPesanan
         ' 
         Label23.AutoSize = True
         Label23.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label23.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        Label23.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
         Label23.Location = New Point(20, 154)
         Label23.Name = "Label23"
         Label23.Size = New Size(117, 25)
@@ -438,7 +439,7 @@ Partial Class UcTambahPesanan
         ' 
         Label22.AutoSize = True
         Label22.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label22.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        Label22.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
         Label22.Location = New Point(20, 106)
         Label22.Name = "Label22"
         Label22.Size = New Size(72, 25)
@@ -449,7 +450,7 @@ Partial Class UcTambahPesanan
         ' 
         Label21.AutoSize = True
         Label21.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label21.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
+        Label21.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
         Label21.Location = New Point(20, 58)
         Label21.Name = "Label21"
         Label21.Size = New Size(62, 25)
@@ -460,7 +461,7 @@ Partial Class UcTambahPesanan
         ' 
         Label20.AutoSize = True
         Label20.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label20.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        Label20.ForeColor = Color.FromArgb(CByte(60), CByte(56), CByte(58))
         Label20.Location = New Point(20, 10)
         Label20.Name = "Label20"
         Label20.Size = New Size(194, 32)
@@ -801,19 +802,19 @@ Partial Class UcTambahPesanan
         ' 
         ' pnlHeader
         ' 
-        pnlHeader.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        pnlHeader.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
         pnlHeader.Controls.Add(lblDeskripsiHalaman)
         pnlHeader.Dock = DockStyle.Top
         pnlHeader.Location = New Point(0, 0)
         pnlHeader.Name = "pnlHeader"
-        pnlHeader.Size = New Size(1098, 48)
+        pnlHeader.Size = New Size(789, 48)
         pnlHeader.TabIndex = 9
         ' 
         ' lblDeskripsiHalaman
         ' 
         lblDeskripsiHalaman.AutoSize = True
         lblDeskripsiHalaman.Font = New Font("Segoe UI", 10.5F)
-        lblDeskripsiHalaman.ForeColor = Color.FromArgb(CByte(238), CByte(228), CByte(220))
+        lblDeskripsiHalaman.ForeColor = Color.FromArgb(CByte(108), CByte(108), CByte(116))
         lblDeskripsiHalaman.Location = New Point(24, 10)
         lblDeskripsiHalaman.Name = "lblDeskripsiHalaman"
         lblDeskripsiHalaman.Size = New Size(629, 30)
@@ -826,7 +827,6 @@ Partial Class UcTambahPesanan
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
         Controls.Add(tlpUtama)
-        Controls.Add(pnlHeader)
         Font = New Font("Segoe UI", 10.0F)
         Name = "UcTambahPesanan"
         Size = New Size(1098, 721)
