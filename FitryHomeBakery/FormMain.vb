@@ -21,8 +21,6 @@ Public Class FormMain
         dgvProdukTerlaris.MultiSelect = False
         cmbPeriodePenjualan.SelectedIndex = 2
 
-        TestConnection()
-
     End Sub
 
     ' ===== Warna tombol sidebar =====
