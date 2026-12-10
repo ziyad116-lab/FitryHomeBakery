@@ -3,9 +3,6 @@
 Public Class FormMain
     Private Sub FormMain_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-
-
-
         dgvPesananMendatang.RowTemplate.Height = 35
         dgvPesananMendatang.RowHeadersVisible = False
         dgvPesananMendatang.AllowUserToAddRows = False
