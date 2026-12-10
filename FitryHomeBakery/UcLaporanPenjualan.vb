@@ -278,7 +278,7 @@ Public Class UcLaporanPenjualan
     Private Sub GayaHeader(rentang As IXLRange)
         rentang.Style.Font.Bold = True
         rentang.Style.Font.FontColor = XLColor.White
-        rentang.Style.Fill.BackgroundColor = XLColor.FromHtml("#49332B")
+        rentang.Style.Fill.BackgroundColor = XLColor.FromColor(Tema.Aksen)
         rentang.Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center
         rentang.Style.Alignment.Vertical = XLAlignmentVerticalValues.Center
     End Sub

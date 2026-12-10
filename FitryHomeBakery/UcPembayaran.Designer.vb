@@ -222,7 +222,7 @@ Partial Class UcPembayaran
         txtCariPembayaran.Font = New Font("Segoe UI", 10.5F)
         txtCariPembayaran.Location = New Point(24, 184)
         txtCariPembayaran.Name = "txtCariPembayaran"
-        txtCariPembayaran.PlaceholderText = "Cari nama pelanggan atau nomor pesanan..."
+        PlaceholderHelper.SetPlaceholder(txtCariPembayaran, "Cari nama pelanggan atau nomor pesanan...")
         txtCariPembayaran.Size = New Size(574, 35)
         txtCariPembayaran.TabIndex = 2
         ' 

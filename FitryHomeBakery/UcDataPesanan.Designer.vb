@@ -93,7 +93,7 @@ Partial Class UcDataPesanan
         txtCariPesanan.BorderStyle = BorderStyle.FixedSingle
         txtCariPesanan.Location = New Point(24, 16)
         txtCariPesanan.Name = "txtCariPesanan"
-        txtCariPesanan.PlaceholderText = "Cari nama pelanggan atau nomor pesanan..."
+        PlaceholderHelper.SetPlaceholder(txtCariPesanan, "Cari nama pelanggan atau nomor pesanan...")
         txtCariPesanan.Size = New Size(938, 31)
         txtCariPesanan.TabIndex = 0
         ' 

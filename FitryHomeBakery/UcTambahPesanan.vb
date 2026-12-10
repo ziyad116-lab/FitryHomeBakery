@@ -157,8 +157,8 @@ Public Class UcTambahPesanan
         Panel8.Controls.Add(lblIdPesanan)
 
         ' ===== 5. ISIAN DATA PELANGGAN =====
-        TextBox1.PlaceholderText = "Nama pelanggan"
-        TextBox2.PlaceholderText = "Nomor WhatsApp"
+        PlaceholderHelper.SetPlaceholder(TextBox1, "Nama pelanggan")
+        PlaceholderHelper.SetPlaceholder(TextBox2, "Nomor WhatsApp")
         ComboBox1.Items.AddRange(New Object() {"Belum Bayar", "DP", "Lunas"})
         SetelAwalForm()
 

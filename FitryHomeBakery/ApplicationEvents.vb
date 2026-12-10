@@ -16,9 +16,6 @@ Namespace My
     '   ' Setting the application-wide default Font:
     '   e.Font = New Font(FontFamily.GenericSansSerif, 12, FontStyle.Regular)
     '
-    '   ' Setting the HighDpiMode for the Application:
-    '   e.HighDpiMode = HighDpiMode.PerMonitorV2
-    '
     '   ' If a splash dialog is used, this sets the minimum display time:
     '   e.MinimumSplashScreenDisplayTime = 4000
     ' End Sub

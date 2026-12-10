@@ -42,7 +42,7 @@ Partial Class UcDataProduk
         txtCariProduk.Font = New Font("Segoe UI", 10.5F)
         txtCariProduk.Location = New Point(24, 64)
         txtCariProduk.Name = "txtCariProduk"
-        txtCariProduk.PlaceholderText = "Cari nama produk..."
+        PlaceholderHelper.SetPlaceholder(txtCariProduk, "Cari nama produk...")
         txtCariProduk.Size = New Size(626, 35)
         txtCariProduk.TabIndex = 1
         ' 

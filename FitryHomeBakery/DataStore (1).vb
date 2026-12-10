@@ -1,5 +1,6 @@
 Imports System.Globalization
 Imports System.IO
+Imports MySqlConnector
 
 ''' <summary>Satu item di keranjang / pesanan.</summary>
 ''' <summary>Satu item di keranjang / pesanan.</summary>
@@ -75,6 +76,27 @@ Public Module DataStore
 
         Muat()
     End Sub
+
+    Public Function AmbilKategoriRoti() As DataTable
+        Dim dt As New DataTable()
+
+        Using conn As MySqlConnection = GetConnection()
+            conn.Open()
+
+            Dim query As String =
+            "SELECT id_kategori, nama_kategori " &
+            "FROM kategori_roti " &
+            "ORDER BY id_kategori"
+
+            Using cmd As New MySqlCommand(query, conn)
+                Using adapter As New MySqlDataAdapter(cmd)
+                    adapter.Fill(dt)
+                End Using
+            End Using
+        End Using
+
+        Return dt
+    End Function
 
     ' ============================================================
     '  SIMPAN / MUAT

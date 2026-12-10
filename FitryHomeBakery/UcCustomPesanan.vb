@@ -17,15 +17,36 @@ Public Class UcCustomPesanan
         Label2.Cursor = Cursors.Hand
         Label2.Text = "Upload Referensi (klik gambar)"
 
-        ComboBox1.Items.AddRange(New Object() {"Kue Ulang Tahun", "Cupcake", "Brownies", "Hampers", "Lainnya"})
-        ComboBox2.Items.AddRange(New Object() {"Diameter 16 cm", "Diameter 18 cm", "Diameter 20 cm", "Diameter 22 cm", "Diameter 24 cm", "Lainnya"})
+        ComboBox2.Items.AddRange(New Object() {
+        "Diameter 16 cm",
+        "Diameter 18 cm",
+        "Diameter 20 cm",
+        "Diameter 22 cm",
+        "Diameter 24 cm",
+        "Lainnya"
+    })
 
-        txtNamaPelanggan.PlaceholderText = "Nama pelanggan"
-        txtNoWA.PlaceholderText = "Nomor WhatsApp"
-        TextBox1.PlaceholderText = "Contoh: pink pastel"
-        TextBox2.PlaceholderText = "Contoh: Happy Birthday Sinta"
-        TextBox3.PlaceholderText = "Harga dalam rupiah, mis. 250000"
-        TextBox4.PlaceholderText = "Catatan tambahan dari pelanggan..."
+        Try
+            ComboBox1.DataSource = DataStore.AmbilKategoriRoti()
+            ComboBox1.DisplayMember = "nama_kategori"
+            ComboBox1.ValueMember = "id_kategori"
+            ComboBox1.SelectedIndex = -1
+
+        Catch ex As Exception
+            MessageBox.Show(
+            "Gagal mengambil kategori dari database: " & ex.Message,
+            "Kesalahan Database",
+            MessageBoxButtons.OK,
+            MessageBoxIcon.Error
+        )
+        End Try
+
+        PlaceholderHelper.SetPlaceholder(txtNamaPelanggan, "Nama pelanggan")
+        PlaceholderHelper.SetPlaceholder(txtNoWA, "Nomor WhatsApp")
+        PlaceholderHelper.SetPlaceholder(TextBox1, "Contoh: pink pastel")
+        PlaceholderHelper.SetPlaceholder(TextBox2, "Contoh: Happy Birthday Sinta")
+        PlaceholderHelper.SetPlaceholder(TextBox3, "Harga dalam rupiah, mis. 250000")
+        PlaceholderHelper.SetPlaceholder(TextBox4, "Catatan tambahan dari pelanggan...")
 
         Kosongkan()
     End Sub
@@ -134,4 +155,7 @@ Public Class UcCustomPesanan
         Kosongkan()
     End Sub
 
+    Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) Handles pnlHeader.Paint
+
+    End Sub
 End Class
