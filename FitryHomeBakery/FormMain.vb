@@ -36,9 +36,10 @@ Public Class FormMain
     ' Nama berbeda dari FormMain_Load lama, jadi tidak bentrok
     Private Sub SiapkanNavigasi(sender As Object, e As EventArgs) Handles MyBase.Load
         daftarTombol = New List(Of Button) From {
-            btnBeranda, btnTambahPesanan, btnDataPesanan,
-            btnCustomPesanan, btnPembayaran, btnDataProduk, btnLaporan
-        }
+        btnBeranda, btnTambahPesanan, btnDataPesanan,
+        btnCustomPesanan, btnPembayaran, btnDataProduk, btnLaporan,
+        btnPengaturanAkun
+}
 
         ' Bungkus isi dashboard ke dalam pnlBeranda
         pnlBeranda = New Panel With {
@@ -70,6 +71,21 @@ Public Class FormMain
             b.Visible = False   ' batang contoh diganti grafik yang digambar dari data
         Next
         RapikanBeranda(Nothing, EventArgs.Empty)
+
+        ' === PENGATURAN HAK AKSES ROLE ===
+        Dim isOwner As Boolean = (UserSession.CurrentRole.Trim().ToLower() = "owner")
+
+        ' Menu yang tampil untuk SEMUA (Owner & Karyawan)
+        btnBeranda.Visible = True
+        btnMenuPesanan.Visible = True
+        btnPembayaran.Visible = True
+
+        ' Menu yang HANYA tampil untuk Owner
+        btnDataProduk.Visible = isOwner
+        btnLaporan.Visible = isOwner
+        btnPengaturanAkun.Visible = isOwner
+
+        ' Halaman awal selalu Beranda
 
         TampilkanHalaman(Nothing, "Beranda", btnBeranda)
         AturPosisiMenu()
@@ -111,10 +127,6 @@ Public Class FormMain
         End If
 
         lblJudulHalaman.Text = judul
-
-        For Each b In daftarTombol
-            b.BackColor = If(b Is tombol, warnaAktif, warnaNormal)
-        Next
 
         For Each b In daftarTombol
             Dim isSub As Boolean = (b Is btnTambahPesanan OrElse b Is btnDataPesanan OrElse b Is btnCustomPesanan)
@@ -336,7 +348,27 @@ Public Class FormMain
     Private Sub btnLaporan_Click(sender As Object, e As EventArgs) Handles btnLaporan.Click
         TampilkanHalaman(New UcLaporanPenjualan(), "Laporan Penjualan", btnLaporan)
     End Sub
+    Private Sub btnPengaturanAkun_Click(sender As Object, e As EventArgs) Handles btnPengaturanAkun.Click
+        TampilkanHalaman(New UcPengaturanAkun(), "Pengaturan Akun", btnPengaturanAkun)
+    End Sub
+    Private Sub btnLogout_Click(sender As Object, e As EventArgs) Handles btnLogout.Click
+        If MessageBox.Show("Yakin ingin logout?", "Konfirmasi", MessageBoxButtons.YesNo, MessageBoxIcon.Question) <> DialogResult.Yes Then Return
 
+        ' 1. Reset session
+        UserSession.CurrentUserId = 0
+        UserSession.CurrentNama = ""
+        UserSession.CurrentRole = ""
+
+        ' 2. Tampilkan FormLogin yang sebelumnya di-Hide
+        FormLogin.Show()
+
+        ' 3. Hancurkan FormMain tanpa memicu FormClosed (Application.Exit)
+        Me.Dispose()
+    End Sub
+
+    Private Sub FormMain_FormClosed(sender As Object, e As FormClosedEventArgs) Handles Me.FormClosed
+        Application.Exit()
+    End Sub
     Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) Handles pnlHeader.Paint
 
     End Sub
@@ -362,9 +394,14 @@ Public Class FormMain
 
         If subPesananTerbuka Then y += 4
 
-        For Each menuBawah As Button In New Button() {btnDataProduk, btnPembayaran, btnLaporan}
-            menuBawah.Top = y
-            y += jarak
+        ' Susun menu bawah HANYA yang Visible = True agar Pelunasan otomatis rapat
+        For Each menuBawah As Button In New Button() {btnDataProduk, btnPembayaran, btnLaporan, btnPengaturanAkun}
+            If menuBawah.Visible Then
+                menuBawah.Top = y
+                y += jarak
+            End If
         Next
     End Sub
+
+
 End Class

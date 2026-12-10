@@ -42,6 +42,8 @@ Partial Class FormMain
         Dim DataGridViewCellStyle14 As DataGridViewCellStyle = New DataGridViewCellStyle()
         Dim DataGridViewCellStyle15 As DataGridViewCellStyle = New DataGridViewCellStyle()
         pnlSidebar = New Panel()
+        btnLogout = New Button()
+        btnPengaturanAkun = New Button()
         btnMenuPesanan = New Button()
         btnLaporan = New Button()
         btnPembayaran = New Button()
@@ -168,6 +170,8 @@ Partial Class FormMain
         ' pnlSidebar
         ' 
         pnlSidebar.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        pnlSidebar.Controls.Add(btnLogout)
+        pnlSidebar.Controls.Add(btnPengaturanAkun)
         pnlSidebar.Controls.Add(btnMenuPesanan)
         pnlSidebar.Controls.Add(btnLaporan)
         pnlSidebar.Controls.Add(btnPembayaran)
@@ -183,6 +187,41 @@ Partial Class FormMain
         pnlSidebar.Name = "pnlSidebar"
         pnlSidebar.Size = New Size(240, 682)
         pnlSidebar.TabIndex = 0
+        ' 
+        ' btnLogout
+        ' 
+        btnLogout.Anchor = AnchorStyles.Bottom Or AnchorStyles.Left
+        btnLogout.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnLogout.Cursor = Cursors.Hand
+        btnLogout.FlatAppearance.BorderSize = 0
+        btnLogout.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnLogout.FlatStyle = FlatStyle.Flat
+        btnLogout.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnLogout.ForeColor = Color.White
+        btnLogout.Location = New Point(16, 628)
+        btnLogout.Name = "btnLogout"
+        btnLogout.Size = New Size(210, 45)
+        btnLogout.TabIndex = 11
+        btnLogout.Text = "Logout"
+        btnLogout.TextAlign = ContentAlignment.MiddleLeft
+        btnLogout.UseVisualStyleBackColor = False
+        ' 
+        ' btnPengaturanAkun
+        ' 
+        btnPengaturanAkun.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
+        btnPengaturanAkun.Cursor = Cursors.Hand
+        btnPengaturanAkun.FlatAppearance.BorderSize = 0
+        btnPengaturanAkun.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(96), CByte(68), CByte(58))
+        btnPengaturanAkun.FlatStyle = FlatStyle.Flat
+        btnPengaturanAkun.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnPengaturanAkun.ForeColor = Color.White
+        btnPengaturanAkun.Location = New Point(16, 339)
+        btnPengaturanAkun.Name = "btnPengaturanAkun"
+        btnPengaturanAkun.Size = New Size(210, 45)
+        btnPengaturanAkun.TabIndex = 10
+        btnPengaturanAkun.Text = "Pengaturan Akun"
+        btnPengaturanAkun.TextAlign = ContentAlignment.MiddleLeft
+        btnPengaturanAkun.UseVisualStyleBackColor = False
         ' 
         ' btnMenuPesanan
         ' 
@@ -420,7 +459,7 @@ Partial Class FormMain
         dgvProdukTerlaris.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
         DataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleCenter
         DataGridViewCellStyle2.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle2.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle2.Font = New Font("Segoe UI", 10F)
         DataGridViewCellStyle2.ForeColor = Color.White
         DataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
         DataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText
@@ -693,7 +732,7 @@ Partial Class FormMain
         dgvPesananMendatang.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
         DataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleCenter
         DataGridViewCellStyle8.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DataGridViewCellStyle8.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        DataGridViewCellStyle8.Font = New Font("Segoe UI", 10F)
         DataGridViewCellStyle8.ForeColor = Color.White
         DataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
         DataGridViewCellStyle8.SelectionForeColor = SystemColors.HighlightText
@@ -1171,5 +1210,7 @@ Partial Class FormMain
     Friend WithEvents pnlBannerBeranda As Panel
     Friend WithEvents btnMenuPesanan As Button
     Friend WithEvents btnLaporan As Button
+    Friend WithEvents btnLogout As Button
+    Friend WithEvents btnPengaturanAkun As Button
 
 End Class
