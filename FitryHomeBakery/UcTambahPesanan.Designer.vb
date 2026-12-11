@@ -22,1085 +22,839 @@ Partial Class UcTambahPesanan
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Panel8 = New Panel()
-        btnBatal = New Button()
-        lblJamAmbil = New Label()
-        dtpJamAmbil = New DateTimePicker()
-        btnSimpan = New Button()
-        DateTimePicker2 = New DateTimePicker()
-        Label26 = New Label()
-        DateTimePicker1 = New DateTimePicker()
-        Label25 = New Label()
-        TextBox2 = New TextBox()
-        TextBox1 = New TextBox()
-        Label24 = New Label()
-        ComboBox1 = New ComboBox()
-        Label23 = New Label()
-        Label22 = New Label()
-        Label21 = New Label()
-        Label20 = New Label()
-        Panel7 = New Panel()
-        FlowLayoutPanel1 = New FlowLayoutPanel()
-        Label18 = New Label()
-        Label19 = New Label()
-        Label17 = New Label()
-        Label16 = New Label()
-        Label15 = New Label()
-        Label14 = New Label()
-        Label13 = New Label()
-        Label12 = New Label()
-        Label11 = New Label()
-        Label10 = New Label()
-        Label9 = New Label()
-        Label8 = New Label()
-        pnlKatalog = New Panel()
-        Panel5 = New Panel()
-        Label7 = New Label()
-        Button12 = New Button()
-        Button6 = New Button()
-        lblHargaPizzaMini = New Label()
-        PictureBox5 = New PictureBox()
-        lblNamaPizzaMini = New Label()
-        Panel6 = New Panel()
-        Label6 = New Label()
-        Button11 = New Button()
-        Button5 = New Button()
-        lblHargaBoluKetanHitam = New Label()
-        PictureBox6 = New PictureBox()
-        lblNamaBoluKetanHitam = New Label()
-        Panel4 = New Panel()
-        Label5 = New Label()
-        Button10 = New Button()
-        Button4 = New Button()
-        lblHargaAsinan = New Label()
-        picAsinan = New PictureBox()
-        lblNamaAsinan = New Label()
-        Panel3 = New Panel()
-        Label4 = New Label()
-        Button9 = New Button()
-        Button3 = New Button()
-        lblHargaBrownies = New Label()
-        picBrownies = New PictureBox()
-        lblNamaBrownies = New Label()
-        Panel2 = New Panel()
-        Label3 = New Label()
-        Button8 = New Button()
-        Button2 = New Button()
-        lblHargaDonat = New Label()
-        picDonat = New PictureBox()
-        lblNamaDonat = New Label()
-        Panel1 = New Panel()
-        Label2 = New Label()
-        Button7 = New Button()
-        Button1 = New Button()
-        lblHargaBolen = New Label()
-        picBolen = New PictureBox()
-        lblNamaBolen = New Label()
-        Label1 = New Label()
-        pnlHeader = New Panel()
-        lblDeskripsiHalaman = New Label()
-        Panel8.SuspendLayout()
-        Panel7.SuspendLayout()
-        FlowLayoutPanel1.SuspendLayout()
-        pnlKatalog.SuspendLayout()
-        Panel5.SuspendLayout()
-        CType(PictureBox5, ComponentModel.ISupportInitialize).BeginInit()
-        Panel6.SuspendLayout()
-        CType(PictureBox6, ComponentModel.ISupportInitialize).BeginInit()
-        Panel4.SuspendLayout()
-        CType(picAsinan, ComponentModel.ISupportInitialize).BeginInit()
-        Panel3.SuspendLayout()
-        CType(picBrownies, ComponentModel.ISupportInitialize).BeginInit()
-        Panel2.SuspendLayout()
-        CType(picDonat, ComponentModel.ISupportInitialize).BeginInit()
-        Panel1.SuspendLayout()
-        CType(picBolen, ComponentModel.ISupportInitialize).BeginInit()
-        pnlHeader.SuspendLayout()
-        SuspendLayout()
-        ' 
-        ' Panel8
-        ' 
-        Panel8.AutoSizeMode = AutoSizeMode.GrowAndShrink
-        Panel8.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel8.Controls.Add(btnBatal)
-        Panel8.Controls.Add(lblJamAmbil)
-        Panel8.Controls.Add(dtpJamAmbil)
-        Panel8.Controls.Add(btnSimpan)
-        Panel8.Controls.Add(DateTimePicker2)
-        Panel8.Controls.Add(Label26)
-        Panel8.Controls.Add(DateTimePicker1)
-        Panel8.Controls.Add(Label25)
-        Panel8.Controls.Add(TextBox2)
-        Panel8.Controls.Add(TextBox1)
-        Panel8.Controls.Add(Label24)
-        Panel8.Controls.Add(ComboBox1)
-        Panel8.Controls.Add(Label23)
-        Panel8.Controls.Add(Label22)
-        Panel8.Controls.Add(Label21)
-        Panel8.Controls.Add(Label20)
-        Panel8.Dock = DockStyle.Bottom
-        Panel8.Location = New Point(0, 466)
-        Panel8.Name = "Panel8"
-        Panel8.Size = New Size(789, 255)
-        Panel8.TabIndex = 8
-        ' 
-        ' btnBatal
-        ' 
-        btnBatal.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
-        btnBatal.BackColor = Color.FromArgb(CByte(230), CByte(231), CByte(236))
-        btnBatal.Cursor = Cursors.Hand
-        btnBatal.FlatAppearance.BorderSize = 0
-        btnBatal.FlatStyle = FlatStyle.Flat
-        btnBatal.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnBatal.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        btnBatal.Location = New Point(454, 198)
-        btnBatal.Name = "btnBatal"
-        btnBatal.Size = New Size(150, 44)
-        btnBatal.TabIndex = 7
-        btnBatal.Text = "Batal"
-        btnBatal.UseVisualStyleBackColor = False
-        ' 
-        ' lblJamAmbil
-        ' 
-        lblJamAmbil.AutoSize = True
-        lblJamAmbil.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblJamAmbil.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
-        lblJamAmbil.Location = New Point(410, 154)
-        lblJamAmbil.Name = "lblJamAmbil"
-        lblJamAmbil.Size = New Size(101, 25)
-        lblJamAmbil.TabIndex = 25
-        lblJamAmbil.Text = "Jam Ambil"
-        ' 
-        ' dtpJamAmbil
-        ' 
-        dtpJamAmbil.Format = DateTimePickerFormat.Time
-        dtpJamAmbil.Location = New Point(520, 148)
-        dtpJamAmbil.Name = "dtpJamAmbil"
-        dtpJamAmbil.ShowUpDown = True
-        dtpJamAmbil.Size = New Size(244, 34)
-        dtpJamAmbil.TabIndex = 6
-        ' 
-        ' btnSimpan
-        ' 
-        btnSimpan.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
-        btnSimpan.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        btnSimpan.Cursor = Cursors.Hand
-        btnSimpan.FlatAppearance.BorderSize = 0
-        btnSimpan.FlatStyle = FlatStyle.Flat
-        btnSimpan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnSimpan.ForeColor = Color.White
-        btnSimpan.Location = New Point(614, 198)
-        btnSimpan.Name = "btnSimpan"
-        btnSimpan.Size = New Size(150, 44)
-        btnSimpan.TabIndex = 8
-        btnSimpan.Text = "Simpan"
-        btnSimpan.UseVisualStyleBackColor = False
-        ' 
-        ' DateTimePicker2
-        ' 
-        DateTimePicker2.Format = DateTimePickerFormat.Short
-        DateTimePicker2.Location = New Point(520, 100)
-        DateTimePicker2.Name = "DateTimePicker2"
-        DateTimePicker2.Size = New Size(244, 34)
-        DateTimePicker2.TabIndex = 5
-        ' 
-        ' Label26
-        ' 
-        Label26.AutoSize = True
-        Label26.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label26.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
-        Label26.Location = New Point(410, 106)
-        Label26.Name = "Label26"
-        Label26.Size = New Size(92, 25)
-        Label26.TabIndex = 21
-        Label26.Text = "Tgl Ambil"
-        ' 
-        ' DateTimePicker1
-        ' 
-        DateTimePicker1.Format = DateTimePickerFormat.Short
-        DateTimePicker1.Location = New Point(520, 52)
-        DateTimePicker1.Name = "DateTimePicker1"
-        DateTimePicker1.Size = New Size(244, 34)
-        DateTimePicker1.TabIndex = 4
-        ' 
-        ' Label25
-        ' 
-        Label25.AutoSize = True
-        Label25.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label25.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
-        Label25.Location = New Point(410, 58)
-        Label25.Name = "Label25"
-        Label25.Size = New Size(91, 25)
-        Label25.TabIndex = 19
-        Label25.Text = "Tgl Pesan"
-        ' 
-        ' TextBox2
-        ' 
-        TextBox2.Location = New Point(150, 100)
-        TextBox2.Name = "TextBox2"
-        TextBox2.Size = New Size(230, 34)
-        TextBox2.TabIndex = 2
-        ' 
-        ' TextBox1
-        ' 
-        TextBox1.Location = New Point(150, 52)
-        TextBox1.Name = "TextBox1"
-        TextBox1.Size = New Size(230, 34)
-        TextBox1.TabIndex = 1
-        ' 
-        ' Label24
-        ' 
-        Label24.AutoSize = True
-        Label24.Location = New Point(165, 45)
-        Label24.Name = "Label24"
-        Label24.Size = New Size(0, 28)
-        Label24.TabIndex = 16
-        ' 
-        ' ComboBox1
-        ' 
-        ComboBox1.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBox1.FormattingEnabled = True
-        ComboBox1.Location = New Point(150, 148)
-        ComboBox1.Name = "ComboBox1"
-        ComboBox1.Size = New Size(230, 36)
-        ComboBox1.TabIndex = 3
-        ' 
-        ' Label23
-        ' 
-        Label23.AutoSize = True
-        Label23.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label23.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
-        Label23.Location = New Point(20, 154)
-        Label23.Name = "Label23"
-        Label23.Size = New Size(117, 25)
-        Label23.TabIndex = 14
-        Label23.Text = "Pembayaran"
-        ' 
-        ' Label22
-        ' 
-        Label22.AutoSize = True
-        Label22.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label22.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
-        Label22.Location = New Point(20, 106)
-        Label22.Name = "Label22"
-        Label22.Size = New Size(72, 25)
-        Label22.TabIndex = 13
-        Label22.Text = "No WA"
-        ' 
-        ' Label21
-        ' 
-        Label21.AutoSize = True
-        Label21.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label21.ForeColor = Color.FromArgb(CByte(96), CByte(92), CByte(98))
-        Label21.Location = New Point(20, 58)
-        Label21.Name = "Label21"
-        Label21.Size = New Size(62, 25)
-        Label21.TabIndex = 12
-        Label21.Text = "Nama"
-        ' 
-        ' Label20
-        ' 
-        Label20.AutoSize = True
-        Label20.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label20.ForeColor = Color.FromArgb(CByte(60), CByte(56), CByte(58))
-        Label20.Location = New Point(20, 10)
-        Label20.Name = "Label20"
-        Label20.Size = New Size(194, 32)
-        Label20.TabIndex = 2
-        Label20.Text = "Data Pelanggan"
-        ' 
-        ' Panel7
-        ' 
-        Panel7.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel7.Controls.Add(FlowLayoutPanel1)
-        Panel7.Controls.Add(Label17)
-        Panel7.Controls.Add(Label16)
-        Panel7.Controls.Add(Label15)
-        Panel7.Controls.Add(Label14)
-        Panel7.Controls.Add(Label13)
-        Panel7.Controls.Add(Label12)
-        Panel7.Controls.Add(Label11)
-        Panel7.Controls.Add(Label10)
-        Panel7.Controls.Add(Label9)
-        Panel7.Controls.Add(Label8)
-        Panel7.Dock = DockStyle.Right
-        Panel7.Location = New Point(789, 0)
-        Panel7.Name = "Panel7"
-        Panel7.Size = New Size(309, 721)
-        Panel7.TabIndex = 7
-        ' 
-        ' FlowLayoutPanel1
-        ' 
-        FlowLayoutPanel1.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        FlowLayoutPanel1.Controls.Add(Label18)
-        FlowLayoutPanel1.Controls.Add(Label19)
-        FlowLayoutPanel1.Dock = DockStyle.Bottom
-        FlowLayoutPanel1.ForeColor = Color.White
-        FlowLayoutPanel1.Location = New Point(0, 675)
-        FlowLayoutPanel1.Name = "FlowLayoutPanel1"
-        FlowLayoutPanel1.Size = New Size(309, 46)
-        FlowLayoutPanel1.TabIndex = 20
-        ' 
-        ' Label18
-        ' 
-        Label18.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label18.ForeColor = Color.White
-        Label18.Location = New Point(3, 0)
-        Label18.Name = "Label18"
-        Label18.Size = New Size(74, 42)
-        Label18.TabIndex = 21
-        Label18.Text = "Total"
-        Label18.TextAlign = ContentAlignment.MiddleLeft
-        ' 
-        ' Label19
-        ' 
-        Label19.Anchor = AnchorStyles.Top Or AnchorStyles.Right
-        Label19.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label19.Location = New Point(83, 3)
-        Label19.Margin = New Padding(3)
-        Label19.Name = "Label19"
-        Label19.Size = New Size(205, 38)
-        Label19.TabIndex = 22
-        Label19.Text = "Rp0"
-        Label19.TextAlign = ContentAlignment.MiddleRight
-        ' 
-        ' Label17
-        ' 
-        Label17.AutoSize = True
-        Label17.Location = New Point(217, 116)
-        Label17.Name = "Label17"
-        Label17.Size = New Size(0, 28)
-        Label17.TabIndex = 19
-        Label17.Visible = False
-        ' 
-        ' Label16
-        ' 
-        Label16.AutoSize = True
-        Label16.Location = New Point(217, 85)
-        Label16.Name = "Label16"
-        Label16.Size = New Size(0, 28)
-        Label16.TabIndex = 18
-        Label16.Visible = False
-        ' 
-        ' Label15
-        ' 
-        Label15.AutoSize = True
-        Label15.Location = New Point(165, 116)
-        Label15.Name = "Label15"
-        Label15.Size = New Size(0, 28)
-        Label15.TabIndex = 17
-        Label15.Visible = False
-        ' 
-        ' Label14
-        ' 
-        Label14.AutoSize = True
-        Label14.Location = New Point(165, 85)
-        Label14.Name = "Label14"
-        Label14.Size = New Size(0, 28)
-        Label14.TabIndex = 16
-        Label14.Visible = False
-        ' 
-        ' Label13
-        ' 
-        Label13.AutoSize = True
-        Label13.Location = New Point(3, 116)
-        Label13.Name = "Label13"
-        Label13.Size = New Size(0, 28)
-        Label13.TabIndex = 15
-        Label13.Visible = False
-        ' 
-        ' Label12
-        ' 
-        Label12.AutoSize = True
-        Label12.Location = New Point(6, 85)
-        Label12.Name = "Label12"
-        Label12.Size = New Size(0, 28)
-        Label12.TabIndex = 14
-        Label12.Visible = False
-        ' 
-        ' Label11
-        ' 
-        Label11.AutoSize = True
-        Label11.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label11.ForeColor = Color.White
-        Label11.Location = New Point(217, 45)
-        Label11.Name = "Label11"
-        Label11.Size = New Size(64, 25)
-        Label11.TabIndex = 13
-        Label11.Text = "Harga"
-        Label11.Visible = False
-        ' 
-        ' Label10
-        ' 
-        Label10.AutoSize = True
-        Label10.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label10.ForeColor = Color.White
-        Label10.Location = New Point(148, 45)
-        Label10.Name = "Label10"
-        Label10.Size = New Size(43, 25)
-        Label10.TabIndex = 12
-        Label10.Text = "Qty"
-        Label10.Visible = False
-        ' 
-        ' Label9
-        ' 
-        Label9.AutoSize = True
-        Label9.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label9.ForeColor = Color.White
-        Label9.Location = New Point(9, 45)
-        Label9.Name = "Label9"
-        Label9.Size = New Size(73, 25)
-        Label9.TabIndex = 11
-        Label9.Text = "Produk"
-        Label9.Visible = False
-        ' 
-        ' Label8
-        ' 
-        Label8.AutoSize = True
-        Label8.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label8.ForeColor = Color.FromArgb(CByte(60), CByte(56), CByte(58))
-        Label8.Location = New Point(20, 10)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(232, 32)
-        Label8.TabIndex = 10
-        Label8.Text = "Keranjang Pesanan"
-        ' 
-        ' pnlKatalog
-        ' 
-        pnlKatalog.AutoScroll = True
-        pnlKatalog.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        pnlKatalog.Controls.Add(Panel5)
-        pnlKatalog.Controls.Add(Panel6)
-        pnlKatalog.Controls.Add(Panel4)
-        pnlKatalog.Controls.Add(Panel3)
-        pnlKatalog.Controls.Add(Panel2)
-        pnlKatalog.Controls.Add(Panel1)
-        pnlKatalog.Controls.Add(Label1)
-        pnlKatalog.Dock = DockStyle.Fill
-        pnlKatalog.Location = New Point(0, 48)
-        pnlKatalog.Name = "pnlKatalog"
-        pnlKatalog.Padding = New Padding(10)
-        pnlKatalog.Size = New Size(789, 418)
-        pnlKatalog.TabIndex = 6
-        ' 
-        ' Panel5
-        ' 
-        Panel5.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel5.Controls.Add(Label7)
-        Panel5.Controls.Add(Button12)
-        Panel5.Controls.Add(Button6)
-        Panel5.Controls.Add(lblHargaPizzaMini)
-        Panel5.Controls.Add(PictureBox5)
-        Panel5.Controls.Add(lblNamaPizzaMini)
-        Panel5.Location = New Point(202, 329)
-        Panel5.Margin = New Padding(5)
-        Panel5.Name = "Panel5"
-        Panel5.Size = New Size(170, 255)
-        Panel5.TabIndex = 9
-        ' 
-        ' Label7
-        ' 
-        Label7.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        Label7.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label7.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        Label7.Location = New Point(49, 217)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(70, 26)
-        Label7.TabIndex = 8
-        Label7.Text = "0"
-        Label7.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Button12
-        ' 
-        Button12.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button12.Cursor = Cursors.Hand
-        Button12.FlatAppearance.BorderSize = 0
-        Button12.FlatStyle = FlatStyle.Flat
-        Button12.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button12.ForeColor = Color.White
-        Button12.Location = New Point(10, 213)
-        Button12.Name = "Button12"
-        Button12.Size = New Size(35, 35)
-        Button12.TabIndex = 7
-        Button12.Text = "-"
-        Button12.UseVisualStyleBackColor = False
-        ' 
-        ' Button6
-        ' 
-        Button6.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button6.Cursor = Cursors.Hand
-        Button6.FlatAppearance.BorderSize = 0
-        Button6.FlatStyle = FlatStyle.Flat
-        Button6.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button6.ForeColor = Color.White
-        Button6.Location = New Point(125, 213)
-        Button6.Name = "Button6"
-        Button6.Size = New Size(35, 35)
-        Button6.TabIndex = 6
-        Button6.Text = "+"
-        Button6.UseVisualStyleBackColor = False
-        ' 
-        ' lblHargaPizzaMini
-        ' 
-        lblHargaPizzaMini.AutoSize = True
-        lblHargaPizzaMini.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
-        lblHargaPizzaMini.ForeColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        lblHargaPizzaMini.Location = New Point(10, 187)
-        lblHargaPizzaMini.Name = "lblHargaPizzaMini"
-        lblHargaPizzaMini.Size = New Size(96, 25)
-        lblHargaPizzaMini.TabIndex = 2
-        lblHargaPizzaMini.Text = "Rp20.000"
-        ' 
-        ' PictureBox5
-        ' 
-        PictureBox5.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        PictureBox5.ErrorImage = My.Resources.Resources._6
-        PictureBox5.Image = My.Resources.Resources._6
-        PictureBox5.Location = New Point(10, 9)
-        PictureBox5.Name = "PictureBox5"
-        PictureBox5.Size = New Size(150, 147)
-        PictureBox5.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBox5.TabIndex = 0
-        PictureBox5.TabStop = False
-        ' 
-        ' lblNamaPizzaMini
-        ' 
-        lblNamaPizzaMini.AutoSize = True
-        lblNamaPizzaMini.Font = New Font("Segoe UI Semibold", 9.5F)
-        lblNamaPizzaMini.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        lblNamaPizzaMini.Location = New Point(10, 162)
-        lblNamaPizzaMini.Name = "lblNamaPizzaMini"
-        lblNamaPizzaMini.Size = New Size(100, 25)
-        lblNamaPizzaMini.TabIndex = 1
-        lblNamaPizzaMini.Text = "Pizza Mini"
-        ' 
-        ' Panel6
-        ' 
-        Panel6.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel6.Controls.Add(Label6)
-        Panel6.Controls.Add(Button11)
-        Panel6.Controls.Add(Button5)
-        Panel6.Controls.Add(lblHargaBoluKetanHitam)
-        Panel6.Controls.Add(PictureBox6)
-        Panel6.Controls.Add(lblNamaBoluKetanHitam)
-        Panel6.Location = New Point(16, 329)
-        Panel6.Margin = New Padding(5)
-        Panel6.Name = "Panel6"
-        Panel6.Size = New Size(170, 255)
-        Panel6.TabIndex = 8
-        ' 
-        ' Label6
-        ' 
-        Label6.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        Label6.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label6.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        Label6.Location = New Point(49, 217)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(70, 26)
-        Label6.TabIndex = 10
-        Label6.Text = "0"
-        Label6.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Button11
-        ' 
-        Button11.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button11.Cursor = Cursors.Hand
-        Button11.FlatAppearance.BorderSize = 0
-        Button11.FlatStyle = FlatStyle.Flat
-        Button11.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button11.ForeColor = Color.White
-        Button11.Location = New Point(10, 213)
-        Button11.Name = "Button11"
-        Button11.Size = New Size(35, 35)
-        Button11.TabIndex = 9
-        Button11.Text = "-"
-        Button11.UseVisualStyleBackColor = False
-        ' 
-        ' Button5
-        ' 
-        Button5.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button5.Cursor = Cursors.Hand
-        Button5.FlatAppearance.BorderSize = 0
-        Button5.FlatStyle = FlatStyle.Flat
-        Button5.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button5.ForeColor = Color.White
-        Button5.Location = New Point(125, 213)
-        Button5.Name = "Button5"
-        Button5.Size = New Size(35, 35)
-        Button5.TabIndex = 8
-        Button5.Text = "+"
-        Button5.UseVisualStyleBackColor = False
-        ' 
-        ' lblHargaBoluKetanHitam
-        ' 
-        lblHargaBoluKetanHitam.AutoSize = True
-        lblHargaBoluKetanHitam.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
-        lblHargaBoluKetanHitam.ForeColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        lblHargaBoluKetanHitam.Location = New Point(10, 187)
-        lblHargaBoluKetanHitam.Name = "lblHargaBoluKetanHitam"
-        lblHargaBoluKetanHitam.Size = New Size(96, 25)
-        lblHargaBoluKetanHitam.TabIndex = 2
-        lblHargaBoluKetanHitam.Text = "Rp20.000"
-        ' 
-        ' PictureBox6
-        ' 
-        PictureBox6.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        PictureBox6.ErrorImage = My.Resources.Resources._5
-        PictureBox6.Image = My.Resources.Resources._5
-        PictureBox6.Location = New Point(10, 9)
-        PictureBox6.Name = "PictureBox6"
-        PictureBox6.Size = New Size(150, 147)
-        PictureBox6.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBox6.TabIndex = 0
-        PictureBox6.TabStop = False
-        ' 
-        ' lblNamaBoluKetanHitam
-        ' 
-        lblNamaBoluKetanHitam.AutoSize = True
-        lblNamaBoluKetanHitam.Font = New Font("Segoe UI Semibold", 9.5F)
-        lblNamaBoluKetanHitam.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        lblNamaBoluKetanHitam.Location = New Point(10, 162)
-        lblNamaBoluKetanHitam.Name = "lblNamaBoluKetanHitam"
-        lblNamaBoluKetanHitam.Size = New Size(163, 25)
-        lblNamaBoluKetanHitam.TabIndex = 1
-        lblNamaBoluKetanHitam.Text = "Bolu Ketan Hitam"
-        ' 
-        ' Panel4
-        ' 
-        Panel4.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel4.Controls.Add(Label5)
-        Panel4.Controls.Add(Button10)
-        Panel4.Controls.Add(Button4)
-        Panel4.Controls.Add(lblHargaAsinan)
-        Panel4.Controls.Add(picAsinan)
-        Panel4.Controls.Add(lblNamaAsinan)
-        Panel4.Location = New Point(574, 58)
-        Panel4.Margin = New Padding(5)
-        Panel4.Name = "Panel4"
-        Panel4.Size = New Size(170, 255)
-        Panel4.TabIndex = 6
-        ' 
-        ' Label5
-        ' 
-        Label5.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        Label5.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label5.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        Label5.Location = New Point(51, 217)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(70, 26)
-        Label5.TabIndex = 9
-        Label5.Text = "0"
-        Label5.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Button10
-        ' 
-        Button10.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button10.Cursor = Cursors.Hand
-        Button10.FlatAppearance.BorderSize = 0
-        Button10.FlatStyle = FlatStyle.Flat
-        Button10.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button10.ForeColor = Color.White
-        Button10.Location = New Point(10, 213)
-        Button10.Name = "Button10"
-        Button10.Size = New Size(35, 35)
-        Button10.TabIndex = 7
-        Button10.Text = "-"
-        Button10.UseVisualStyleBackColor = False
-        ' 
-        ' Button4
-        ' 
-        Button4.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button4.Cursor = Cursors.Hand
-        Button4.FlatAppearance.BorderSize = 0
-        Button4.FlatStyle = FlatStyle.Flat
-        Button4.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button4.ForeColor = Color.White
-        Button4.Location = New Point(125, 213)
-        Button4.Name = "Button4"
-        Button4.Size = New Size(35, 35)
-        Button4.TabIndex = 7
-        Button4.Text = "+"
-        Button4.UseVisualStyleBackColor = False
-        ' 
-        ' lblHargaAsinan
-        ' 
-        lblHargaAsinan.AutoSize = True
-        lblHargaAsinan.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
-        lblHargaAsinan.ForeColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        lblHargaAsinan.Location = New Point(10, 187)
-        lblHargaAsinan.Name = "lblHargaAsinan"
-        lblHargaAsinan.Size = New Size(96, 25)
-        lblHargaAsinan.TabIndex = 2
-        lblHargaAsinan.Text = "Rp20.000"
-        ' 
-        ' picAsinan
-        ' 
-        picAsinan.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        picAsinan.Image = My.Resources.Resources._4
-        picAsinan.Location = New Point(10, 9)
-        picAsinan.Name = "picAsinan"
-        picAsinan.Size = New Size(150, 147)
-        picAsinan.SizeMode = PictureBoxSizeMode.Zoom
-        picAsinan.TabIndex = 0
-        picAsinan.TabStop = False
-        ' 
-        ' lblNamaAsinan
-        ' 
-        lblNamaAsinan.AutoSize = True
-        lblNamaAsinan.Font = New Font("Segoe UI Semibold", 9.5F)
-        lblNamaAsinan.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        lblNamaAsinan.Location = New Point(10, 162)
-        lblNamaAsinan.Name = "lblNamaAsinan"
-        lblNamaAsinan.Size = New Size(151, 25)
-        lblNamaAsinan.TabIndex = 1
-        lblNamaAsinan.Text = "Asinan Kiamboy"
-        ' 
-        ' Panel3
-        ' 
-        Panel3.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel3.Controls.Add(Label4)
-        Panel3.Controls.Add(Button9)
-        Panel3.Controls.Add(Button3)
-        Panel3.Controls.Add(lblHargaBrownies)
-        Panel3.Controls.Add(picBrownies)
-        Panel3.Controls.Add(lblNamaBrownies)
-        Panel3.Location = New Point(388, 58)
-        Panel3.Margin = New Padding(5)
-        Panel3.Name = "Panel3"
-        Panel3.Size = New Size(170, 255)
-        Panel3.TabIndex = 5
-        ' 
-        ' Label4
-        ' 
-        Label4.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        Label4.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label4.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        Label4.Location = New Point(49, 217)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(70, 26)
-        Label4.TabIndex = 8
-        Label4.Text = "0"
-        Label4.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Button9
-        ' 
-        Button9.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button9.Cursor = Cursors.Hand
-        Button9.FlatAppearance.BorderSize = 0
-        Button9.FlatStyle = FlatStyle.Flat
-        Button9.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button9.ForeColor = Color.White
-        Button9.Location = New Point(10, 213)
-        Button9.Name = "Button9"
-        Button9.Size = New Size(35, 35)
-        Button9.TabIndex = 7
-        Button9.Text = "-"
-        Button9.UseVisualStyleBackColor = False
-        ' 
-        ' Button3
-        ' 
-        Button3.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button3.Cursor = Cursors.Hand
-        Button3.FlatAppearance.BorderSize = 0
-        Button3.FlatStyle = FlatStyle.Flat
-        Button3.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button3.ForeColor = Color.White
-        Button3.Location = New Point(125, 213)
-        Button3.Name = "Button3"
-        Button3.Size = New Size(35, 35)
-        Button3.TabIndex = 6
-        Button3.Text = "+"
-        Button3.UseVisualStyleBackColor = False
-        ' 
-        ' lblHargaBrownies
-        ' 
-        lblHargaBrownies.AutoSize = True
-        lblHargaBrownies.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
-        lblHargaBrownies.ForeColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        lblHargaBrownies.Location = New Point(10, 187)
-        lblHargaBrownies.Name = "lblHargaBrownies"
-        lblHargaBrownies.Size = New Size(96, 25)
-        lblHargaBrownies.TabIndex = 2
-        lblHargaBrownies.Text = "Rp35.000"
-        ' 
-        ' picBrownies
-        ' 
-        picBrownies.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        picBrownies.Image = My.Resources.Resources._3
-        picBrownies.Location = New Point(10, 9)
-        picBrownies.Name = "picBrownies"
-        picBrownies.Size = New Size(150, 147)
-        picBrownies.SizeMode = PictureBoxSizeMode.Zoom
-        picBrownies.TabIndex = 0
-        picBrownies.TabStop = False
-        ' 
-        ' lblNamaBrownies
-        ' 
-        lblNamaBrownies.AutoSize = True
-        lblNamaBrownies.Font = New Font("Segoe UI Semibold", 9.5F)
-        lblNamaBrownies.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        lblNamaBrownies.Location = New Point(10, 162)
-        lblNamaBrownies.Name = "lblNamaBrownies"
-        lblNamaBrownies.Size = New Size(89, 25)
-        lblNamaBrownies.TabIndex = 1
-        lblNamaBrownies.Text = "Brownies"
-        ' 
-        ' Panel2
-        ' 
-        Panel2.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel2.Controls.Add(Label3)
-        Panel2.Controls.Add(Button8)
-        Panel2.Controls.Add(Button2)
-        Panel2.Controls.Add(lblHargaDonat)
-        Panel2.Controls.Add(picDonat)
-        Panel2.Controls.Add(lblNamaDonat)
-        Panel2.Location = New Point(202, 58)
-        Panel2.Margin = New Padding(5)
-        Panel2.Name = "Panel2"
-        Panel2.Size = New Size(170, 255)
-        Panel2.TabIndex = 4
-        ' 
-        ' Label3
-        ' 
-        Label3.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        Label3.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label3.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        Label3.Location = New Point(49, 217)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(70, 26)
-        Label3.TabIndex = 7
-        Label3.Text = "0"
-        Label3.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Button8
-        ' 
-        Button8.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button8.Cursor = Cursors.Hand
-        Button8.FlatAppearance.BorderSize = 0
-        Button8.FlatStyle = FlatStyle.Flat
-        Button8.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button8.ForeColor = Color.White
-        Button8.Location = New Point(10, 213)
-        Button8.Name = "Button8"
-        Button8.Size = New Size(35, 35)
-        Button8.TabIndex = 7
-        Button8.Text = "-"
-        Button8.UseVisualStyleBackColor = False
-        ' 
-        ' Button2
-        ' 
-        Button2.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button2.Cursor = Cursors.Hand
-        Button2.FlatAppearance.BorderSize = 0
-        Button2.FlatStyle = FlatStyle.Flat
-        Button2.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button2.ForeColor = Color.White
-        Button2.Location = New Point(125, 213)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(35, 35)
-        Button2.TabIndex = 5
-        Button2.Text = "+"
-        Button2.UseVisualStyleBackColor = False
-        ' 
-        ' lblHargaDonat
-        ' 
-        lblHargaDonat.AutoSize = True
-        lblHargaDonat.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
-        lblHargaDonat.ForeColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        lblHargaDonat.Location = New Point(10, 187)
-        lblHargaDonat.Name = "lblHargaDonat"
-        lblHargaDonat.Size = New Size(85, 25)
-        lblHargaDonat.TabIndex = 2
-        lblHargaDonat.Text = "Rp4.000"
-        ' 
-        ' picDonat
-        ' 
-        picDonat.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        picDonat.Image = My.Resources.Resources._2
-        picDonat.Location = New Point(10, 9)
-        picDonat.Name = "picDonat"
-        picDonat.Size = New Size(150, 147)
-        picDonat.SizeMode = PictureBoxSizeMode.Zoom
-        picDonat.TabIndex = 0
-        picDonat.TabStop = False
-        ' 
-        ' lblNamaDonat
-        ' 
-        lblNamaDonat.AutoSize = True
-        lblNamaDonat.Font = New Font("Segoe UI Semibold", 9.5F)
-        lblNamaDonat.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        lblNamaDonat.Location = New Point(10, 162)
-        lblNamaDonat.Name = "lblNamaDonat"
-        lblNamaDonat.Size = New Size(65, 25)
-        lblNamaDonat.TabIndex = 1
-        lblNamaDonat.Text = "Donat"
-        ' 
-        ' Panel1
-        ' 
-        Panel1.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(254))
-        Panel1.Controls.Add(Label2)
-        Panel1.Controls.Add(Button7)
-        Panel1.Controls.Add(Button1)
-        Panel1.Controls.Add(lblHargaBolen)
-        Panel1.Controls.Add(picBolen)
-        Panel1.Controls.Add(lblNamaBolen)
-        Panel1.Location = New Point(16, 58)
-        Panel1.Margin = New Padding(5)
-        Panel1.Name = "Panel1"
-        Panel1.Size = New Size(170, 255)
-        Panel1.TabIndex = 3
-        ' 
-        ' Label2
-        ' 
-        Label2.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        Label2.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label2.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        Label2.Location = New Point(51, 217)
-        Label2.Name = "Label2"
-        Label2.Size = New Size(70, 26)
-        Label2.TabIndex = 3
-        Label2.Text = "0"
-        Label2.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Button7
-        ' 
-        Button7.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button7.Cursor = Cursors.Hand
-        Button7.FlatAppearance.BorderSize = 0
-        Button7.FlatStyle = FlatStyle.Flat
-        Button7.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button7.ForeColor = Color.White
-        Button7.Location = New Point(10, 213)
-        Button7.Name = "Button7"
-        Button7.Size = New Size(35, 35)
-        Button7.TabIndex = 6
-        Button7.Text = "-"
-        Button7.UseVisualStyleBackColor = False
-        ' 
-        ' Button1
-        ' 
-        Button1.BackColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        Button1.Cursor = Cursors.Hand
-        Button1.FlatAppearance.BorderSize = 0
-        Button1.FlatStyle = FlatStyle.Flat
-        Button1.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Button1.ForeColor = Color.White
-        Button1.Location = New Point(125, 213)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(35, 35)
-        Button1.TabIndex = 4
-        Button1.Text = "+"
-        Button1.UseVisualStyleBackColor = False
-        ' 
-        ' lblHargaBolen
-        ' 
-        lblHargaBolen.AutoSize = True
-        lblHargaBolen.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold)
-        lblHargaBolen.ForeColor = Color.FromArgb(CByte(207), CByte(104), CByte(17))
-        lblHargaBolen.Location = New Point(10, 187)
-        lblHargaBolen.Name = "lblHargaBolen"
-        lblHargaBolen.Size = New Size(85, 25)
-        lblHargaBolen.TabIndex = 2
-        lblHargaBolen.Text = "Rp5.000"
-        ' 
-        ' picBolen
-        ' 
-        picBolen.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        picBolen.Image = My.Resources.Resources._1
-        picBolen.Location = New Point(10, 9)
-        picBolen.Name = "picBolen"
-        picBolen.Size = New Size(150, 147)
-        picBolen.SizeMode = PictureBoxSizeMode.Zoom
-        picBolen.TabIndex = 0
-        picBolen.TabStop = False
-        ' 
-        ' lblNamaBolen
-        ' 
-        lblNamaBolen.AutoSize = True
-        lblNamaBolen.Font = New Font("Segoe UI Semibold", 9.5F)
-        lblNamaBolen.ForeColor = Color.FromArgb(CByte(54), CByte(52), CByte(56))
-        lblNamaBolen.Location = New Point(10, 162)
-        lblNamaBolen.Name = "lblNamaBolen"
-        lblNamaBolen.Size = New Size(121, 25)
-        lblNamaBolen.TabIndex = 1
-        lblNamaBolen.Text = "Bolen Pisang"
-        ' 
-        ' Label1
-        ' 
-        Label1.AutoSize = True
-        Label1.Font = New Font("Segoe UI", 12.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.ForeColor = Color.FromArgb(CByte(60), CByte(56), CByte(58))
-        Label1.Location = New Point(16, 16)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(192, 32)
-        Label1.TabIndex = 1
-        Label1.Text = "Katalog Produk"
-        ' 
-        ' pnlHeader
-        ' 
-        pnlHeader.BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        pnlHeader.Controls.Add(lblDeskripsiHalaman)
-        pnlHeader.Dock = DockStyle.Top
-        pnlHeader.Location = New Point(0, 0)
-        pnlHeader.Name = "pnlHeader"
-        pnlHeader.Size = New Size(789, 48)
-        pnlHeader.TabIndex = 9
-        ' 
-        ' lblDeskripsiHalaman
-        ' 
-        lblDeskripsiHalaman.AutoSize = True
-        lblDeskripsiHalaman.Font = New Font("Segoe UI", 10.5F)
-        lblDeskripsiHalaman.ForeColor = Color.FromArgb(CByte(108), CByte(108), CByte(116))
-        lblDeskripsiHalaman.Location = New Point(24, 10)
-        lblDeskripsiHalaman.Name = "lblDeskripsiHalaman"
-        lblDeskripsiHalaman.Size = New Size(629, 30)
-        lblDeskripsiHalaman.TabIndex = 0
-        lblDeskripsiHalaman.Text = "Pilih produk dan isi data pelanggan untuk mencatat pesanan baru."
-        ' 
-        ' UcTambahPesanan
-        ' 
-        AutoScaleDimensions = New SizeF(11.0F, 28.0F)
-        AutoScaleMode = AutoScaleMode.Font
-        BackColor = Color.FromArgb(CByte(240), CByte(241), CByte(244))
-        Controls.Add(pnlKatalog)
-        Controls.Add(Panel8)
-        Controls.Add(pnlHeader)
-        Controls.Add(Panel7)
-        Font = New Font("Segoe UI", 10.0F)
-        Name = "UcTambahPesanan"
-        Size = New Size(1098, 721)
-        Panel8.ResumeLayout(False)
-        Panel8.PerformLayout()
-        Panel7.ResumeLayout(False)
-        Panel7.PerformLayout()
-        FlowLayoutPanel1.ResumeLayout(False)
-        pnlKatalog.ResumeLayout(False)
-        pnlKatalog.PerformLayout()
-        Panel5.ResumeLayout(False)
-        Panel5.PerformLayout()
-        CType(PictureBox5, ComponentModel.ISupportInitialize).EndInit()
-        Panel6.ResumeLayout(False)
-        Panel6.PerformLayout()
-        CType(PictureBox6, ComponentModel.ISupportInitialize).EndInit()
-        Panel4.ResumeLayout(False)
-        Panel4.PerformLayout()
-        CType(picAsinan, ComponentModel.ISupportInitialize).EndInit()
-        Panel3.ResumeLayout(False)
-        Panel3.PerformLayout()
-        CType(picBrownies, ComponentModel.ISupportInitialize).EndInit()
-        Panel2.ResumeLayout(False)
-        Panel2.PerformLayout()
-        CType(picDonat, ComponentModel.ISupportInitialize).EndInit()
-        Panel1.ResumeLayout(False)
-        Panel1.PerformLayout()
-        CType(picBolen, ComponentModel.ISupportInitialize).EndInit()
-        pnlHeader.ResumeLayout(False)
-        pnlHeader.PerformLayout()
-        ResumeLayout(False)
+        Me.tlpUtama = New System.Windows.Forms.TableLayoutPanel()
+        Me.Panel7 = New System.Windows.Forms.Panel()
+        Me.pnlIsiKeranjang = New System.Windows.Forms.Panel()
+        Me.flpKeranjang = New System.Windows.Forms.FlowLayoutPanel()
+        Me.pnlJudulKeranjang = New System.Windows.Forms.Panel()
+        Me.tlpJudulKeranjang = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblJudulProduk = New System.Windows.Forms.Label()
+        Me.lblJudulQty = New System.Windows.Forms.Label()
+        Me.lblJudulSubtotal = New System.Windows.Forms.Label()
+        Me.FlowLayoutPanel1 = New System.Windows.Forms.FlowLayoutPanel()
+        Me.Label18 = New System.Windows.Forms.Label()
+        Me.Label19 = New System.Windows.Forms.Label()
+        Me.Label8 = New System.Windows.Forms.Label()
+        Me.Panel8 = New System.Windows.Forms.Panel()
+        Me.lblIdPesanan = New System.Windows.Forms.Label()
+        Me.btnBatal = New System.Windows.Forms.Button()
+        Me.lblJamAmbil = New System.Windows.Forms.Label()
+        Me.dtpJamAmbil = New System.Windows.Forms.DateTimePicker()
+        Me.btnSimpan = New System.Windows.Forms.Button()
+        Me.DateTimePicker2 = New System.Windows.Forms.DateTimePicker()
+        Me.Label26 = New System.Windows.Forms.Label()
+        Me.DateTimePicker1 = New System.Windows.Forms.DateTimePicker()
+        Me.Label25 = New System.Windows.Forms.Label()
+        Me.TextBox2 = New System.Windows.Forms.TextBox()
+        Me.TextBox1 = New System.Windows.Forms.TextBox()
+        Me.ComboBox1 = New System.Windows.Forms.ComboBox()
+        Me.Label23 = New System.Windows.Forms.Label()
+        Me.Label22 = New System.Windows.Forms.Label()
+        Me.Label21 = New System.Windows.Forms.Label()
+        Me.Label20 = New System.Windows.Forms.Label()
+        Me.pnlKatalog = New System.Windows.Forms.Panel()
+        Me.flpDaftar = New System.Windows.Forms.FlowLayoutPanel()
+        Me.tlpBarisContoh = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblContohNama = New System.Windows.Forms.Label()
+        Me.lblContohKategori = New System.Windows.Forms.Label()
+        Me.lblContohHarga = New System.Windows.Forms.Label()
+        Me.lblContohStatus = New System.Windows.Forms.Label()
+        Me.btnContohMin = New System.Windows.Forms.Button()
+        Me.lblContohQty = New System.Windows.Forms.Label()
+        Me.btnContohPlus = New System.Windows.Forms.Button()
+        Me.lblTidakAda = New System.Windows.Forms.Label()
+        Me.pnlJudulKatalog = New System.Windows.Forms.Panel()
+        Me.tlpJudulKatalog = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblJudulNama = New System.Windows.Forms.Label()
+        Me.lblJudulKategori = New System.Windows.Forms.Label()
+        Me.lblJudulHarga = New System.Windows.Forms.Label()
+        Me.lblJudulStatus = New System.Windows.Forms.Label()
+        Me.lblJudulJumlah = New System.Windows.Forms.Label()
+        Me.tlpFilter = New System.Windows.Forms.TableLayoutPanel()
+        Me.txtCari = New System.Windows.Forms.TextBox()
+        Me.cmbKategori = New System.Windows.Forms.ComboBox()
+        Me.Label1 = New System.Windows.Forms.Label()
+        Me.pnlHeader = New System.Windows.Forms.Panel()
+        Me.lblDeskripsiHalaman = New System.Windows.Forms.Label()
+        Me.tlpUtama.SuspendLayout()
+        Me.Panel7.SuspendLayout()
+        Me.pnlIsiKeranjang.SuspendLayout()
+        Me.pnlJudulKeranjang.SuspendLayout()
+        Me.tlpJudulKeranjang.SuspendLayout()
+        Me.FlowLayoutPanel1.SuspendLayout()
+        Me.Panel8.SuspendLayout()
+        Me.pnlKatalog.SuspendLayout()
+        Me.flpDaftar.SuspendLayout()
+        Me.tlpBarisContoh.SuspendLayout()
+        Me.pnlJudulKatalog.SuspendLayout()
+        Me.tlpJudulKatalog.SuspendLayout()
+        Me.tlpFilter.SuspendLayout()
+        Me.pnlHeader.SuspendLayout()
+        Me.SuspendLayout()
+        '
+        'tlpUtama
+        '
+        Me.tlpUtama.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.tlpUtama.ColumnCount = 2
+        Me.tlpUtama.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 64.0!))
+        Me.tlpUtama.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 36.0!))
+        Me.tlpUtama.Controls.Add(Me.Panel7, 1, 0)
+        Me.tlpUtama.Controls.Add(Me.Panel8, 0, 1)
+        Me.tlpUtama.Controls.Add(Me.pnlKatalog, 0, 0)
+        Me.tlpUtama.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpUtama.Location = New System.Drawing.Point(0, 0)
+        Me.tlpUtama.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpUtama.Name = "tlpUtama"
+        Me.tlpUtama.RowCount = 2
+        Me.tlpUtama.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpUtama.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 275.0!))
+        Me.tlpUtama.Size = New System.Drawing.Size(1098, 721)
+        Me.tlpUtama.TabIndex = 10
+        '
+        'Panel7
+        '
+        Me.Panel7.BackColor = System.Drawing.Color.White
+        Me.Panel7.Controls.Add(Me.pnlIsiKeranjang)
+        Me.Panel7.Controls.Add(Me.FlowLayoutPanel1)
+        Me.Panel7.Controls.Add(Me.Label8)
+        Me.Panel7.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Panel7.Location = New System.Drawing.Point(710, 8)
+        Me.Panel7.Margin = New System.Windows.Forms.Padding(8)
+        Me.Panel7.Name = "Panel7"
+        Me.tlpUtama.SetRowSpan(Me.Panel7, 2)
+        Me.Panel7.Size = New System.Drawing.Size(380, 705)
+        Me.Panel7.TabIndex = 7
+        '
+        'pnlIsiKeranjang
+        '
+        Me.pnlIsiKeranjang.BackColor = System.Drawing.Color.White
+        Me.pnlIsiKeranjang.Controls.Add(Me.flpKeranjang)
+        Me.pnlIsiKeranjang.Controls.Add(Me.pnlJudulKeranjang)
+        Me.pnlIsiKeranjang.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.pnlIsiKeranjang.Location = New System.Drawing.Point(0, 56)
+        Me.pnlIsiKeranjang.Name = "pnlIsiKeranjang"
+        Me.pnlIsiKeranjang.Size = New System.Drawing.Size(380, 599)
+        Me.pnlIsiKeranjang.TabIndex = 23
+        '
+        'flpKeranjang
+        '
+        Me.flpKeranjang.AutoScroll = True
+        Me.flpKeranjang.BackColor = System.Drawing.Color.White
+        Me.flpKeranjang.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.flpKeranjang.FlowDirection = System.Windows.Forms.FlowDirection.TopDown
+        Me.flpKeranjang.Location = New System.Drawing.Point(0, 38)
+        Me.flpKeranjang.Name = "flpKeranjang"
+        Me.flpKeranjang.Padding = New System.Windows.Forms.Padding(12, 8, 12, 4)
+        Me.flpKeranjang.Size = New System.Drawing.Size(380, 561)
+        Me.flpKeranjang.TabIndex = 1
+        Me.flpKeranjang.WrapContents = False
+        '
+        'pnlJudulKeranjang
+        '
+        Me.pnlJudulKeranjang.BackColor = System.Drawing.Color.White
+        Me.pnlJudulKeranjang.Controls.Add(Me.tlpJudulKeranjang)
+        Me.pnlJudulKeranjang.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlJudulKeranjang.Location = New System.Drawing.Point(0, 0)
+        Me.pnlJudulKeranjang.Name = "pnlJudulKeranjang"
+        Me.pnlJudulKeranjang.Padding = New System.Windows.Forms.Padding(12, 0, 12, 0)
+        Me.pnlJudulKeranjang.Size = New System.Drawing.Size(380, 38)
+        Me.pnlJudulKeranjang.TabIndex = 0
+        '
+        'tlpJudulKeranjang
+        '
+        Me.tlpJudulKeranjang.BackColor = System.Drawing.Color.White
+        Me.tlpJudulKeranjang.ColumnCount = 3
+        Me.tlpJudulKeranjang.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50.0!))
+        Me.tlpJudulKeranjang.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 15.0!))
+        Me.tlpJudulKeranjang.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 35.0!))
+        Me.tlpJudulKeranjang.Controls.Add(Me.lblJudulProduk, 0, 0)
+        Me.tlpJudulKeranjang.Controls.Add(Me.lblJudulQty, 1, 0)
+        Me.tlpJudulKeranjang.Controls.Add(Me.lblJudulSubtotal, 2, 0)
+        Me.tlpJudulKeranjang.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpJudulKeranjang.Location = New System.Drawing.Point(12, 0)
+        Me.tlpJudulKeranjang.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpJudulKeranjang.Name = "tlpJudulKeranjang"
+        Me.tlpJudulKeranjang.RowCount = 1
+        Me.tlpJudulKeranjang.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpJudulKeranjang.Size = New System.Drawing.Size(356, 38)
+        Me.tlpJudulKeranjang.TabIndex = 0
+        '
+        'lblJudulProduk
+        '
+        Me.lblJudulProduk.AutoEllipsis = True
+        Me.lblJudulProduk.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulProduk.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulProduk.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulProduk.Location = New System.Drawing.Point(0, 0)
+        Me.lblJudulProduk.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulProduk.Name = "lblJudulProduk"
+        Me.lblJudulProduk.Size = New System.Drawing.Size(178, 38)
+        Me.lblJudulProduk.TabIndex = 0
+        Me.lblJudulProduk.Text = "Produk"
+        Me.lblJudulProduk.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblJudulQty
+        '
+        Me.lblJudulQty.AutoEllipsis = True
+        Me.lblJudulQty.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulQty.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulQty.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulQty.Location = New System.Drawing.Point(178, 0)
+        Me.lblJudulQty.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulQty.Name = "lblJudulQty"
+        Me.lblJudulQty.Size = New System.Drawing.Size(53, 38)
+        Me.lblJudulQty.TabIndex = 1
+        Me.lblJudulQty.Text = "Qty"
+        Me.lblJudulQty.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'lblJudulSubtotal
+        '
+        Me.lblJudulSubtotal.AutoEllipsis = True
+        Me.lblJudulSubtotal.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulSubtotal.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulSubtotal.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulSubtotal.Location = New System.Drawing.Point(231, 0)
+        Me.lblJudulSubtotal.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulSubtotal.Name = "lblJudulSubtotal"
+        Me.lblJudulSubtotal.Size = New System.Drawing.Size(125, 38)
+        Me.lblJudulSubtotal.TabIndex = 2
+        Me.lblJudulSubtotal.Text = "Subtotal"
+        Me.lblJudulSubtotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        '
+        'FlowLayoutPanel1
+        '
+        Me.FlowLayoutPanel1.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.FlowLayoutPanel1.Controls.Add(Me.Label18)
+        Me.FlowLayoutPanel1.Controls.Add(Me.Label19)
+        Me.FlowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Bottom
+        Me.FlowLayoutPanel1.ForeColor = System.Drawing.Color.White
+        Me.FlowLayoutPanel1.Location = New System.Drawing.Point(0, 655)
+        Me.FlowLayoutPanel1.Name = "FlowLayoutPanel1"
+        Me.FlowLayoutPanel1.Size = New System.Drawing.Size(380, 50)
+        Me.FlowLayoutPanel1.TabIndex = 20
+        Me.FlowLayoutPanel1.WrapContents = False
+        '
+        'Label18
+        '
+        Me.Label18.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label18.ForeColor = System.Drawing.Color.White
+        Me.Label18.Location = New System.Drawing.Point(3, 0)
+        Me.Label18.Name = "Label18"
+        Me.Label18.Size = New System.Drawing.Size(74, 42)
+        Me.Label18.TabIndex = 21
+        Me.Label18.Text = "Total"
+        Me.Label18.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'Label19
+        '
+        Me.Label19.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Label19.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label19.Location = New System.Drawing.Point(83, 3)
+        Me.Label19.Margin = New System.Windows.Forms.Padding(3)
+        Me.Label19.Name = "Label19"
+        Me.Label19.Size = New System.Drawing.Size(285, 38)
+        Me.Label19.TabIndex = 22
+        Me.Label19.Text = "Rp0"
+        Me.Label19.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        '
+        'Label8
+        '
+        Me.Label8.BackColor = System.Drawing.Color.White
+        Me.Label8.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Label8.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label8.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.Label8.Location = New System.Drawing.Point(0, 0)
+        Me.Label8.Name = "Label8"
+        Me.Label8.Size = New System.Drawing.Size(380, 56)
+        Me.Label8.TabIndex = 10
+        Me.Label8.Text = "Keranjang Pesanan"
+        Me.Label8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'Panel8
+        '
+        Me.Panel8.BackColor = System.Drawing.Color.White
+        Me.Panel8.Controls.Add(Me.lblIdPesanan)
+        Me.Panel8.Controls.Add(Me.btnBatal)
+        Me.Panel8.Controls.Add(Me.lblJamAmbil)
+        Me.Panel8.Controls.Add(Me.dtpJamAmbil)
+        Me.Panel8.Controls.Add(Me.btnSimpan)
+        Me.Panel8.Controls.Add(Me.DateTimePicker2)
+        Me.Panel8.Controls.Add(Me.Label26)
+        Me.Panel8.Controls.Add(Me.DateTimePicker1)
+        Me.Panel8.Controls.Add(Me.Label25)
+        Me.Panel8.Controls.Add(Me.TextBox2)
+        Me.Panel8.Controls.Add(Me.TextBox1)
+        Me.Panel8.Controls.Add(Me.ComboBox1)
+        Me.Panel8.Controls.Add(Me.Label23)
+        Me.Panel8.Controls.Add(Me.Label22)
+        Me.Panel8.Controls.Add(Me.Label21)
+        Me.Panel8.Controls.Add(Me.Label20)
+        Me.Panel8.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Panel8.Location = New System.Drawing.Point(16, 454)
+        Me.Panel8.Margin = New System.Windows.Forms.Padding(16, 8, 8, 8)
+        Me.Panel8.Name = "Panel8"
+        Me.Panel8.Size = New System.Drawing.Size(678, 259)
+        Me.Panel8.TabIndex = 8
+        '
+        'lblIdPesanan
+        '
+        Me.lblIdPesanan.AutoSize = True
+        Me.lblIdPesanan.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblIdPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblIdPesanan.Location = New System.Drawing.Point(254, 14)
+        Me.lblIdPesanan.Name = "lblIdPesanan"
+        Me.lblIdPesanan.Size = New System.Drawing.Size(0, 30)
+        Me.lblIdPesanan.TabIndex = 26
+        '
+        'btnBatal
+        '
+        Me.btnBatal.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.btnBatal.BackColor = System.Drawing.Color.FromArgb(CType(CType(190, Byte), Integer), CType(CType(112, Byte), Integer), CType(CType(105, Byte), Integer))
+        Me.btnBatal.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnBatal.FlatAppearance.BorderSize = 0
+        Me.btnBatal.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnBatal.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnBatal.ForeColor = System.Drawing.Color.White
+        Me.btnBatal.Location = New System.Drawing.Point(343, 202)
+        Me.btnBatal.Name = "btnBatal"
+        Me.btnBatal.Size = New System.Drawing.Size(150, 44)
+        Me.btnBatal.TabIndex = 7
+        Me.btnBatal.Text = "Batal"
+        Me.btnBatal.UseVisualStyleBackColor = False
+        '
+        'lblJamAmbil
+        '
+        Me.lblJamAmbil.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.lblJamAmbil.AutoSize = True
+        Me.lblJamAmbil.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblJamAmbil.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.lblJamAmbil.Location = New System.Drawing.Point(375, 154)
+        Me.lblJamAmbil.Name = "lblJamAmbil"
+        Me.lblJamAmbil.Size = New System.Drawing.Size(101, 25)
+        Me.lblJamAmbil.TabIndex = 25
+        Me.lblJamAmbil.Text = "Jam Ambil"
+        '
+        'dtpJamAmbil
+        '
+        Me.dtpJamAmbil.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.dtpJamAmbil.Format = System.Windows.Forms.DateTimePickerFormat.Time
+        Me.dtpJamAmbil.Location = New System.Drawing.Point(485, 148)
+        Me.dtpJamAmbil.Name = "dtpJamAmbil"
+        Me.dtpJamAmbil.ShowUpDown = True
+        Me.dtpJamAmbil.Size = New System.Drawing.Size(158, 34)
+        Me.dtpJamAmbil.TabIndex = 6
+        '
+        'btnSimpan
+        '
+        Me.btnSimpan.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.btnSimpan.BackColor = System.Drawing.Color.FromArgb(CType(CType(107, Byte), Integer), CType(CType(143, Byte), Integer), CType(CType(116, Byte), Integer))
+        Me.btnSimpan.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnSimpan.FlatAppearance.BorderSize = 0
+        Me.btnSimpan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnSimpan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnSimpan.ForeColor = System.Drawing.Color.White
+        Me.btnSimpan.Location = New System.Drawing.Point(503, 202)
+        Me.btnSimpan.Name = "btnSimpan"
+        Me.btnSimpan.Size = New System.Drawing.Size(150, 44)
+        Me.btnSimpan.TabIndex = 8
+        Me.btnSimpan.Text = "Simpan"
+        Me.btnSimpan.UseVisualStyleBackColor = False
+        '
+        'DateTimePicker2
+        '
+        Me.DateTimePicker2.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.DateTimePicker2.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
+        Me.DateTimePicker2.Location = New System.Drawing.Point(485, 100)
+        Me.DateTimePicker2.Name = "DateTimePicker2"
+        Me.DateTimePicker2.Size = New System.Drawing.Size(158, 34)
+        Me.DateTimePicker2.TabIndex = 5
+        '
+        'Label26
+        '
+        Me.Label26.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Label26.AutoSize = True
+        Me.Label26.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label26.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label26.Location = New System.Drawing.Point(375, 106)
+        Me.Label26.Name = "Label26"
+        Me.Label26.Size = New System.Drawing.Size(92, 25)
+        Me.Label26.TabIndex = 21
+        Me.Label26.Text = "Tgl Ambil"
+        '
+        'DateTimePicker1
+        '
+        Me.DateTimePicker1.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.DateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
+        Me.DateTimePicker1.Location = New System.Drawing.Point(485, 52)
+        Me.DateTimePicker1.Name = "DateTimePicker1"
+        Me.DateTimePicker1.Size = New System.Drawing.Size(158, 34)
+        Me.DateTimePicker1.TabIndex = 4
+        '
+        'Label25
+        '
+        Me.Label25.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.Label25.AutoSize = True
+        Me.Label25.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label25.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label25.Location = New System.Drawing.Point(375, 58)
+        Me.Label25.Name = "Label25"
+        Me.Label25.Size = New System.Drawing.Size(91, 25)
+        Me.Label25.TabIndex = 19
+        Me.Label25.Text = "Tgl Pesan"
+        '
+        'TextBox2
+        '
+        Me.TextBox2.Location = New System.Drawing.Point(150, 100)
+        Me.TextBox2.Name = "TextBox2"
+        Me.TextBox2.Size = New System.Drawing.Size(200, 34)
+        Me.TextBox2.TabIndex = 2
+        '
+        'TextBox1
+        '
+        Me.TextBox1.Location = New System.Drawing.Point(150, 52)
+        Me.TextBox1.Name = "TextBox1"
+        Me.TextBox1.Size = New System.Drawing.Size(200, 34)
+        Me.TextBox1.TabIndex = 1
+        '
+        'ComboBox1
+        '
+        Me.ComboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.ComboBox1.FormattingEnabled = True
+        Me.ComboBox1.Items.AddRange(New Object() {"Belum Bayar", "DP", "Lunas"})
+        Me.ComboBox1.Location = New System.Drawing.Point(150, 148)
+        Me.ComboBox1.Name = "ComboBox1"
+        Me.ComboBox1.Size = New System.Drawing.Size(200, 36)
+        Me.ComboBox1.TabIndex = 3
+        '
+        'Label23
+        '
+        Me.Label23.AutoSize = True
+        Me.Label23.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label23.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label23.Location = New System.Drawing.Point(20, 154)
+        Me.Label23.Name = "Label23"
+        Me.Label23.Size = New System.Drawing.Size(117, 25)
+        Me.Label23.TabIndex = 14
+        Me.Label23.Text = "Pembayaran"
+        '
+        'Label22
+        '
+        Me.Label22.AutoSize = True
+        Me.Label22.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label22.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label22.Location = New System.Drawing.Point(20, 106)
+        Me.Label22.Name = "Label22"
+        Me.Label22.Size = New System.Drawing.Size(72, 25)
+        Me.Label22.TabIndex = 13
+        Me.Label22.Text = "No WA"
+        '
+        'Label21
+        '
+        Me.Label21.AutoSize = True
+        Me.Label21.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label21.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label21.Location = New System.Drawing.Point(20, 58)
+        Me.Label21.Name = "Label21"
+        Me.Label21.Size = New System.Drawing.Size(62, 25)
+        Me.Label21.TabIndex = 12
+        Me.Label21.Text = "Nama"
+        '
+        'Label20
+        '
+        Me.Label20.AutoSize = True
+        Me.Label20.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label20.ForeColor = System.Drawing.Color.FromArgb(CType(CType(60, Byte), Integer), CType(CType(56, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.Label20.Location = New System.Drawing.Point(20, 10)
+        Me.Label20.Name = "Label20"
+        Me.Label20.Size = New System.Drawing.Size(194, 32)
+        Me.Label20.TabIndex = 2
+        Me.Label20.Text = "Data Pelanggan"
+        '
+        'pnlKatalog
+        '
+        Me.pnlKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.pnlKatalog.Controls.Add(Me.flpDaftar)
+        Me.pnlKatalog.Controls.Add(Me.pnlJudulKatalog)
+        Me.pnlKatalog.Controls.Add(Me.tlpFilter)
+        Me.pnlKatalog.Controls.Add(Me.Label1)
+        Me.pnlKatalog.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.pnlKatalog.Location = New System.Drawing.Point(3, 3)
+        Me.pnlKatalog.Name = "pnlKatalog"
+        Me.pnlKatalog.Padding = New System.Windows.Forms.Padding(10)
+        Me.pnlKatalog.Size = New System.Drawing.Size(696, 440)
+        Me.pnlKatalog.TabIndex = 6
+        '
+        'flpDaftar
+        '
+        Me.flpDaftar.AutoScroll = True
+        Me.flpDaftar.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.flpDaftar.Controls.Add(Me.tlpBarisContoh)
+        Me.flpDaftar.Controls.Add(Me.lblTidakAda)
+        Me.flpDaftar.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.flpDaftar.FlowDirection = System.Windows.Forms.FlowDirection.TopDown
+        Me.flpDaftar.Location = New System.Drawing.Point(10, 150)
+        Me.flpDaftar.Name = "flpDaftar"
+        Me.flpDaftar.Padding = New System.Windows.Forms.Padding(10, 6, 10, 4)
+        Me.flpDaftar.Size = New System.Drawing.Size(676, 280)
+        Me.flpDaftar.TabIndex = 4
+        Me.flpDaftar.WrapContents = False
+        '
+        'tlpBarisContoh
+        '
+        Me.tlpBarisContoh.BackColor = System.Drawing.Color.White
+        Me.tlpBarisContoh.ColumnCount = 7
+        Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30.0!))
+        Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 14.0!))
+        Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16.0!))
+        Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20.0!))
+        Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 8.0!))
+        Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 6.0!))
+        Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 6.0!))
+        Me.tlpBarisContoh.Controls.Add(Me.lblContohNama, 0, 0)
+        Me.tlpBarisContoh.Controls.Add(Me.lblContohKategori, 1, 0)
+        Me.tlpBarisContoh.Controls.Add(Me.lblContohHarga, 2, 0)
+        Me.tlpBarisContoh.Controls.Add(Me.lblContohStatus, 3, 0)
+        Me.tlpBarisContoh.Controls.Add(Me.btnContohMin, 4, 0)
+        Me.tlpBarisContoh.Controls.Add(Me.lblContohQty, 5, 0)
+        Me.tlpBarisContoh.Controls.Add(Me.btnContohPlus, 6, 0)
+        Me.tlpBarisContoh.Location = New System.Drawing.Point(10, 6)
+        Me.tlpBarisContoh.Margin = New System.Windows.Forms.Padding(0, 0, 0, 10)
+        Me.tlpBarisContoh.Name = "tlpBarisContoh"
+        Me.tlpBarisContoh.RowCount = 1
+        Me.tlpBarisContoh.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpBarisContoh.Size = New System.Drawing.Size(640, 70)
+        Me.tlpBarisContoh.TabIndex = 0
+        '
+        'lblContohNama
+        '
+        Me.lblContohNama.AutoEllipsis = True
+        Me.lblContohNama.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblContohNama.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!)
+        Me.lblContohNama.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblContohNama.Location = New System.Drawing.Point(0, 0)
+        Me.lblContohNama.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblContohNama.Name = "lblContohNama"
+        Me.lblContohNama.Padding = New System.Windows.Forms.Padding(16, 0, 0, 0)
+        Me.lblContohNama.Size = New System.Drawing.Size(192, 70)
+        Me.lblContohNama.TabIndex = 0
+        Me.lblContohNama.Text = "Bolen Pisang"
+        Me.lblContohNama.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblContohKategori
+        '
+        Me.lblContohKategori.AutoEllipsis = True
+        Me.lblContohKategori.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblContohKategori.Font = New System.Drawing.Font("Segoe UI", 9.5!)
+        Me.lblContohKategori.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblContohKategori.Location = New System.Drawing.Point(192, 0)
+        Me.lblContohKategori.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblContohKategori.Name = "lblContohKategori"
+        Me.lblContohKategori.Size = New System.Drawing.Size(89, 70)
+        Me.lblContohKategori.TabIndex = 1
+        Me.lblContohKategori.Text = "Bolen"
+        Me.lblContohKategori.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblContohHarga
+        '
+        Me.lblContohHarga.AutoEllipsis = True
+        Me.lblContohHarga.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblContohHarga.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblContohHarga.ForeColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(82, Byte), Integer))
+        Me.lblContohHarga.Location = New System.Drawing.Point(281, 0)
+        Me.lblContohHarga.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblContohHarga.Name = "lblContohHarga"
+        Me.lblContohHarga.Size = New System.Drawing.Size(102, 70)
+        Me.lblContohHarga.TabIndex = 2
+        Me.lblContohHarga.Text = "Rp5.000"
+        Me.lblContohHarga.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblContohStatus
+        '
+        Me.lblContohStatus.BackColor = System.Drawing.Color.FromArgb(CType(CType(46, Byte), Integer), CType(CType(125, Byte), Integer), CType(CType(50, Byte), Integer))
+        Me.lblContohStatus.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblContohStatus.Font = New System.Drawing.Font("Segoe UI", 8.5!, System.Drawing.FontStyle.Bold)
+        Me.lblContohStatus.ForeColor = System.Drawing.Color.White
+        Me.lblContohStatus.Location = New System.Drawing.Point(389, 16)
+        Me.lblContohStatus.Margin = New System.Windows.Forms.Padding(6, 16, 6, 16)
+        Me.lblContohStatus.Name = "lblContohStatus"
+        Me.lblContohStatus.Size = New System.Drawing.Size(116, 38)
+        Me.lblContohStatus.TabIndex = 3
+        Me.lblContohStatus.Text = "Tersedia"
+        Me.lblContohStatus.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'btnContohMin
+        '
+        Me.btnContohMin.BackColor = System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(190, Byte), Integer), CType(CType(184, Byte), Integer))
+        Me.btnContohMin.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnContohMin.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.btnContohMin.Enabled = False
+        Me.btnContohMin.FlatAppearance.BorderSize = 0
+        Me.btnContohMin.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnContohMin.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.btnContohMin.ForeColor = System.Drawing.Color.White
+        Me.btnContohMin.Location = New System.Drawing.Point(514, 11)
+        Me.btnContohMin.Margin = New System.Windows.Forms.Padding(3, 11, 3, 11)
+        Me.btnContohMin.Name = "btnContohMin"
+        Me.btnContohMin.Size = New System.Drawing.Size(45, 48)
+        Me.btnContohMin.TabIndex = 4
+        Me.btnContohMin.Text = "-"
+        Me.btnContohMin.UseVisualStyleBackColor = False
+        '
+        'lblContohQty
+        '
+        Me.lblContohQty.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblContohQty.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblContohQty.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblContohQty.Location = New System.Drawing.Point(562, 0)
+        Me.lblContohQty.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblContohQty.Name = "lblContohQty"
+        Me.lblContohQty.Size = New System.Drawing.Size(38, 70)
+        Me.lblContohQty.TabIndex = 5
+        Me.lblContohQty.Text = "0"
+        Me.lblContohQty.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'btnContohPlus
+        '
+        Me.btnContohPlus.BackColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.btnContohPlus.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnContohPlus.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.btnContohPlus.FlatAppearance.BorderSize = 0
+        Me.btnContohPlus.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnContohPlus.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.btnContohPlus.ForeColor = System.Drawing.Color.White
+        Me.btnContohPlus.Location = New System.Drawing.Point(603, 11)
+        Me.btnContohPlus.Margin = New System.Windows.Forms.Padding(3, 11, 3, 11)
+        Me.btnContohPlus.Name = "btnContohPlus"
+        Me.btnContohPlus.Size = New System.Drawing.Size(34, 48)
+        Me.btnContohPlus.TabIndex = 6
+        Me.btnContohPlus.Text = "+"
+        Me.btnContohPlus.UseVisualStyleBackColor = False
+        '
+        'lblTidakAda
+        '
+        Me.lblTidakAda.Font = New System.Drawing.Font("Segoe UI", 9.5!)
+        Me.lblTidakAda.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblTidakAda.Location = New System.Drawing.Point(13, 86)
+        Me.lblTidakAda.Name = "lblTidakAda"
+        Me.lblTidakAda.Size = New System.Drawing.Size(640, 64)
+        Me.lblTidakAda.TabIndex = 1
+        Me.lblTidakAda.Text = "Produk tidak ditemukan"
+        Me.lblTidakAda.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        Me.lblTidakAda.Visible = False
+        '
+        'pnlJudulKatalog
+        '
+        Me.pnlJudulKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(220, Byte), Integer))
+        Me.pnlJudulKatalog.Controls.Add(Me.tlpJudulKatalog)
+        Me.pnlJudulKatalog.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlJudulKatalog.Location = New System.Drawing.Point(10, 110)
+        Me.pnlJudulKatalog.Name = "pnlJudulKatalog"
+        Me.pnlJudulKatalog.Padding = New System.Windows.Forms.Padding(10, 0, 27, 0)
+        Me.pnlJudulKatalog.Size = New System.Drawing.Size(676, 40)
+        Me.pnlJudulKatalog.TabIndex = 3
+        '
+        'tlpJudulKatalog
+        '
+        Me.tlpJudulKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(220, Byte), Integer))
+        Me.tlpJudulKatalog.ColumnCount = 7
+        Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30.0!))
+        Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 14.0!))
+        Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16.0!))
+        Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20.0!))
+        Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 8.0!))
+        Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 6.0!))
+        Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 6.0!))
+        Me.tlpJudulKatalog.Controls.Add(Me.lblJudulNama, 0, 0)
+        Me.tlpJudulKatalog.Controls.Add(Me.lblJudulKategori, 1, 0)
+        Me.tlpJudulKatalog.Controls.Add(Me.lblJudulHarga, 2, 0)
+        Me.tlpJudulKatalog.Controls.Add(Me.lblJudulStatus, 3, 0)
+        Me.tlpJudulKatalog.Controls.Add(Me.lblJudulJumlah, 4, 0)
+        Me.tlpJudulKatalog.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.tlpJudulKatalog.Location = New System.Drawing.Point(10, 0)
+        Me.tlpJudulKatalog.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpJudulKatalog.Name = "tlpJudulKatalog"
+        Me.tlpJudulKatalog.RowCount = 1
+        Me.tlpJudulKatalog.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpJudulKatalog.Size = New System.Drawing.Size(639, 40)
+        Me.tlpJudulKatalog.TabIndex = 0
+        '
+        'lblJudulNama
+        '
+        Me.lblJudulNama.AutoEllipsis = True
+        Me.lblJudulNama.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulNama.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulNama.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulNama.Location = New System.Drawing.Point(0, 0)
+        Me.lblJudulNama.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulNama.Name = "lblJudulNama"
+        Me.lblJudulNama.Padding = New System.Windows.Forms.Padding(16, 0, 0, 0)
+        Me.lblJudulNama.Size = New System.Drawing.Size(191, 40)
+        Me.lblJudulNama.TabIndex = 0
+        Me.lblJudulNama.Text = "Nama Produk"
+        Me.lblJudulNama.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblJudulKategori
+        '
+        Me.lblJudulKategori.AutoEllipsis = True
+        Me.lblJudulKategori.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulKategori.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulKategori.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulKategori.Location = New System.Drawing.Point(191, 0)
+        Me.lblJudulKategori.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulKategori.Name = "lblJudulKategori"
+        Me.lblJudulKategori.Size = New System.Drawing.Size(89, 40)
+        Me.lblJudulKategori.TabIndex = 1
+        Me.lblJudulKategori.Text = "Kategori"
+        Me.lblJudulKategori.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblJudulHarga
+        '
+        Me.lblJudulHarga.AutoEllipsis = True
+        Me.lblJudulHarga.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulHarga.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulHarga.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulHarga.Location = New System.Drawing.Point(280, 0)
+        Me.lblJudulHarga.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulHarga.Name = "lblJudulHarga"
+        Me.lblJudulHarga.Size = New System.Drawing.Size(102, 40)
+        Me.lblJudulHarga.TabIndex = 2
+        Me.lblJudulHarga.Text = "Harga"
+        Me.lblJudulHarga.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblJudulStatus
+        '
+        Me.lblJudulStatus.AutoEllipsis = True
+        Me.lblJudulStatus.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulStatus.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulStatus.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulStatus.Location = New System.Drawing.Point(382, 0)
+        Me.lblJudulStatus.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulStatus.Name = "lblJudulStatus"
+        Me.lblJudulStatus.Size = New System.Drawing.Size(127, 40)
+        Me.lblJudulStatus.TabIndex = 3
+        Me.lblJudulStatus.Text = "Status"
+        Me.lblJudulStatus.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'lblJudulJumlah
+        '
+        Me.lblJudulJumlah.AutoEllipsis = True
+        Me.tlpJudulKatalog.SetColumnSpan(Me.lblJudulJumlah, 3)
+        Me.lblJudulJumlah.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblJudulJumlah.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulJumlah.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulJumlah.Location = New System.Drawing.Point(509, 0)
+        Me.lblJudulJumlah.Margin = New System.Windows.Forms.Padding(0)
+        Me.lblJudulJumlah.Name = "lblJudulJumlah"
+        Me.lblJudulJumlah.Size = New System.Drawing.Size(130, 40)
+        Me.lblJudulJumlah.TabIndex = 4
+        Me.lblJudulJumlah.Text = "Jumlah"
+        Me.lblJudulJumlah.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'tlpFilter
+        '
+        Me.tlpFilter.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.tlpFilter.ColumnCount = 2
+        Me.tlpFilter.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 62.0!))
+        Me.tlpFilter.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 38.0!))
+        Me.tlpFilter.Controls.Add(Me.txtCari, 0, 0)
+        Me.tlpFilter.Controls.Add(Me.cmbKategori, 1, 0)
+        Me.tlpFilter.Dock = System.Windows.Forms.DockStyle.Top
+        Me.tlpFilter.Location = New System.Drawing.Point(10, 60)
+        Me.tlpFilter.Margin = New System.Windows.Forms.Padding(0)
+        Me.tlpFilter.Name = "tlpFilter"
+        Me.tlpFilter.RowCount = 1
+        Me.tlpFilter.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.tlpFilter.Size = New System.Drawing.Size(676, 50)
+        Me.tlpFilter.TabIndex = 2
+        '
+        'txtCari
+        '
+        Me.txtCari.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.txtCari.Location = New System.Drawing.Point(10, 8)
+        Me.txtCari.Margin = New System.Windows.Forms.Padding(10, 3, 12, 3)
+        Me.txtCari.Name = "txtCari"
+        Me.txtCari.Size = New System.Drawing.Size(397, 34)
+        Me.txtCari.TabIndex = 0
+        '
+        'cmbKategori
+        '
+        Me.cmbKategori.Anchor = CType((System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.cmbKategori.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.cmbKategori.FormattingEnabled = True
+        Me.cmbKategori.Items.AddRange(New Object() {"Semua Kategori", "Bolen", "Donat", "Brownies", "Asinan", "Bolu", "Pizza"})
+        Me.cmbKategori.Location = New System.Drawing.Point(422, 11)
+        Me.cmbKategori.Margin = New System.Windows.Forms.Padding(3, 3, 10, 3)
+        Me.cmbKategori.Name = "cmbKategori"
+        Me.cmbKategori.Size = New System.Drawing.Size(244, 36)
+        Me.cmbKategori.TabIndex = 1
+        '
+        'Label1
+        '
+        Me.Label1.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Label1.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.Label1.Location = New System.Drawing.Point(10, 10)
+        Me.Label1.Name = "Label1"
+        Me.Label1.Padding = New System.Windows.Forms.Padding(10, 0, 0, 0)
+        Me.Label1.Size = New System.Drawing.Size(676, 50)
+        Me.Label1.TabIndex = 1
+        Me.Label1.Text = "Katalog Produk"
+        Me.Label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'pnlHeader
+        '
+        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(241, Byte), Integer), CType(CType(244, Byte), Integer))
+        Me.pnlHeader.Controls.Add(Me.lblDeskripsiHalaman)
+        Me.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlHeader.Location = New System.Drawing.Point(0, 0)
+        Me.pnlHeader.Name = "pnlHeader"
+        Me.pnlHeader.Size = New System.Drawing.Size(789, 48)
+        Me.pnlHeader.TabIndex = 9
+        '
+        'lblDeskripsiHalaman
+        '
+        Me.lblDeskripsiHalaman.AutoSize = True
+        Me.lblDeskripsiHalaman.Font = New System.Drawing.Font("Segoe UI", 10.5!)
+        Me.lblDeskripsiHalaman.ForeColor = System.Drawing.Color.FromArgb(CType(CType(108, Byte), Integer), CType(CType(108, Byte), Integer), CType(CType(116, Byte), Integer))
+        Me.lblDeskripsiHalaman.Location = New System.Drawing.Point(24, 10)
+        Me.lblDeskripsiHalaman.Name = "lblDeskripsiHalaman"
+        Me.lblDeskripsiHalaman.Size = New System.Drawing.Size(629, 30)
+        Me.lblDeskripsiHalaman.TabIndex = 0
+        Me.lblDeskripsiHalaman.Text = "Pilih produk dan isi data pelanggan untuk mencatat pesanan baru."
+        '
+        'UcTambahPesanan
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(11.0!, 28.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.Controls.Add(Me.tlpUtama)
+        Me.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        Me.Name = "UcTambahPesanan"
+        Me.Size = New System.Drawing.Size(1098, 721)
+        Me.tlpUtama.ResumeLayout(False)
+        Me.Panel7.ResumeLayout(False)
+        Me.pnlIsiKeranjang.ResumeLayout(False)
+        Me.pnlJudulKeranjang.ResumeLayout(False)
+        Me.tlpJudulKeranjang.ResumeLayout(False)
+        Me.FlowLayoutPanel1.ResumeLayout(False)
+        Me.Panel8.ResumeLayout(False)
+        Me.Panel8.PerformLayout()
+        Me.pnlKatalog.ResumeLayout(False)
+        Me.flpDaftar.ResumeLayout(False)
+        Me.tlpBarisContoh.ResumeLayout(False)
+        Me.pnlJudulKatalog.ResumeLayout(False)
+        Me.tlpJudulKatalog.ResumeLayout(False)
+        Me.tlpFilter.ResumeLayout(False)
+        Me.tlpFilter.PerformLayout()
+        Me.pnlHeader.ResumeLayout(False)
+        Me.pnlHeader.PerformLayout()
+        Me.ResumeLayout(False)
+
     End Sub
 
-
+    Friend WithEvents tlpUtama As TableLayoutPanel
     Friend WithEvents Panel8 As Panel
+    Friend WithEvents lblIdPesanan As Label
     Friend WithEvents lblJamAmbil As Label
     Friend WithEvents dtpJamAmbil As DateTimePicker
     Friend WithEvents pnlHeader As Panel
@@ -1113,69 +867,44 @@ Partial Class UcTambahPesanan
     Friend WithEvents Label25 As Label
     Friend WithEvents TextBox2 As TextBox
     Friend WithEvents TextBox1 As TextBox
-    Friend WithEvents Label24 As Label
     Friend WithEvents ComboBox1 As ComboBox
     Friend WithEvents Label23 As Label
     Friend WithEvents Label22 As Label
     Friend WithEvents Label21 As Label
     Friend WithEvents Label20 As Label
     Friend WithEvents Panel7 As Panel
+    Friend WithEvents pnlIsiKeranjang As Panel
+    Friend WithEvents flpKeranjang As FlowLayoutPanel
+    Friend WithEvents pnlJudulKeranjang As Panel
+    Friend WithEvents tlpJudulKeranjang As TableLayoutPanel
+    Friend WithEvents lblJudulProduk As Label
+    Friend WithEvents lblJudulQty As Label
+    Friend WithEvents lblJudulSubtotal As Label
     Friend WithEvents FlowLayoutPanel1 As FlowLayoutPanel
     Friend WithEvents Label18 As Label
     Friend WithEvents Label19 As Label
-    Friend WithEvents Label17 As Label
-    Friend WithEvents Label16 As Label
-    Friend WithEvents Label15 As Label
-    Friend WithEvents Label14 As Label
-    Friend WithEvents Label13 As Label
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label11 As Label
-    Friend WithEvents Label10 As Label
-    Friend WithEvents Label9 As Label
     Friend WithEvents Label8 As Label
     Friend WithEvents pnlKatalog As Panel
-    Friend WithEvents Panel5 As Panel
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Button12 As Button
-    Friend WithEvents Button6 As Button
-    Friend WithEvents lblHargaPizzaMini As Label
-    Friend WithEvents PictureBox5 As PictureBox
-    Friend WithEvents lblNamaPizzaMini As Label
-    Friend WithEvents Panel6 As Panel
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Button11 As Button
-    Friend WithEvents Button5 As Button
-    Friend WithEvents lblHargaBoluKetanHitam As Label
-    Friend WithEvents PictureBox6 As PictureBox
-    Friend WithEvents lblNamaBoluKetanHitam As Label
-    Friend WithEvents Panel4 As Panel
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Button10 As Button
-    Friend WithEvents Button4 As Button
-    Friend WithEvents lblHargaAsinan As Label
-    Friend WithEvents picAsinan As PictureBox
-    Friend WithEvents lblNamaAsinan As Label
-    Friend WithEvents Panel3 As Panel
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Button9 As Button
-    Friend WithEvents Button3 As Button
-    Friend WithEvents lblHargaBrownies As Label
-    Friend WithEvents picBrownies As PictureBox
-    Friend WithEvents lblNamaBrownies As Label
-    Friend WithEvents Panel2 As Panel
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Button8 As Button
-    Friend WithEvents Button2 As Button
-    Friend WithEvents lblHargaDonat As Label
-    Friend WithEvents picDonat As PictureBox
-    Friend WithEvents lblNamaDonat As Label
-    Friend WithEvents Panel1 As Panel
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Button7 As Button
-    Friend WithEvents Button1 As Button
-    Friend WithEvents lblHargaBolen As Label
-    Friend WithEvents picBolen As PictureBox
-    Friend WithEvents lblNamaBolen As Label
     Friend WithEvents Label1 As Label
+    Friend WithEvents tlpFilter As TableLayoutPanel
+    Friend WithEvents txtCari As TextBox
+    Friend WithEvents cmbKategori As ComboBox
+    Friend WithEvents pnlJudulKatalog As Panel
+    Friend WithEvents tlpJudulKatalog As TableLayoutPanel
+    Friend WithEvents lblJudulNama As Label
+    Friend WithEvents lblJudulKategori As Label
+    Friend WithEvents lblJudulHarga As Label
+    Friend WithEvents lblJudulStatus As Label
+    Friend WithEvents lblJudulJumlah As Label
+    Friend WithEvents flpDaftar As FlowLayoutPanel
+    Friend WithEvents lblTidakAda As Label
+    Friend WithEvents tlpBarisContoh As TableLayoutPanel
+    Friend WithEvents lblContohNama As Label
+    Friend WithEvents lblContohKategori As Label
+    Friend WithEvents lblContohHarga As Label
+    Friend WithEvents lblContohStatus As Label
+    Friend WithEvents btnContohMin As Button
+    Friend WithEvents lblContohQty As Label
+    Friend WithEvents btnContohPlus As Button
 
 End Class

@@ -1,47 +1,55 @@
 ﻿Imports System.Drawing
 Imports System.Globalization
 
-''' <summary>
-''' Palet warna dan format seluruh aplikasi Fitry Homebakery.
-''' Gaya: latar abu-abu muda, kartu hampir putih, satu warna aksen oranye (#cf6811).
-''' Ubah angka di bagian atas file ini untuk mengganti suasana seluruh aplikasi.
-''' </summary>
 Public Module Tema
-    ' ----- aksen -----
-    Public ReadOnly Aksen As Color = Color.FromArgb(207, 104, 17)         ' #cf6811
-    Public ReadOnly TombolUtama As Color = Aksen                          ' menu aktif, tombol utama, banner
-    Public ReadOnly TombolHover As Color = Color.FromArgb(184, 90, 10)    ' hover/ditekan di atas aksen
-    Public ReadOnly TombolTekan As Color = Color.FromArgb(250, 226, 205)  ' ditekan di atas latar terang
-    Public ReadOnly CoklatAksen As Color = Aksen                          ' nama lama: batang grafik, harga
 
-    ' ----- teks (nama "Coklat" dipertahankan agar kode lama tetap jalan) -----
-    Public ReadOnly CoklatTua As Color = Color.FromArgb(60, 56, 58)       ' judul, angka
-    Public ReadOnly CoklatSedang As Color = Color.FromArgb(96, 92, 98)    ' label field
-    Public ReadOnly TeksUtama As Color = Color.FromArgb(54, 52, 56)       ' teks umum
-    Public ReadOnly TeksRedup As Color = Color.FromArgb(108, 108, 116)    ' deskripsi / teks pendukung
-    Public ReadOnly TeksTerang As Color = Color.FromArgb(253, 251, 249)   ' teks di atas aksen
-    Public ReadOnly TeksBannerTerang As Color = Color.FromArgb(253, 244, 235)
+    ' ----- aksen utama -----
+    Public ReadOnly Aksen As Color = Color.FromArgb(197, 139, 104)       ' #C58B68
+    Public ReadOnly TombolUtama As Color = Aksen
+    Public ReadOnly TombolHover As Color = Color.FromArgb(174, 119, 88)  ' #AE7758
+    Public ReadOnly TombolTekan As Color = Color.FromArgb(233, 216, 204) ' #E9D8CC
+    Public ReadOnly CoklatAksen As Color = Aksen
+
+    ' ----- warna tombol berdasarkan fungsi -----
+    Public ReadOnly TombolSimpan As Color = Color.FromArgb(102, 134, 107)       ' #66866B
+    Public ReadOnly TombolSimpanHover As Color = Color.FromArgb(85, 116, 90)    ' #55745A
+    Public ReadOnly TombolSimpanTekan As Color = Color.FromArgb(220, 232, 220)  ' #DCE8DC
+
+    Public ReadOnly TombolBatal As Color = Color.FromArgb(185, 111, 104)        ' #B96F68
+    Public ReadOnly TombolBatalHover As Color = Color.FromArgb(164, 94, 88)     ' #A45E58
+    Public ReadOnly TombolBatalTekan As Color = Color.FromArgb(240, 222, 219)   ' #F0DEDB
+
+    ' ----- teks -----
+    Public ReadOnly CoklatTua As Color = Color.FromArgb(81, 70, 62)       ' #51463E
+    Public ReadOnly CoklatSedang As Color = Color.FromArgb(122, 104, 92) ' #7A685C
+    Public ReadOnly TeksUtama As Color = Color.FromArgb(81, 70, 62)      ' #51463E
+    Public ReadOnly TeksRedup As Color = Color.FromArgb(130, 119, 110)   ' #82776E
+    Public ReadOnly TeksTerang As Color = Color.FromArgb(255, 252, 248)  ' #FFFCF8
+    Public ReadOnly TeksBannerTerang As Color = Color.FromArgb(81, 70, 62)
 
     ' ----- latar -----
-    Public ReadOnly Krem As Color = Color.FromArgb(240, 241, 244)         ' latar halaman, baris selang-seling
-    Public ReadOnly Kartu As Color = Color.FromArgb(253, 253, 254)        ' kartu, panel, tabel
-    Public ReadOnly LatarSidebar As Color = Color.FromArgb(250, 250, 252) ' sidebar
-    Public ReadOnly LatarSubMenu As Color = Color.FromArgb(243, 243, 246) ' submenu sidebar
-    Public ReadOnly SubMenu As Color = LatarSubMenu                       ' nama lama
-    Public ReadOnly CoklatHover As Color = Color.FromArgb(253, 238, 225)  ' hover lembut (tint oranye)
-    Public ReadOnly Pasir As Color = Color.FromArgb(230, 231, 236)        ' garis tabel, baris terpilih, tombol sekunder
-    Public ReadOnly LatarTabelHeader As Color = Color.FromArgb(253, 253, 254)   ' kepala tabel: putih bersih, menyatu dengan tabel
-    Public ReadOnly TeksTabelHeader As Color = Color.FromArgb(100, 100, 108)    ' teks kepala tabel: abu lembut
-    Public ReadOnly GarisTabel As Color = Color.FromArgb(214, 216, 224)         ' garis di bawah kepala tabel
+    Public ReadOnly Krem As Color = Color.FromArgb(247, 243, 237)        ' #F7F3ED
+    Public ReadOnly Kartu As Color = Color.FromArgb(255, 252, 248)       ' #FFFCF8
+    Public ReadOnly LatarSidebar As Color = Color.FromArgb(233, 222, 209) ' #E9DED1
+    Public ReadOnly LatarSubMenu As Color = Color.FromArgb(241, 233, 225) ' #F1E9E1
+    Public ReadOnly SubMenu As Color = LatarSubMenu
+    Public ReadOnly CoklatHover As Color = Color.FromArgb(243, 229, 217) ' #F3E5D9
+    Public ReadOnly Pasir As Color = Color.FromArgb(226, 215, 204)       ' #E2D7CC
+
+    Public ReadOnly LatarTabelHeader As Color = Kartu
+    Public ReadOnly TeksTabelHeader As Color = Color.FromArgb(118, 104, 95)
+    Public ReadOnly GarisTabel As Color = Color.FromArgb(222, 213, 202)
+
     Private ReadOnly FontHeaderTabel As New Font("Segoe UI", 9.0F, FontStyle.Bold)
 
     ' ----- status -----
-    Public ReadOnly Bahaya As Color = Color.FromArgb(164, 62, 52)
-    Public ReadOnly Peringatan As Color = Color.FromArgb(150, 92, 24)
-    Public ReadOnly Sukses As Color = Color.FromArgb(46, 110, 86)
-    Public ReadOnly LatarSukses As Color = Color.FromArgb(222, 240, 230)
-    Public ReadOnly LatarPeringatan As Color = Color.FromArgb(250, 233, 216)
-    Public ReadOnly LatarBahaya As Color = Color.FromArgb(249, 228, 224)
+    Public ReadOnly Bahaya As Color = Color.FromArgb(164, 94, 88)
+    Public ReadOnly Peringatan As Color = Color.FromArgb(168, 121, 69)
+    Public ReadOnly Sukses As Color = Color.FromArgb(85, 116, 90)
+
+    Public ReadOnly LatarSukses As Color = Color.FromArgb(229, 238, 229)
+    Public ReadOnly LatarPeringatan As Color = Color.FromArgb(246, 236, 220)
+    Public ReadOnly LatarBahaya As Color = Color.FromArgb(243, 228, 225)
 
     ''' <summary>Format rupiah seragam, contoh: Rp1.250.000</summary>
     Public Function Rupiah(nilai As Decimal) As String
@@ -63,7 +71,7 @@ Public Module Tema
     End Sub
 
     Private Sub IsiBersama(d As Dictionary(Of Integer, Color))
-        Isi(d, K(233, 222, 211), Pasir)
+        Isi(d, K(233, 222, 211), LatarSidebar)
         Isi(d, K(248, 244, 238), Krem)
         Isi(d, K(117, 107, 101), TeksRedup)
         Isi(d, K(238, 228, 220), TeksBannerTerang)
@@ -164,6 +172,50 @@ Public Module Tema
                k = Kartu.ToArgb() OrElse k = Krem.ToArgb()
     End Function
 
+    Private Sub AturWarnaTombolAksi(b As Button)
+
+        Dim nama As String = b.Name.ToLowerInvariant()
+
+        Dim warna As Color
+        Dim hover As Color
+        Dim tekan As Color
+        Dim cocok As Boolean = True
+
+        If nama.Contains("simpan") OrElse
+       nama.Contains("save") OrElse
+       nama.Contains("tambah") OrElse
+       nama.Contains("konfirmasi") Then
+
+            warna = TombolSimpan
+            hover = TombolSimpanHover
+            tekan = TombolSimpanTekan
+
+        ElseIf nama.Contains("batal") OrElse
+           nama.Contains("cancel") OrElse
+           nama.Contains("hapus") OrElse
+           nama.Contains("delete") Then
+
+            warna = TombolBatal
+            hover = TombolBatalHover
+            tekan = TombolBatalTekan
+
+        Else
+            cocok = False
+        End If
+
+        If Not cocok Then Return
+
+        b.UseVisualStyleBackColor = False
+        b.FlatStyle = FlatStyle.Flat
+        b.FlatAppearance.BorderSize = 0
+
+        b.BackColor = warna
+        b.ForeColor = TeksTerang
+
+        b.FlatAppearance.MouseOverBackColor = hover
+        b.FlatAppearance.MouseDownBackColor = tekan
+
+    End Sub
     ''' <summary>
     ''' Panggil sekali di awal FormMain_Load:  Tema.Terapkan(Me)
     ''' </summary>
@@ -291,6 +343,7 @@ Public Module Tema
             Dim cc As Color = GantiLatar(b.FlatAppearance.CheckedBackColor)
             If cc <> b.FlatAppearance.CheckedBackColor Then b.FlatAppearance.CheckedBackColor = cc
             SesuaikanTombol(b)
+            AturWarnaTombolAksi(b)
         ElseIf TypeOf c Is DataGridView Then
             TerapkanGrid(DirectCast(c, DataGridView))
             Return

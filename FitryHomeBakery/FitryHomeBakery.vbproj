@@ -6,7 +6,23 @@
     <StartupObject>FitryHomeBakery.My.MyApplication</StartupObject>
     <UseWindowsForms>true</UseWindowsForms>
     <MyType>WindowsForms</MyType>
+    <ReferencePath>C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win64_x64\dotnet\</ReferencePath>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="RptLaporanPenjualan.vb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\LogoFitryHomeBakery.png" />
+    <None Remove="RptLaporanPenjualan.rpt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\LogoFitryHomeBakery.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
 
   <ItemGroup>
     <Import Include="System.Data" />
@@ -15,7 +31,9 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
     <PackageReference Include="ClosedXML" Version="0.105.1" />
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
     <PackageReference Include="MySqlConnector" Version="3.0.0" />
   </ItemGroup>
 
@@ -64,6 +82,10 @@
       <Generator>MyApplicationCodeGenerator</Generator>
       <LastGenOutput>Application.Designer.vb</LastGenOutput>
     </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Service Include="{c0c07587-41a7-46c8-8fbd-3f9c8ebe2ddc}" />
   </ItemGroup>
 
 </Project>
