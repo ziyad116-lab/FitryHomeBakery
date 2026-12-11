@@ -119,7 +119,11 @@
         ' Keranjang
         AddHandler FlowLayoutPanel1.SizeChanged, AddressOf SesuaikanTotal
         AddHandler flpKeranjang.SizeChanged,
-            Sub(s, ev) SesuaikanLebarKeranjang()
+    Sub(s, ev) SesuaikanLebarKeranjang()
+
+        ' Ukuran layout
+        Dim lebarKanan As Integer = Px(360)
+        Dim tinggiPanel8 As Integer = Panel8.Height
 
         Panel8.Dock = DockStyle.Fill
         Panel8.Margin = New Padding(16, 8, 8, 8)
