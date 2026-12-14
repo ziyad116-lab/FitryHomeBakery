@@ -22,292 +22,322 @@ Partial Class UcDataPesanan
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Dim DgvHdr As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DgvCell As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim DgvAlt As DataGridViewCellStyle = New DataGridViewCellStyle()
-        dgvDataPesanan = New DataGridView()
-        lblPetunjuk = New Label()
-        btnEditStatus = New Button()
-        btnLihatDetail = New Button()
-        btnResetFilter = New Button()
-        dtpTanggalAkhir = New DateTimePicker()
-        lblSampai = New Label()
-        dtpTanggalMulai = New DateTimePicker()
-        pnlTombol = New Panel()
-        lblTanggalAmbil = New Label()
-        btnCariPesanan = New Button()
-        txtCariPesanan = New TextBox()
-        pnlTabel = New Panel()
-        pnlFilter = New Panel()
-        cmbFilterStatus = New ComboBox()
-        pnlHeader = New Panel()
-        lblDeskripsiHalaman = New Label()
-        CType(dgvDataPesanan, ComponentModel.ISupportInitialize).BeginInit()
-        pnlTombol.SuspendLayout()
-        pnlTabel.SuspendLayout()
-        pnlFilter.SuspendLayout()
-        pnlHeader.SuspendLayout()
-        SuspendLayout()
-        ' 
-        ' pnlHeader
-        ' 
-        pnlHeader.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        pnlHeader.Controls.Add(lblDeskripsiHalaman)
-        pnlHeader.Dock = DockStyle.Top
-        pnlHeader.Location = New Point(0, 0)
-        pnlHeader.Name = "pnlHeader"
-        pnlHeader.Size = New Size(1098, 48)
-        pnlHeader.TabIndex = 3
-        ' 
-        ' lblDeskripsiHalaman
-        ' 
-        lblDeskripsiHalaman.AutoSize = True
-        lblDeskripsiHalaman.Font = New Font("Segoe UI", 10.5F)
-        lblDeskripsiHalaman.ForeColor = Color.FromArgb(CByte(238), CByte(228), CByte(220))
-        lblDeskripsiHalaman.Location = New Point(24, 10)
-        lblDeskripsiHalaman.Name = "lblDeskripsiHalaman"
-        lblDeskripsiHalaman.Size = New Size(520, 28)
-        lblDeskripsiHalaman.TabIndex = 0
-        lblDeskripsiHalaman.Text = "Lihat, cari, dan perbarui status pesanan pelanggan."
-        ' 
-        ' pnlFilter
-        ' 
-        pnlFilter.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        pnlFilter.Controls.Add(btnResetFilter)
-        pnlFilter.Controls.Add(dtpTanggalAkhir)
-        pnlFilter.Controls.Add(lblSampai)
-        pnlFilter.Controls.Add(dtpTanggalMulai)
-        pnlFilter.Controls.Add(lblTanggalAmbil)
-        pnlFilter.Controls.Add(cmbFilterStatus)
-        pnlFilter.Controls.Add(btnCariPesanan)
-        pnlFilter.Controls.Add(txtCariPesanan)
-        pnlFilter.Dock = DockStyle.Top
-        pnlFilter.Location = New Point(0, 48)
-        pnlFilter.Name = "pnlFilter"
-        pnlFilter.Size = New Size(1098, 110)
-        pnlFilter.TabIndex = 2
-        ' 
-        ' txtCariPesanan
-        ' 
-        txtCariPesanan.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
-        txtCariPesanan.BorderStyle = BorderStyle.FixedSingle
-        txtCariPesanan.Location = New Point(24, 16)
-        txtCariPesanan.Name = "txtCariPesanan"
-        PlaceholderHelper.SetPlaceholder(txtCariPesanan, "Cari nama pelanggan atau nomor pesanan...")
-        txtCariPesanan.Size = New Size(938, 31)
-        txtCariPesanan.TabIndex = 0
-        ' 
-        ' btnCariPesanan
-        ' 
-        btnCariPesanan.Anchor = AnchorStyles.Top Or AnchorStyles.Right
-        btnCariPesanan.BackColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        btnCariPesanan.Cursor = Cursors.Hand
-        btnCariPesanan.FlatAppearance.BorderSize = 0
-        btnCariPesanan.FlatStyle = FlatStyle.Flat
-        btnCariPesanan.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-        btnCariPesanan.ForeColor = Color.White
-        btnCariPesanan.Location = New Point(974, 15)
-        btnCariPesanan.Name = "btnCariPesanan"
-        btnCariPesanan.Size = New Size(100, 33)
-        btnCariPesanan.TabIndex = 1
-        btnCariPesanan.Text = "Cari"
-        btnCariPesanan.UseVisualStyleBackColor = False
-        ' 
-        ' cmbFilterStatus
-        ' 
-        cmbFilterStatus.DropDownStyle = ComboBoxStyle.DropDownList
-        cmbFilterStatus.FormattingEnabled = True
-        cmbFilterStatus.Location = New Point(24, 60)
-        cmbFilterStatus.Name = "cmbFilterStatus"
-        cmbFilterStatus.Size = New Size(160, 33)
-        cmbFilterStatus.TabIndex = 2
-        ' 
-        ' lblTanggalAmbil
-        ' 
-        lblTanggalAmbil.AutoSize = True
-        lblTanggalAmbil.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
-        lblTanggalAmbil.Location = New Point(204, 66)
-        lblTanggalAmbil.Name = "lblTanggalAmbil"
-        lblTanggalAmbil.Size = New Size(126, 25)
-        lblTanggalAmbil.TabIndex = 3
-        lblTanggalAmbil.Text = "Tanggal ambil:"
-        ' 
-        ' lblSampai
-        ' 
-        lblSampai.AutoSize = True
-        lblSampai.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
-        lblSampai.Location = New Point(476, 66)
-        lblSampai.Name = "lblSampai"
-        lblSampai.Size = New Size(126, 25)
-        lblSampai.TabIndex = 5
-        lblSampai.Text = "s/d"
-        ' 
-        ' dtpTanggalMulai
-        ' 
-        dtpTanggalMulai.Checked = False
-        dtpTanggalMulai.Format = DateTimePickerFormat.Short
-        dtpTanggalMulai.Location = New Point(336, 60)
-        dtpTanggalMulai.Name = "dtpTanggalMulai"
-        dtpTanggalMulai.ShowCheckBox = True
-        dtpTanggalMulai.Size = New Size(130, 31)
-        dtpTanggalMulai.TabIndex = 4
-        ' 
-        ' dtpTanggalAkhir
-        ' 
-        dtpTanggalAkhir.Checked = False
-        dtpTanggalAkhir.Format = DateTimePickerFormat.Short
-        dtpTanggalAkhir.Location = New Point(520, 60)
-        dtpTanggalAkhir.Name = "dtpTanggalAkhir"
-        dtpTanggalAkhir.ShowCheckBox = True
-        dtpTanggalAkhir.Size = New Size(130, 31)
-        dtpTanggalAkhir.TabIndex = 6
-        ' 
-        ' btnResetFilter
-        ' 
-        btnResetFilter.BackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        btnResetFilter.Cursor = Cursors.Hand
-        btnResetFilter.FlatAppearance.BorderSize = 0
-        btnResetFilter.FlatStyle = FlatStyle.Flat
-        btnResetFilter.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-        btnResetFilter.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnResetFilter.Location = New Point(673, 59)
-        btnResetFilter.Name = "btnResetFilter"
-        btnResetFilter.Size = New Size(90, 33)
-        btnResetFilter.TabIndex = 7
-        btnResetFilter.Text = "Reset"
-        btnResetFilter.UseVisualStyleBackColor = False
-        ' 
-        ' pnlTabel
-        ' 
-        pnlTabel.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        pnlTabel.Controls.Add(dgvDataPesanan)
-        pnlTabel.Dock = DockStyle.Fill
-        pnlTabel.Location = New Point(0, 158)
-        pnlTabel.Name = "pnlTabel"
-        pnlTabel.Padding = New Padding(24, 0, 24, 0)
-        pnlTabel.Size = New Size(1098, 499)
-        pnlTabel.TabIndex = 1
-        ' 
-        ' dgvDataPesanan
-        ' 
-        dgvDataPesanan.AllowUserToAddRows = False
-        dgvDataPesanan.AllowUserToDeleteRows = False
-        dgvDataPesanan.AllowUserToResizeRows = False
-        dgvDataPesanan.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill
-        DgvHdr.Alignment = DataGridViewContentAlignment.MiddleCenter
-        DgvHdr.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DgvHdr.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        DgvHdr.ForeColor = Color.White
-        DgvHdr.SelectionBackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DgvHdr.SelectionForeColor = Color.White
-        DgvHdr.WrapMode = DataGridViewTriState.False
-        DgvCell.Alignment = DataGridViewContentAlignment.MiddleLeft
-        DgvCell.BackColor = Color.White
-        DgvCell.Font = New Font("Segoe UI", 10.0F)
-        DgvCell.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DgvCell.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        DgvCell.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DgvAlt.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        DgvAlt.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        DgvAlt.SelectionBackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        DgvAlt.SelectionForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        dgvDataPesanan.AlternatingRowsDefaultCellStyle = DgvAlt
-        dgvDataPesanan.BackgroundColor = Color.White
-        dgvDataPesanan.BorderStyle = BorderStyle.None
-        dgvDataPesanan.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
-        dgvDataPesanan.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None
-        dgvDataPesanan.ColumnHeadersDefaultCellStyle = DgvHdr
-        dgvDataPesanan.ColumnHeadersHeight = 40
-        dgvDataPesanan.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing
-        dgvDataPesanan.DefaultCellStyle = DgvCell
-        dgvDataPesanan.EnableHeadersVisualStyles = False
-        dgvDataPesanan.GridColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        dgvDataPesanan.RowTemplate.Height = 40
-        dgvDataPesanan.Dock = DockStyle.Fill
-        dgvDataPesanan.Location = New Point(24, 0)
-        dgvDataPesanan.MultiSelect = False
-        dgvDataPesanan.Name = "dgvDataPesanan"
-        dgvDataPesanan.ReadOnly = True
-        dgvDataPesanan.RowHeadersVisible = False
-        dgvDataPesanan.SelectionMode = DataGridViewSelectionMode.FullRowSelect
-        dgvDataPesanan.Size = New Size(1050, 499)
-        dgvDataPesanan.TabIndex = 0
-        ' 
-        ' pnlTombol
-        ' 
-        pnlTombol.BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        pnlTombol.Controls.Add(lblPetunjuk)
-        pnlTombol.Controls.Add(btnEditStatus)
-        pnlTombol.Controls.Add(btnLihatDetail)
-        pnlTombol.Dock = DockStyle.Bottom
-        pnlTombol.Location = New Point(0, 657)
-        pnlTombol.Name = "pnlTombol"
-        pnlTombol.Size = New Size(1098, 64)
-        pnlTombol.TabIndex = 0
-        ' 
-        ' lblPetunjuk
-        ' 
-        lblPetunjuk.AutoSize = True
-        lblPetunjuk.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
-        lblPetunjuk.Location = New Point(24, 20)
-        lblPetunjuk.Name = "lblPetunjuk"
-        lblPetunjuk.Size = New Size(529, 25)
-        lblPetunjuk.TabIndex = 2
-        lblPetunjuk.Text = "Pilih satu pesanan di tabel. Klik 2x pada baris untuk melihat detail."
-        ' 
-        ' btnLihatDetail
-        ' 
-        btnLihatDetail.Anchor = AnchorStyles.Top Or AnchorStyles.Right
-        btnLihatDetail.BackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        btnLihatDetail.Cursor = Cursors.Hand
-        btnLihatDetail.FlatAppearance.BorderSize = 0
-        btnLihatDetail.FlatStyle = FlatStyle.Flat
-        btnLihatDetail.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-        btnLihatDetail.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnLihatDetail.Location = New Point(802, 12)
-        btnLihatDetail.Name = "btnLihatDetail"
-        btnLihatDetail.Size = New Size(130, 40)
-        btnLihatDetail.TabIndex = 1
-        btnLihatDetail.Text = "Lihat Detail"
-        btnLihatDetail.UseVisualStyleBackColor = False
-        ' 
-        ' btnEditStatus
-        ' 
-        btnEditStatus.Anchor = AnchorStyles.Top Or AnchorStyles.Right
-        btnEditStatus.BackColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        btnEditStatus.Cursor = Cursors.Hand
-        btnEditStatus.FlatAppearance.BorderSize = 0
-        btnEditStatus.FlatStyle = FlatStyle.Flat
-        btnEditStatus.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-        btnEditStatus.ForeColor = Color.White
-        btnEditStatus.Location = New Point(944, 12)
-        btnEditStatus.Name = "btnEditStatus"
-        btnEditStatus.Size = New Size(130, 40)
-        btnEditStatus.TabIndex = 0
-        btnEditStatus.Text = "Ubah Status"
-        btnEditStatus.UseVisualStyleBackColor = False
-        ' 
-        ' UcDataPesanan
-        ' 
-        AutoScaleDimensions = New SizeF(10.0F, 25.0F)
-        AutoScaleMode = AutoScaleMode.Font
-        BackColor = Color.FromArgb(CByte(248), CByte(244), CByte(238))
-        Controls.Add(pnlTabel)
-        Controls.Add(pnlTombol)
-        Controls.Add(pnlFilter)
-        Controls.Add(pnlHeader)
-        Font = New Font("Segoe UI", 10.0F)
-        Name = "UcDataPesanan"
-        Size = New Size(1098, 721)
-        CType(dgvDataPesanan, ComponentModel.ISupportInitialize).EndInit()
-        pnlTombol.ResumeLayout(False)
-        pnlTombol.PerformLayout()
-        pnlTabel.ResumeLayout(False)
-        pnlFilter.ResumeLayout(False)
-        pnlFilter.PerformLayout()
-        pnlHeader.ResumeLayout(False)
-        pnlHeader.PerformLayout()
-        ResumeLayout(False)
+        Dim DataGridViewCellStyle1 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle2 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle3 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Me.dgvDataPesanan = New System.Windows.Forms.DataGridView()
+        Me.lblPetunjuk = New System.Windows.Forms.Label()
+        Me.btnEditStatus = New System.Windows.Forms.Button()
+        Me.btnLihatDetail = New System.Windows.Forms.Button()
+        Me.btnResetFilter = New System.Windows.Forms.Button()
+        Me.dtpTanggalAkhir = New System.Windows.Forms.DateTimePicker()
+        Me.lblSampai = New System.Windows.Forms.Label()
+        Me.dtpTanggalMulai = New System.Windows.Forms.DateTimePicker()
+        Me.pnlTombol = New System.Windows.Forms.Panel()
+        Me.lblTanggalAmbil = New System.Windows.Forms.Label()
+        Me.btnCariPesanan = New System.Windows.Forms.Button()
+        Me.txtCariPesanan = New System.Windows.Forms.TextBox()
+        Me.pnlTabel = New System.Windows.Forms.Panel()
+        Me.pnlFilter = New System.Windows.Forms.Panel()
+        Me.cmbFilterStatus = New System.Windows.Forms.ComboBox()
+        Me.pnlHeader = New System.Windows.Forms.Panel()
+        Me.lblDeskripsiHalaman = New System.Windows.Forms.Label()
+        CType(Me.dgvDataPesanan, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.pnlTombol.SuspendLayout()
+        Me.pnlTabel.SuspendLayout()
+        Me.pnlFilter.SuspendLayout()
+        Me.pnlHeader.SuspendLayout()
+        Me.SuspendLayout()
+        '
+        'dgvDataPesanan
+        '
+        Me.dgvDataPesanan.AllowUserToAddRows = False
+        Me.dgvDataPesanan.AllowUserToDeleteRows = False
+        Me.dgvDataPesanan.AllowUserToResizeRows = False
+        DataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(247, 243, 237)
+        DataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        DataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(243, 229, 217)
+        DataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.dgvDataPesanan.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
+        Me.dgvDataPesanan.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill
+        Me.dgvDataPesanan.BackgroundColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.dgvDataPesanan.BorderStyle = System.Windows.Forms.BorderStyle.None
+        Me.dgvDataPesanan.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal
+        Me.dgvDataPesanan.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None
+        DataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        DataGridViewCellStyle2.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        DataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(118, 104, 95)
+        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        DataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(118, 104, 95)
+        DataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvDataPesanan.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
+        Me.dgvDataPesanan.ColumnHeadersHeight = 42
+        Me.dgvDataPesanan.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing
+        DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        DataGridViewCellStyle3.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        DataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        DataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(243, 229, 217)
+        DataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        DataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvDataPesanan.DefaultCellStyle = DataGridViewCellStyle3
+        Me.dgvDataPesanan.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.dgvDataPesanan.EnableHeadersVisualStyles = False
+        Me.dgvDataPesanan.GridColor = System.Drawing.Color.FromArgb(222, 213, 202)
+        Me.dgvDataPesanan.Location = New System.Drawing.Point(24, 0)
+        Me.dgvDataPesanan.MultiSelect = False
+        Me.dgvDataPesanan.Name = "dgvDataPesanan"
+        Me.dgvDataPesanan.ReadOnly = True
+        Me.dgvDataPesanan.RowHeadersVisible = False
+        Me.dgvDataPesanan.RowHeadersWidth = 62
+        Me.dgvDataPesanan.RowTemplate.Height = 42
+        Me.dgvDataPesanan.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
+        Me.dgvDataPesanan.Size = New System.Drawing.Size(1050, 499)
+        Me.dgvDataPesanan.TabIndex = 0
+        '
+        'lblPetunjuk
+        '
+        Me.lblPetunjuk.AutoSize = True
+        Me.lblPetunjuk.ForeColor = System.Drawing.Color.FromArgb(130, 119, 110)
+        Me.lblPetunjuk.Location = New System.Drawing.Point(24, 20)
+        Me.lblPetunjuk.Name = "lblPetunjuk"
+        Me.lblPetunjuk.Size = New System.Drawing.Size(583, 28)
+        Me.lblPetunjuk.TabIndex = 2
+        Me.lblPetunjuk.Text = "Pilih satu pesanan di tabel. Klik 2x pada baris untuk melihat detail."
+        '
+        'btnEditStatus
+        '
+        Me.btnEditStatus.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.btnEditStatus.BackColor = System.Drawing.Color.FromArgb(197, 139, 104)
+        Me.btnEditStatus.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnEditStatus.FlatAppearance.BorderSize = 0
+        Me.btnEditStatus.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(174, 119, 88)
+        Me.btnEditStatus.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(233, 216, 204)
+        Me.btnEditStatus.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnEditStatus.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.btnEditStatus.ForeColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.btnEditStatus.Location = New System.Drawing.Point(944, 12)
+        Me.btnEditStatus.Name = "btnEditStatus"
+        Me.btnEditStatus.Size = New System.Drawing.Size(130, 40)
+        Me.btnEditStatus.TabIndex = 0
+        Me.btnEditStatus.Text = "Ubah Status"
+        Me.btnEditStatus.UseVisualStyleBackColor = False
+        '
+        'btnLihatDetail
+        '
+        Me.btnLihatDetail.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.btnLihatDetail.BackColor = System.Drawing.Color.FromArgb(241, 233, 225)
+        Me.btnLihatDetail.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnLihatDetail.FlatAppearance.BorderSize = 0
+        Me.btnLihatDetail.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(243, 229, 217)
+        Me.btnLihatDetail.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(226, 215, 204)
+        Me.btnLihatDetail.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnLihatDetail.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.btnLihatDetail.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.btnLihatDetail.Location = New System.Drawing.Point(802, 12)
+        Me.btnLihatDetail.Name = "btnLihatDetail"
+        Me.btnLihatDetail.Size = New System.Drawing.Size(130, 40)
+        Me.btnLihatDetail.TabIndex = 1
+        Me.btnLihatDetail.Text = "Lihat Detail"
+        Me.btnLihatDetail.UseVisualStyleBackColor = False
+        '
+        'btnResetFilter
+        '
+        Me.btnResetFilter.BackColor = System.Drawing.Color.FromArgb(241, 233, 225)
+        Me.btnResetFilter.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnResetFilter.FlatAppearance.BorderSize = 0
+        Me.btnResetFilter.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(243, 229, 217)
+        Me.btnResetFilter.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(226, 215, 204)
+        Me.btnResetFilter.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnResetFilter.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.btnResetFilter.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.btnResetFilter.Location = New System.Drawing.Point(673, 59)
+        Me.btnResetFilter.Name = "btnResetFilter"
+        Me.btnResetFilter.Size = New System.Drawing.Size(90, 33)
+        Me.btnResetFilter.TabIndex = 7
+        Me.btnResetFilter.Text = "Reset"
+        Me.btnResetFilter.UseVisualStyleBackColor = False
+        '
+        'dtpTanggalAkhir
+        '
+        Me.dtpTanggalAkhir.Checked = False
+        Me.dtpTanggalAkhir.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
+        Me.dtpTanggalAkhir.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.dtpTanggalAkhir.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.dtpTanggalAkhir.CalendarForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.dtpTanggalAkhir.CalendarMonthBackground = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.dtpTanggalAkhir.CalendarTitleBackColor = System.Drawing.Color.FromArgb(197, 139, 104)
+        Me.dtpTanggalAkhir.CalendarTitleForeColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.dtpTanggalAkhir.CalendarTrailingForeColor = System.Drawing.Color.FromArgb(130, 119, 110)
+        Me.dtpTanggalAkhir.Location = New System.Drawing.Point(520, 60)
+        Me.dtpTanggalAkhir.Name = "dtpTanggalAkhir"
+        Me.dtpTanggalAkhir.ShowCheckBox = True
+        Me.dtpTanggalAkhir.Size = New System.Drawing.Size(130, 34)
+        Me.dtpTanggalAkhir.TabIndex = 6
+        '
+        'lblSampai
+        '
+        Me.lblSampai.AutoSize = True
+        Me.lblSampai.ForeColor = System.Drawing.Color.FromArgb(130, 119, 110)
+        Me.lblSampai.Location = New System.Drawing.Point(476, 66)
+        Me.lblSampai.Name = "lblSampai"
+        Me.lblSampai.Size = New System.Drawing.Size(40, 28)
+        Me.lblSampai.TabIndex = 5
+        Me.lblSampai.Text = "s/d"
+        '
+        'dtpTanggalMulai
+        '
+        Me.dtpTanggalMulai.Checked = False
+        Me.dtpTanggalMulai.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
+        Me.dtpTanggalMulai.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.dtpTanggalMulai.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.dtpTanggalMulai.CalendarForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.dtpTanggalMulai.CalendarMonthBackground = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.dtpTanggalMulai.CalendarTitleBackColor = System.Drawing.Color.FromArgb(197, 139, 104)
+        Me.dtpTanggalMulai.CalendarTitleForeColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.dtpTanggalMulai.CalendarTrailingForeColor = System.Drawing.Color.FromArgb(130, 119, 110)
+        Me.dtpTanggalMulai.Location = New System.Drawing.Point(336, 60)
+        Me.dtpTanggalMulai.Name = "dtpTanggalMulai"
+        Me.dtpTanggalMulai.ShowCheckBox = True
+        Me.dtpTanggalMulai.Size = New System.Drawing.Size(130, 34)
+        Me.dtpTanggalMulai.TabIndex = 4
+        '
+        'pnlTombol
+        '
+        Me.pnlTombol.BackColor = System.Drawing.Color.FromArgb(247, 243, 237)
+        Me.pnlTombol.Controls.Add(Me.lblPetunjuk)
+        Me.pnlTombol.Controls.Add(Me.btnEditStatus)
+        Me.pnlTombol.Controls.Add(Me.btnLihatDetail)
+        Me.pnlTombol.Dock = System.Windows.Forms.DockStyle.Bottom
+        Me.pnlTombol.Location = New System.Drawing.Point(0, 657)
+        Me.pnlTombol.Name = "pnlTombol"
+        Me.pnlTombol.Size = New System.Drawing.Size(1098, 64)
+        Me.pnlTombol.TabIndex = 0
+        '
+        'lblTanggalAmbil
+        '
+        Me.lblTanggalAmbil.AutoSize = True
+        Me.lblTanggalAmbil.ForeColor = System.Drawing.Color.FromArgb(130, 119, 110)
+        Me.lblTanggalAmbil.Location = New System.Drawing.Point(204, 66)
+        Me.lblTanggalAmbil.Name = "lblTanggalAmbil"
+        Me.lblTanggalAmbil.Size = New System.Drawing.Size(138, 28)
+        Me.lblTanggalAmbil.TabIndex = 3
+        Me.lblTanggalAmbil.Text = "Tanggal ambil:"
+        '
+        'btnCariPesanan
+        '
+        Me.btnCariPesanan.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.btnCariPesanan.BackColor = System.Drawing.Color.FromArgb(197, 139, 104)
+        Me.btnCariPesanan.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnCariPesanan.FlatAppearance.BorderSize = 0
+        Me.btnCariPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(174, 119, 88)
+        Me.btnCariPesanan.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(233, 216, 204)
+        Me.btnCariPesanan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnCariPesanan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.btnCariPesanan.ForeColor = System.Drawing.Color.White
+        Me.btnCariPesanan.Location = New System.Drawing.Point(974, 15)
+        Me.btnCariPesanan.Name = "btnCariPesanan"
+        Me.btnCariPesanan.Size = New System.Drawing.Size(100, 33)
+        Me.btnCariPesanan.TabIndex = 1
+        Me.btnCariPesanan.Text = "Cari"
+        Me.btnCariPesanan.UseVisualStyleBackColor = False
+        '
+        'txtCariPesanan
+        '
+        Me.txtCariPesanan.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) _
+            Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.txtCariPesanan.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtCariPesanan.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.txtCariPesanan.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.txtCariPesanan.Location = New System.Drawing.Point(24, 16)
+        Me.txtCariPesanan.Name = "txtCariPesanan"
+        Me.txtCariPesanan.Size = New System.Drawing.Size(938, 34)
+        Me.txtCariPesanan.TabIndex = 0
+        '
+        'pnlTabel
+        '
+        Me.pnlTabel.BackColor = System.Drawing.Color.FromArgb(247, 243, 237)
+        Me.pnlTabel.Controls.Add(Me.dgvDataPesanan)
+        Me.pnlTabel.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.pnlTabel.Location = New System.Drawing.Point(0, 158)
+        Me.pnlTabel.Name = "pnlTabel"
+        Me.pnlTabel.Padding = New System.Windows.Forms.Padding(24, 0, 24, 0)
+        Me.pnlTabel.Size = New System.Drawing.Size(1098, 499)
+        Me.pnlTabel.TabIndex = 1
+        '
+        'pnlFilter
+        '
+        Me.pnlFilter.BackColor = System.Drawing.Color.FromArgb(247, 243, 237)
+        Me.pnlFilter.Controls.Add(Me.btnResetFilter)
+        Me.pnlFilter.Controls.Add(Me.dtpTanggalAkhir)
+        Me.pnlFilter.Controls.Add(Me.lblSampai)
+        Me.pnlFilter.Controls.Add(Me.dtpTanggalMulai)
+        Me.pnlFilter.Controls.Add(Me.lblTanggalAmbil)
+        Me.pnlFilter.Controls.Add(Me.cmbFilterStatus)
+        Me.pnlFilter.Controls.Add(Me.btnCariPesanan)
+        Me.pnlFilter.Controls.Add(Me.txtCariPesanan)
+        Me.pnlFilter.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlFilter.Location = New System.Drawing.Point(0, 48)
+        Me.pnlFilter.Name = "pnlFilter"
+        Me.pnlFilter.Size = New System.Drawing.Size(1098, 110)
+        Me.pnlFilter.TabIndex = 2
+        '
+        'cmbFilterStatus
+        '
+        Me.cmbFilterStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.cmbFilterStatus.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.cmbFilterStatus.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.cmbFilterStatus.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.cmbFilterStatus.FormattingEnabled = True
+        Me.cmbFilterStatus.Location = New System.Drawing.Point(24, 60)
+        Me.cmbFilterStatus.Name = "cmbFilterStatus"
+        Me.cmbFilterStatus.Size = New System.Drawing.Size(160, 36)
+        Me.cmbFilterStatus.TabIndex = 2
+        '
+        'pnlHeader
+        '
+        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(247, 243, 237)
+        Me.pnlHeader.Controls.Add(Me.lblDeskripsiHalaman)
+        Me.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlHeader.Location = New System.Drawing.Point(0, 0)
+        Me.pnlHeader.Name = "pnlHeader"
+        Me.pnlHeader.Size = New System.Drawing.Size(1098, 48)
+        Me.pnlHeader.TabIndex = 3
+        '
+        'lblDeskripsiHalaman
+        '
+        Me.lblDeskripsiHalaman.AutoSize = True
+        Me.lblDeskripsiHalaman.Font = New System.Drawing.Font("Segoe UI", 10.5!)
+        Me.lblDeskripsiHalaman.ForeColor = System.Drawing.Color.FromArgb(130, 119, 110)
+        Me.lblDeskripsiHalaman.Location = New System.Drawing.Point(24, 10)
+        Me.lblDeskripsiHalaman.Name = "lblDeskripsiHalaman"
+        Me.lblDeskripsiHalaman.Size = New System.Drawing.Size(485, 30)
+        Me.lblDeskripsiHalaman.TabIndex = 0
+        Me.lblDeskripsiHalaman.Text = "Lihat, cari, dan perbarui status pesanan pelanggan."
+        '
+        'UcDataPesanan
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(11.0!, 28.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.BackColor = System.Drawing.Color.FromArgb(247, 243, 237)
+        Me.Controls.Add(Me.pnlTabel)
+        Me.Controls.Add(Me.pnlTombol)
+        Me.Controls.Add(Me.pnlFilter)
+        Me.Controls.Add(Me.pnlHeader)
+        Me.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        Me.Name = "UcDataPesanan"
+        Me.Size = New System.Drawing.Size(1098, 721)
+        CType(Me.dgvDataPesanan, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.pnlTombol.ResumeLayout(False)
+        Me.pnlTombol.PerformLayout()
+        Me.pnlTabel.ResumeLayout(False)
+        Me.pnlFilter.ResumeLayout(False)
+        Me.pnlFilter.PerformLayout()
+        Me.pnlHeader.ResumeLayout(False)
+        Me.pnlHeader.PerformLayout()
+        Me.ResumeLayout(False)
+
     End Sub
 
     Friend WithEvents dgvDataPesanan As DataGridView

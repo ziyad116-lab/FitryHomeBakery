@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DsLaporanPenjualan"
+    xmlns=""
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:msdata="urn:schemas-microsoft-com:xml-msdata"
+    xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+  <xs:element name="DsLaporanPenjualan" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Ringkasan">
+          <xs:complexType><xs:sequence>
+            <xs:element name="KunciRingkasan" type="xs:int" minOccurs="1" />
+            <xs:element name="NamaUsaha" type="xs:string" minOccurs="0" />
+            <xs:element name="JudulLaporan" type="xs:string" minOccurs="0" />
+            <xs:element name="TanggalDari" type="xs:dateTime" minOccurs="0" />
+            <xs:element name="TanggalSampai" type="xs:dateTime" minOccurs="0" />
+            <xs:element name="Berdasarkan" type="xs:string" minOccurs="0" />
+            <xs:element name="Periode" type="xs:string" minOccurs="0" />
+            <xs:element name="FilterProduk" type="xs:string" minOccurs="0" />
+            <xs:element name="FilterJenis" type="xs:string" minOccurs="0" />
+            <xs:element name="FilterStatus" type="xs:string" minOccurs="0" />
+            <xs:element name="SertakanDibatalkan" type="xs:boolean" minOccurs="0" />
+            <xs:element name="TanggalCetak" type="xs:dateTime" minOccurs="0" />
+            <xs:element name="JumlahPesanan" type="xs:int" minOccurs="0" />
+            <xs:element name="JumlahItem" type="xs:int" minOccurs="0" />
+            <xs:element name="TotalPenjualan" type="xs:decimal" minOccurs="0" />
+            <xs:element name="TotalDiterima" type="xs:decimal" minOccurs="0" />
+            <xs:element name="SisaTagihan" type="xs:decimal" minOccurs="0" />
+            <xs:element name="RataRataPesanan" type="xs:decimal" minOccurs="0" />
+          </xs:sequence></xs:complexType>
+        </xs:element>
+        <xs:element name="Pesanan">
+          <xs:complexType><xs:sequence>
+            <xs:element name="KunciRingkasan" type="xs:int" minOccurs="0" />
+            <xs:element name="IdPesanan" type="xs:int" minOccurs="1" />
+            <xs:element name="NomorPesanan" type="xs:string" minOccurs="0" />
+            <xs:element name="TanggalPesan" type="xs:dateTime" minOccurs="0" />
+            <xs:element name="TanggalAmbil" type="xs:dateTime" minOccurs="0" />
+            <xs:element name="JamAmbil" type="xs:string" minOccurs="0" />
+            <xs:element name="NamaPelanggan" type="xs:string" minOccurs="0" />
+            <xs:element name="NoWA" type="xs:string" minOccurs="0" />
+            <xs:element name="Alamat" type="xs:string" minOccurs="0" />
+            <xs:element name="StatusPesanan" type="xs:string" minOccurs="0" />
+            <xs:element name="StatusPembayaran" type="xs:string" minOccurs="0" />
+            <xs:element name="JenisPesanan" type="xs:string" minOccurs="0" />
+            <xs:element name="DaftarProduk" type="xs:string" minOccurs="0" />
+            <xs:element name="JumlahItem" type="xs:int" minOccurs="0" />
+            <xs:element name="TotalTagihan" type="xs:decimal" minOccurs="0" />
+            <xs:element name="TotalDibayar" type="xs:decimal" minOccurs="0" />
+            <xs:element name="SisaTagihan" type="xs:decimal" minOccurs="0" />
+            <xs:element name="CatatanPesanan" type="xs:string" minOccurs="0" />
+          </xs:sequence></xs:complexType>
+        </xs:element>
+        <xs:element name="DetailPesanan">
+          <xs:complexType><xs:sequence>
+            <xs:element name="IdBaris" type="xs:int" minOccurs="1" />
+            <xs:element name="IdPesanan" type="xs:int" minOccurs="0" />
+            <xs:element name="IdItem" type="xs:int" minOccurs="0" />
+            <xs:element name="JenisProduk" type="xs:string" minOccurs="0" />
+            <xs:element name="IdProduk" type="xs:int" minOccurs="0" />
+            <xs:element name="IdKategori" type="xs:int" minOccurs="0" />
+            <xs:element name="KategoriProduk" type="xs:string" minOccurs="0" />
+            <xs:element name="NamaProduk" type="xs:string" minOccurs="0" />
+            <xs:element name="Ukuran" type="xs:string" minOccurs="0" />
+            <xs:element name="WarnaTema" type="xs:string" minOccurs="0" />
+            <xs:element name="Tulisan" type="xs:string" minOccurs="0" />
+            <xs:element name="CatatanProduk" type="xs:string" minOccurs="0" />
+            <xs:element name="Jumlah" type="xs:int" minOccurs="0" />
+            <xs:element name="HargaSatuan" type="xs:decimal" minOccurs="0" />
+            <xs:element name="Subtotal" type="xs:decimal" minOccurs="0" />
+          </xs:sequence></xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Ringkasan_PK" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//Ringkasan" />
+      <xs:field xpath="KunciRingkasan" />
+    </xs:unique>
+    <xs:unique name="Pesanan_PK" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//Pesanan" />
+      <xs:field xpath="IdPesanan" />
+    </xs:unique>
+    <xs:unique name="DetailPesanan_PK" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//DetailPesanan" />
+      <xs:field xpath="IdBaris" />
+    </xs:unique>
+    <xs:keyref name="Ringkasan_Pesanan" refer="Ringkasan_PK" msdata:IsNested="false">
+      <xs:selector xpath=".//Pesanan" />
+      <xs:field xpath="KunciRingkasan" />
+    </xs:keyref>
+    <xs:keyref name="Pesanan_DetailPesanan" refer="Pesanan_PK" msdata:IsNested="false">
+      <xs:selector xpath=".//DetailPesanan" />
+      <xs:field xpath="IdPesanan" />
+    </xs:keyref>
+  </xs:element>
+</xs:schema>

@@ -10,10 +10,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="RptLaporanPenjualan.vb" />
-  </ItemGroup>
-
-  <ItemGroup>
     <None Remove="Resources\LogoFitryHomeBakery.png" />
     <None Remove="RptLaporanPenjualan.rpt" />
   </ItemGroup>
@@ -22,6 +18,13 @@
     <Content Include="Resources\LogoFitryHomeBakery.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="RptLaporanPenjualan.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RptLaporanPenjualan.vb</LastGenOutput>
+    </EmbeddedResource>
   </ItemGroup>
 
   <ItemGroup>
@@ -57,6 +60,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Update="DsLaporanPenjualan.Designer.vb">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>DsLaporanPenjualan.xsd</DependentUpon>
+    </Compile>
     <Compile Update="My Project\Application.Designer.vb">
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>
@@ -66,6 +74,11 @@
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="RptLaporanPenjualan.vb">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>RptLaporanPenjualan.rpt</DependentUpon>
     </Compile>
   </ItemGroup>
 
@@ -78,6 +91,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Update="DsLaporanPenjualan.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsLaporanPenjualan.Designer.vb</LastGenOutput>
+    </None>
     <None Update="My Project\Application.myapp">
       <Generator>MyApplicationCodeGenerator</Generator>
       <LastGenOutput>Application.Designer.vb</LastGenOutput>

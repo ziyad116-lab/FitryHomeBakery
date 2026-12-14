@@ -1,23 +1,99 @@
-﻿
-Imports System.IO
+﻿Imports System.IO
 Imports System.Drawing
+Imports System.Runtime.InteropServices
 
 Public Class FormLogin
 
-    Private picLogo As PictureBox
+    Private Const EM_SETMARGINS As Integer = &HD3
+    Private Const EC_LEFTMARGIN As Integer = &H1
+
+    <DllImport("user32.dll", CharSet:=CharSet.Auto)>
+    Private Shared Function SendMessage(
+        hWnd As IntPtr,
+        msg As Integer,
+        wParam As IntPtr,
+        lParam As IntPtr
+    ) As IntPtr
+    End Function
 
     Private Sub FormLogin_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
-        ' ----- Background -----
+        ' Terapkan palet warna utama aplikasi.
+        Tema.Terapkan(Me)
+        Tema.TerapkanJudul(Me)
+
+        Me.Text = "Fitry Homebakery - Login"
         Me.BackColor = Tema.Krem
         pnlBranding.BackColor = Tema.LatarSidebar
         pnlForm.BackColor = Tema.Krem
 
-        ' ----- Hilangkan tulisan lama di panel kiri -----
-        Label1.Visible = False
-        Label2.Visible = False
+        SiapkanBranding()
+        SiapkanLabelLogin()
 
-        ' ----- Logo -----
+        ' Tata letak menyesuaikan ukuran panel saat form diubah ukurannya.
+        RemoveHandler pnlForm.Resize, AddressOf TataLetakLoginBerubah
+        AddHandler pnlForm.Resize, AddressOf TataLetakLoginBerubah
+
+        RemoveHandler pnlBranding.Resize, AddressOf PosisiBrandingBerubah
+        AddHandler pnlBranding.Resize, AddressOf PosisiBrandingBerubah
+
+        AturTataLetakLogin()
+
+        ' ----- Tombol Masuk -----
+        With btnLogin
+            .BackColor = Tema.Aksen
+            .ForeColor = Tema.TeksUtama
+            .FlatStyle = FlatStyle.Flat
+            .FlatAppearance.BorderSize = 0
+            .FlatAppearance.MouseOverBackColor = Tema.TombolHover
+            .FlatAppearance.MouseDownBackColor = Tema.TombolTekan
+            .UseVisualStyleBackColor = False
+            .Cursor = Cursors.Hand
+            .Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
+            .Text = "MASUK"
+        End With
+
+        ' ----- TextBox -----
+        With txtUsername
+            .AutoSize = False
+            .BackColor = Tema.Kartu
+            .ForeColor = Tema.TeksUtama
+            .BorderStyle = BorderStyle.FixedSingle
+            .Font = New Font("Segoe UI", 11.0F, FontStyle.Regular)
+        End With
+
+        With txtPassword
+            .AutoSize = False
+            .BackColor = Tema.Kartu
+            .ForeColor = Tema.TeksUtama
+            .BorderStyle = BorderStyle.FixedSingle
+            .Font = New Font("Segoe UI", 11.0F, FontStyle.Regular)
+        End With
+
+        ' ----- Checkbox -----
+        With chkShowPass
+            .BackColor = Tema.Krem
+            .ForeColor = Tema.CoklatSedang
+            .Font = New Font("Segoe UI", 9.5F, FontStyle.Regular)
+            .Cursor = Cursors.Hand
+        End With
+
+        txtPassword.UseSystemPasswordChar = Not chkShowPass.Checked
+
+        ' Placeholder tetap digunakan.
+        PlaceholderHelper.SetPlaceholder(txtUsername, "Masukkan username")
+        PlaceholderHelper.SetPlaceholder(txtPassword, "Masukkan password")
+
+        Me.AcceptButton = btnLogin
+        txtUsername.Focus()
+
+    End Sub
+
+    ' ============================================================
+    ' BRANDING KIRI
+    ' ============================================================
+    Private Sub SiapkanBranding()
+
         Dim lokasiLogo As String = Path.Combine(
             Application.StartupPath,
             "Resources",
@@ -26,86 +102,167 @@ Public Class FormLogin
 
         If File.Exists(lokasiLogo) Then
 
-            picLogo = New PictureBox With {
-                .Name = "picLogo",
-                .Size = New Size(180, 180),
-                .SizeMode = PictureBoxSizeMode.Zoom,
-                .BackColor = Color.Transparent
-            }
+            If picLogo.Image IsNot Nothing Then
+                picLogo.Image.Dispose()
+                picLogo.Image = Nothing
+            End If
 
+            ' Salin gambar agar file sumber tidak terkunci.
             Using gambar As Image = Image.FromFile(lokasiLogo)
                 picLogo.Image = New Bitmap(gambar)
             End Using
 
-            pnlBranding.Controls.Add(picLogo)
-
-            ' Posisi logo tepat di tengah panel
+            picLogo.Visible = True
+            Label1.Visible = False
             AturPosisiLogo()
-
-            ' Logo tetap di tengah jika ukuran form berubah
-            AddHandler pnlBranding.Resize, AddressOf PosisiLogoBerubah
-
             picLogo.BringToFront()
 
         Else
-            MessageBox.Show(
-                "File logo tidak ditemukan: " & lokasiLogo,
-                "Logo Tidak Ditemukan",
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Warning
-            )
+            picLogo.Visible = False
+            Label1.Visible = True
+
+            With Label1
+                .AutoSize = False
+                .Width = Math.Max(250, pnlBranding.ClientSize.Width - 40)
+                .Height = 42
+                .Font = New Font("Segoe UI", 19.0F, FontStyle.Bold)
+                .ForeColor = Tema.CoklatTua
+                .BackColor = Color.Transparent
+                .TextAlign = ContentAlignment.MiddleCenter
+                .Text = "FITRY HOMEBAKERY"
+            End With
+
+            AturPosisiBranding()
         End If
-
-        ' ----- Tombol Login -----
-        With btnLogin
-            .BackColor = Tema.Aksen
-            .ForeColor = Tema.TeksTerang
-            .FlatStyle = FlatStyle.Flat
-            .FlatAppearance.BorderSize = 0
-            .FlatAppearance.MouseOverBackColor = Tema.TombolHover
-            .FlatAppearance.MouseDownBackColor = Tema.TombolTekan
-            .UseVisualStyleBackColor = False
-        End With
-
-        ' ----- TextBox -----
-        txtUsername.BackColor = Tema.Kartu
-        txtUsername.ForeColor = Tema.TeksUtama
-
-        txtPassword.BackColor = Tema.Kartu
-        txtPassword.ForeColor = Tema.TeksUtama
-
-        ' Samakan ukuran kedua TextBox
-        txtPassword.Width = txtUsername.Width
-
-        ' ----- Checkbox -----
-        chkShowPass.BackColor = pnlForm.BackColor
-        chkShowPass.ForeColor = Tema.CoklatSedang
-
-        txtPassword.UseSystemPasswordChar = Not chkShowPass.Checked
-
-        ' ----- Placeholder -----
-        PlaceholderHelper.SetPlaceholder(txtUsername, "Username")
-        PlaceholderHelper.SetPlaceholder(txtPassword, "Password")
-
-        Me.AcceptButton = btnLogin
-        txtUsername.Focus()
 
     End Sub
 
-    ' Mengatur posisi logo di tengah panel
     Private Sub AturPosisiLogo()
-
         If picLogo Is Nothing Then Return
 
         picLogo.Left = (pnlBranding.ClientSize.Width - picLogo.Width) \ 2
         picLogo.Top = (pnlBranding.ClientSize.Height - picLogo.Height) \ 2
-
     End Sub
 
-    Private Sub PosisiLogoBerubah(sender As Object, e As EventArgs)
+    Private Sub AturPosisiBranding()
+        If Label1.Visible Then
+            Label1.Left = (pnlBranding.ClientSize.Width - Label1.Width) \ 2
+            Label1.Top = (pnlBranding.ClientSize.Height - 82) \ 2
+        End If
+    End Sub
+
+    Private Sub PosisiBrandingBerubah(sender As Object, e As EventArgs)
         AturPosisiLogo()
+        AturPosisiBranding()
     End Sub
 
+    ' ============================================================
+    ' STYLE LABEL LOGIN (KOMPONEN SUDAH ADA DI DESIGNER)
+    ' ============================================================
+    Private Sub SiapkanLabelLogin()
+
+        With lblUsername
+            .Text = "Username"
+            .Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
+            .ForeColor = Tema.CoklatTua
+            .BackColor = Color.Transparent
+        End With
+
+        With lblPassword
+            .Text = "Password"
+            .Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
+            .ForeColor = Tema.CoklatTua
+            .BackColor = Color.Transparent
+        End With
+
+        With lblPetunjukLogin
+            .Text = "Masuk untuk mengelola pesanan dan data toko."
+            .Font = New Font("Segoe UI", 9.5F, FontStyle.Regular)
+            .ForeColor = Tema.TeksRedup
+            .BackColor = Color.Transparent
+            .TextAlign = ContentAlignment.MiddleCenter
+        End With
+
+        With Label4
+            .Text = "Selamat Datang"
+            .Font = New Font("Segoe UI", 20.0F, FontStyle.Bold)
+            .ForeColor = Tema.CoklatTua
+            .BackColor = Color.Transparent
+        End With
+
+    End Sub
+
+    ' ============================================================
+    ' TATA LETAK LOGIN
+    ' Lebar maksimum 280 agar kolom login lebih ringkas dan proporsional.
+    ' ============================================================
+    Private Sub AturTataLetakLogin()
+
+        If pnlForm Is Nothing OrElse lblUsername Is Nothing Then Return
+
+        Dim lebarPanel As Integer = pnlForm.ClientSize.Width
+        Dim tinggiPanel As Integer = pnlForm.ClientSize.Height
+
+        Dim lebarKonten As Integer = Math.Min(280, Math.Max(220, lebarPanel - 60))
+        Dim kiri As Integer = (lebarPanel - lebarKonten) \ 2
+        Dim tinggiKonten As Integer = 365
+        Dim atas As Integer = Math.Max(24, (tinggiPanel - tinggiKonten) \ 2)
+
+        Label4.AutoSize = True
+        Label4.Left = (lebarPanel - Label4.Width) \ 2
+        Label4.Top = atas
+
+        lblPetunjukLogin.Left = kiri
+        lblPetunjukLogin.Top = atas + 42
+        lblPetunjukLogin.Width = lebarKonten
+
+        lblUsername.Left = kiri
+        lblUsername.Top = atas + 91
+
+        txtUsername.Left = kiri
+        txtUsername.Top = atas + 120
+        txtUsername.Width = lebarKonten
+        txtUsername.Height = 36
+        AturJarakTeksInput(txtUsername, 8)
+
+        lblPassword.Left = kiri
+        lblPassword.Top = atas + 169
+
+        txtPassword.Left = kiri
+        txtPassword.Top = atas + 198
+        txtPassword.Width = lebarKonten
+        txtPassword.Height = 36
+        AturJarakTeksInput(txtPassword, 8)
+
+        chkShowPass.Left = kiri
+        chkShowPass.Top = atas + 245
+
+        btnLogin.Left = kiri
+        btnLogin.Top = atas + 292
+        btnLogin.Width = lebarKonten
+        btnLogin.Height = 48
+
+    End Sub
+
+    Private Sub AturJarakTeksInput(kotak As TextBox, jarakKiri As Integer)
+        If kotak Is Nothing OrElse Not kotak.IsHandleCreated Then Return
+
+        ' Tambahkan jarak teks dari garis kiri tanpa mengubah ukuran kotak.
+        SendMessage(
+            kotak.Handle,
+            EM_SETMARGINS,
+            New IntPtr(EC_LEFTMARGIN),
+            New IntPtr(jarakKiri)
+        )
+    End Sub
+
+    Private Sub TataLetakLoginBerubah(sender As Object, e As EventArgs)
+        AturTataLetakLogin()
+    End Sub
+
+    ' ============================================================
+    ' EVENT LOGIN
+    ' ============================================================
     Private Sub chkShowPass_CheckedChanged(
         sender As Object,
         e As EventArgs
@@ -178,10 +335,8 @@ Public Class FormLogin
     End Sub
 
     Private Sub AturStatusLoading(isLoading As Boolean)
-
         btnLogin.Enabled = Not isLoading
         btnLogin.Text = If(isLoading, "MEMPROSES...", "MASUK")
-
     End Sub
 
     Private Sub FormLogin_FormClosed(

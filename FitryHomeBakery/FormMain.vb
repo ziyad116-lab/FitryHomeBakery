@@ -1,10 +1,22 @@
-﻿Imports System.Globalization
+﻿Imports System.Collections.Generic
+Imports System.Drawing
+Imports System.Drawing.Drawing2D
+Imports System.Linq
+Imports System.Windows.Forms
+Imports System.Data
+Imports System.Globalization
 
 Public Class FormMain
+
+    Private logoutIcon As Bitmap
+
     Private Sub FormMain_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
         Tema.Terapkan(Me)
         Tema.TerapkanJudul(Me)
+        AturTampilanNavigasi()
+        btnBeranda.BackColor = Tema.TombolUtama
+        AturTampilanLogout()
 
         dgvPesananMendatang.RowTemplate.Height = 35
         dgvPesananMendatang.RowHeadersVisible = False
@@ -21,6 +33,107 @@ Public Class FormMain
         dgvProdukTerlaris.MultiSelect = False
         cmbPeriodePenjualan.SelectedIndex = 2
 
+    End Sub
+
+    ' Ikon logout digambar langsung agar tidak membutuhkan file gambar tambahan.
+    Private Function BuatIkonLogout() As Bitmap
+        Dim ikon As New Bitmap(22, 22)
+
+        Using g As Graphics = Graphics.FromImage(ikon)
+            g.SmoothingMode = SmoothingMode.AntiAlias
+
+            Using pena As New Pen(Tema.TeksTerang, 2.0F)
+                pena.StartCap = Drawing2D.LineCap.Round
+                pena.EndCap = Drawing2D.LineCap.Round
+
+                ' Bentuk pintu.
+                g.DrawLine(pena, 4, 2, 12, 2)
+                g.DrawLine(pena, 4, 2, 4, 20)
+                g.DrawLine(pena, 4, 20, 12, 20)
+                g.DrawLine(pena, 12, 2, 12, 7)
+                g.DrawLine(pena, 12, 15, 12, 20)
+
+                ' Panah keluar.
+                g.DrawLine(pena, 8, 11, 19, 11)
+                g.DrawLine(pena, 15, 7, 19, 11)
+                g.DrawLine(pena, 15, 15, 19, 11)
+            End Using
+        End Using
+
+        Return ikon
+    End Function
+
+    Private Sub AturTampilanLogout()
+
+        If logoutIcon IsNot Nothing Then logoutIcon.Dispose()
+        logoutIcon = BuatIkonLogout()
+
+        With btnLogout
+            .Text = "Logout"
+            .Image = logoutIcon
+            .ImageAlign = ContentAlignment.MiddleLeft
+            .TextImageRelation = TextImageRelation.ImageBeforeText
+            .TextAlign = ContentAlignment.MiddleLeft
+            .Padding = New Padding(18, 0, 8, 0)
+            .Anchor = AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+            .Left = 16
+            .Width = Math.Max(120, pnlSidebar.ClientSize.Width - 32)
+            .BackColor = Tema.TombolBatal
+            .ForeColor = Tema.TeksTerang
+            .FlatStyle = FlatStyle.Flat
+            .FlatAppearance.BorderSize = 0
+            .FlatAppearance.MouseOverBackColor = Tema.TombolBatalHover
+            .FlatAppearance.MouseDownBackColor = Tema.TombolBatalHover
+            .UseVisualStyleBackColor = False
+            .Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
+            .Cursor = Cursors.Hand
+        End With
+
+    End Sub
+
+    Private Sub AturTampilanNavigasi()
+
+        pnlSidebar.BackColor = Tema.LatarSidebar
+        pnlHeader.BackColor = Tema.Krem
+        pnlContent.BackColor = Tema.Krem
+
+        lblNamaUsaha.ForeColor = Tema.Aksen
+        lblJudulHalaman.ForeColor = Tema.TeksUtama
+
+        Dim semuaTombol As Button() = {
+            btnBeranda, btnMenuPesanan, btnTambahPesanan, btnDataPesanan,
+            btnCustomPesanan, btnPembayaran, btnDataProduk, btnLaporan,
+            btnPengaturanAkun
+        }
+
+        For Each tombol As Button In semuaTombol
+            Dim isSubMenu As Boolean =
+                tombol Is btnTambahPesanan OrElse
+                tombol Is btnDataPesanan OrElse
+                tombol Is btnCustomPesanan
+
+            With tombol
+                .FlatStyle = FlatStyle.Flat
+                .FlatAppearance.BorderSize = 0
+                .UseVisualStyleBackColor = False
+                .Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
+                .ForeColor = Tema.TeksUtama
+                .TextAlign = ContentAlignment.MiddleLeft
+                .Padding = New Padding(12, 0, 8, 0)
+                .BackColor = If(isSubMenu, Tema.LatarSubMenu, Tema.LatarSidebar)
+                .FlatAppearance.MouseOverBackColor = Tema.CoklatHover
+                .FlatAppearance.MouseDownBackColor = Tema.TombolTekan
+                .Cursor = Cursors.Hand
+            End With
+        Next
+
+    End Sub
+
+    Private Sub FormMain_Disposed(sender As Object, e As EventArgs) Handles Me.Disposed
+        If logoutIcon IsNot Nothing Then
+            logoutIcon.Dispose()
+            logoutIcon = Nothing
+        End If
     End Sub
 
     ' ===== Warna tombol sidebar =====
@@ -40,6 +153,8 @@ Public Class FormMain
         btnCustomPesanan, btnPembayaran, btnDataProduk, btnLaporan,
         btnPengaturanAkun
 }
+
+        AturTampilanNavigasi()
 
         ' Bungkus isi dashboard ke dalam pnlBeranda
         pnlBeranda = New Panel With {
@@ -139,58 +254,64 @@ Public Class FormMain
 
 
     ' ============================================================
-    '  BERANDA: ISI DATA DARI DataStore
+    '  BERANDA: DATA DIBACA LANGSUNG DARI REPOSITORY MARIADB
     ' ============================================================
+    Private dtDashboardPesanan As DataTable
     Private dataGrafik As New List(Of KeyValuePair(Of String, Decimal))
 
     Private Sub MuatBeranda()
+        Try
+            dtDashboardPesanan = PesananRepository.AmbilRingkasanPesanan()
+        Catch ex As Exception
+            MessageBox.Show("Dashboard gagal mengambil data dari MariaDB:" & vbCrLf & ex.Message,
+                            "Kesalahan Database", MessageBoxButtons.OK, MessageBoxIcon.Error)
+            Return
+        End Try
+
         Dim hariIni As Date = Date.Today
         Dim besok As Date = hariIni.AddDays(1)
-
-        Dim aktif As List(Of DataRow) = DataStore.Pesanan.Rows.Cast(Of DataRow)().
+        Dim aktif As List(Of DataRow) = dtDashboardPesanan.Rows.Cast(Of DataRow)().
             Where(Function(r) r("Status").ToString() <> "Dibatalkan").ToList()
 
         ' ----- kartu ringkasan -----
         lblAngkaPesananHariIni.Text = aktif.Where(Function(r) CDate(r("TanggalPesan")).Date = hariIni).Count().ToString()
         lblAngkaPesananBesok.Text = aktif.Where(Function(r) CDate(r("TanggalAmbil")).Date = besok).Count().ToString()
-        lblAngkaBelumSelesai.Text = aktif.Where(Function(r) DataStore.BelumSelesai(r("Status").ToString())).Count().ToString()
-        lblAngkaBelumLunas.Text = aktif.Where(Function(r) DataStore.SisaTagihan(r("NomorPesanan").ToString()) > 0D).Count().ToString()
+        lblAngkaBelumSelesai.Text = aktif.Where(Function(r) PesananRepository.BelumSelesai(r("Status").ToString())).Count().ToString()
+        lblAngkaBelumLunas.Text = aktif.Where(Function(r) Convert.ToDecimal(r("SisaTagihan")) > 0D).Count().ToString()
 
         ' ----- pesanan mendatang -----
         dgvPesananMendatang.Rows.Clear()
         Dim mendatang As List(Of DataRow) = aktif.
-            Where(Function(r) DataStore.BelumSelesai(r("Status").ToString()) AndAlso CDate(r("TanggalAmbil")).Date >= hariIni).
+            Where(Function(r) PesananRepository.BelumSelesai(r("Status").ToString()) AndAlso CDate(r("TanggalAmbil")).Date >= hariIni).
             OrderBy(Function(r) CDate(r("TanggalAmbil")).Date).
             ThenBy(Function(r) r("JamAmbil").ToString()).
             Take(10).ToList()
-        For Each r In mendatang
+
+        For Each r As DataRow In mendatang
             dgvPesananMendatang.Rows.Add(
                 r("NomorPesanan").ToString(), r("NamaPelanggan").ToString(), r("Produk").ToString(),
-                CInt(r("Jumlah")), CDate(r("TanggalAmbil")).ToString("dd/MM/yyyy"),
+                Convert.ToInt32(r("Jumlah")), CDate(r("TanggalAmbil")).ToString("dd/MM/yyyy"),
                 r("JamAmbil").ToString(), r("Status").ToString())
         Next
         dgvPesananMendatang.Visible = mendatang.Count > 0
         lblBelumAdaPesanan.Visible = mendatang.Count = 0
         dgvPesananMendatang.ClearSelection()
 
-        ' ----- produk terlaris -----
-        Dim batal As New HashSet(Of String)(
-            DataStore.Pesanan.Rows.Cast(Of DataRow)().
-            Where(Function(r) r("Status").ToString() = "Dibatalkan").
-            Select(Function(r) r("NomorPesanan").ToString()))
-        Dim terlaris = DataStore.ItemPesanan.Rows.Cast(Of DataRow)().
-            Where(Function(r) Not batal.Contains(r("NomorPesanan").ToString())).
-            GroupBy(Function(r) r("NamaProduk").ToString()).
-            Select(Function(g) New KeyValuePair(Of String, Integer)(g.Key, g.Sum(Function(x) CInt(x("Qty"))))).
-            OrderByDescending(Function(k) k.Value).
-            Take(5).ToList()
-        dgvProdukTerlaris.Rows.Clear()
-        For i As Integer = 0 To terlaris.Count - 1
-            dgvProdukTerlaris.Rows.Add(i + 1, terlaris(i).Key, terlaris(i).Value)
-        Next
-        dgvProdukTerlaris.Visible = terlaris.Count > 0
-        lblBelumAdaProduk.Visible = terlaris.Count = 0
-        dgvProdukTerlaris.ClearSelection()
+        ' ----- produk terlaris dari detail pesanan reguler -----
+        Try
+            Dim terlaris As DataTable = PesananRepository.AmbilProdukTerlaris()
+            dgvProdukTerlaris.Rows.Clear()
+            For i As Integer = 0 To terlaris.Rows.Count - 1
+                dgvProdukTerlaris.Rows.Add(i + 1, terlaris.Rows(i)("NamaProduk").ToString(),
+                                           Convert.ToInt32(terlaris.Rows(i)("Qty")))
+            Next
+            dgvProdukTerlaris.Visible = terlaris.Rows.Count > 0
+            lblBelumAdaProduk.Visible = terlaris.Rows.Count = 0
+            dgvProdukTerlaris.ClearSelection()
+        Catch ex As Exception
+            MessageBox.Show("Data produk terlaris gagal dimuat:" & vbCrLf & ex.Message,
+                            "Kesalahan Database", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+        End Try
 
         PerbaruiPenjualan()
     End Sub
@@ -219,21 +340,20 @@ Public Class FormMain
 
     Private Sub PerbaruiPenjualan()
         Dim periode As String = If(cmbPeriodePenjualan.SelectedItem Is Nothing, "Bulan Ini", cmbPeriodePenjualan.SelectedItem.ToString())
-        dataGrafik = HitungGrafik(periode)
-        lblNominalPenjualan.Text = Tema.Rupiah(dataGrafik.Sum(Function(k) k.Value))
-        lblPeriodePenjualan.Text = "Akumulasi penjualan " & periode.ToLower()
+        Try
+            dataGrafik = HitungGrafik(periode)
+            lblNominalPenjualan.Text = Tema.Rupiah(dataGrafik.Sum(Function(k) k.Value))
+            lblPeriodePenjualan.Text = "Akumulasi penjualan " & periode.ToLower()
+        Catch ex As Exception
+            dataGrafik = New List(Of KeyValuePair(Of String, Decimal))()
+            lblNominalPenjualan.Text = Tema.Rupiah(0D)
+            lblPeriodePenjualan.Text = "Data penjualan tidak dapat dimuat"
+        End Try
         pnlGrafikPenjualan.Invalidate()
     End Sub
 
     Private Function Jumlahkan(dari As Date, sampai As Date, Optional jenis As String = "") As Decimal
-        Dim total As Decimal = 0D
-        For Each r As DataRow In DataStore.Pesanan.Rows
-            If r("Status").ToString() = "Dibatalkan" Then Continue For
-            If jenis <> "" AndAlso r("Jenis").ToString() <> jenis Then Continue For
-            Dim tgl As Date = CDate(r("TanggalPesan")).Date
-            If tgl >= dari.Date AndAlso tgl <= sampai.Date Then total += CDec(r("TotalTagihan"))
-        Next
-        Return total
+        Return PesananRepository.HitungPenjualan(dari, sampai, jenis)
     End Function
 
     Private Function HitungGrafik(periode As String) As List(Of KeyValuePair(Of String, Decimal))
@@ -338,11 +458,11 @@ Public Class FormMain
     End Sub
 
     Private Sub btnDataProduk_Click(sender As Object, e As EventArgs) Handles btnDataProduk.Click
-        TampilkanHalaman(New UcDataProduk(), "Data Produk", btnDataProduk)
+        TampilkanHalaman(New UcManajemenProduk(), "Manajemen Produk", btnDataProduk)
     End Sub
 
     Private Sub btnPembayaran_Click(sender As Object, e As EventArgs) Handles btnPembayaran.Click
-        TampilkanHalaman(New UcPembayaran(), "Pelunasan", btnPembayaran)
+        TampilkanHalaman(New UcPelunasan(), "Pelunasan", btnPembayaran)
     End Sub
 
     Private Sub btnLaporan_Click(sender As Object, e As EventArgs) Handles btnLaporan.Click
@@ -403,5 +523,11 @@ Public Class FormMain
         Next
     End Sub
 
+    Private Sub lblRingkasanAktivitas_Click(sender As Object, e As EventArgs) Handles lblRingkasanAktivitas.Click
 
+    End Sub
+
+    Private Sub pnlPesananHariIni_Paint(sender As Object, e As PaintEventArgs) Handles pnlPesananHariIni.Paint
+
+    End Sub
 End Class

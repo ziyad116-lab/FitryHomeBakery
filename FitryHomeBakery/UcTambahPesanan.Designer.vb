@@ -94,7 +94,7 @@ Partial Class UcTambahPesanan
         '
         'tlpUtama
         '
-        Me.tlpUtama.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.tlpUtama.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.tlpUtama.ColumnCount = 2
         Me.tlpUtama.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 64.0!))
         Me.tlpUtama.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 36.0!))
@@ -113,7 +113,7 @@ Partial Class UcTambahPesanan
         '
         'Panel7
         '
-        Me.Panel7.BackColor = System.Drawing.Color.White
+        Me.Panel7.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.Panel7.Controls.Add(Me.pnlIsiKeranjang)
         Me.Panel7.Controls.Add(Me.FlowLayoutPanel1)
         Me.Panel7.Controls.Add(Me.Label8)
@@ -127,7 +127,7 @@ Partial Class UcTambahPesanan
         '
         'pnlIsiKeranjang
         '
-        Me.pnlIsiKeranjang.BackColor = System.Drawing.Color.White
+        Me.pnlIsiKeranjang.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlIsiKeranjang.Controls.Add(Me.flpKeranjang)
         Me.pnlIsiKeranjang.Controls.Add(Me.pnlJudulKeranjang)
         Me.pnlIsiKeranjang.Dock = System.Windows.Forms.DockStyle.Fill
@@ -139,7 +139,7 @@ Partial Class UcTambahPesanan
         'flpKeranjang
         '
         Me.flpKeranjang.AutoScroll = True
-        Me.flpKeranjang.BackColor = System.Drawing.Color.White
+        Me.flpKeranjang.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.flpKeranjang.Dock = System.Windows.Forms.DockStyle.Fill
         Me.flpKeranjang.FlowDirection = System.Windows.Forms.FlowDirection.TopDown
         Me.flpKeranjang.Location = New System.Drawing.Point(0, 38)
@@ -151,7 +151,7 @@ Partial Class UcTambahPesanan
         '
         'pnlJudulKeranjang
         '
-        Me.pnlJudulKeranjang.BackColor = System.Drawing.Color.White
+        Me.pnlJudulKeranjang.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlJudulKeranjang.Controls.Add(Me.tlpJudulKeranjang)
         Me.pnlJudulKeranjang.Dock = System.Windows.Forms.DockStyle.Top
         Me.pnlJudulKeranjang.Location = New System.Drawing.Point(0, 0)
@@ -162,7 +162,7 @@ Partial Class UcTambahPesanan
         '
         'tlpJudulKeranjang
         '
-        Me.tlpJudulKeranjang.BackColor = System.Drawing.Color.White
+        Me.tlpJudulKeranjang.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.tlpJudulKeranjang.ColumnCount = 3
         Me.tlpJudulKeranjang.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50.0!))
         Me.tlpJudulKeranjang.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 15.0!))
@@ -183,8 +183,8 @@ Partial Class UcTambahPesanan
         '
         Me.lblJudulProduk.AutoEllipsis = True
         Me.lblJudulProduk.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulProduk.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulProduk.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulProduk.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulProduk.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulProduk.Location = New System.Drawing.Point(0, 0)
         Me.lblJudulProduk.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulProduk.Name = "lblJudulProduk"
@@ -197,8 +197,8 @@ Partial Class UcTambahPesanan
         '
         Me.lblJudulQty.AutoEllipsis = True
         Me.lblJudulQty.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulQty.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulQty.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulQty.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulQty.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulQty.Location = New System.Drawing.Point(178, 0)
         Me.lblJudulQty.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulQty.Name = "lblJudulQty"
@@ -211,8 +211,8 @@ Partial Class UcTambahPesanan
         '
         Me.lblJudulSubtotal.AutoEllipsis = True
         Me.lblJudulSubtotal.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulSubtotal.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulSubtotal.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulSubtotal.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulSubtotal.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulSubtotal.Location = New System.Drawing.Point(231, 0)
         Me.lblJudulSubtotal.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulSubtotal.Name = "lblJudulSubtotal"
@@ -223,11 +223,11 @@ Partial Class UcTambahPesanan
         '
         'FlowLayoutPanel1
         '
-        Me.FlowLayoutPanel1.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.FlowLayoutPanel1.BackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.FlowLayoutPanel1.Controls.Add(Me.Label18)
         Me.FlowLayoutPanel1.Controls.Add(Me.Label19)
         Me.FlowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Bottom
-        Me.FlowLayoutPanel1.ForeColor = System.Drawing.Color.White
+        Me.FlowLayoutPanel1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.FlowLayoutPanel1.Location = New System.Drawing.Point(0, 655)
         Me.FlowLayoutPanel1.Name = "FlowLayoutPanel1"
         Me.FlowLayoutPanel1.Size = New System.Drawing.Size(380, 50)
@@ -237,7 +237,7 @@ Partial Class UcTambahPesanan
         'Label18
         '
         Me.Label18.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label18.ForeColor = System.Drawing.Color.White
+        Me.Label18.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.Label18.Location = New System.Drawing.Point(3, 0)
         Me.Label18.Name = "Label18"
         Me.Label18.Size = New System.Drawing.Size(74, 42)
@@ -259,10 +259,10 @@ Partial Class UcTambahPesanan
         '
         'Label8
         '
-        Me.Label8.BackColor = System.Drawing.Color.White
+        Me.Label8.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.Label8.Dock = System.Windows.Forms.DockStyle.Top
         Me.Label8.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label8.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.Label8.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.Label8.Location = New System.Drawing.Point(0, 0)
         Me.Label8.Name = "Label8"
         Me.Label8.Size = New System.Drawing.Size(380, 56)
@@ -272,7 +272,7 @@ Partial Class UcTambahPesanan
         '
         'Panel8
         '
-        Me.Panel8.BackColor = System.Drawing.Color.White
+        Me.Panel8.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.Panel8.Controls.Add(Me.lblIdPesanan)
         Me.Panel8.Controls.Add(Me.btnBatal)
         Me.Panel8.Controls.Add(Me.lblJamAmbil)
@@ -300,7 +300,7 @@ Partial Class UcTambahPesanan
         '
         Me.lblIdPesanan.AutoSize = True
         Me.lblIdPesanan.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblIdPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblIdPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblIdPesanan.Location = New System.Drawing.Point(254, 14)
         Me.lblIdPesanan.Name = "lblIdPesanan"
         Me.lblIdPesanan.Size = New System.Drawing.Size(0, 30)
@@ -309,12 +309,14 @@ Partial Class UcTambahPesanan
         'btnBatal
         '
         Me.btnBatal.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.btnBatal.BackColor = System.Drawing.Color.FromArgb(CType(CType(190, Byte), Integer), CType(CType(112, Byte), Integer), CType(CType(105, Byte), Integer))
+        Me.btnBatal.BackColor = System.Drawing.Color.FromArgb(CType(CType(185, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.btnBatal.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnBatal.FlatAppearance.BorderSize = 0
+        Me.btnBatal.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(164, Byte), Integer), CType(CType(94, Byte), Integer), CType(CType(88, Byte), Integer))
+        Me.btnBatal.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(219, Byte), Integer))
         Me.btnBatal.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnBatal.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnBatal.ForeColor = System.Drawing.Color.White
+        Me.btnBatal.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.btnBatal.Location = New System.Drawing.Point(343, 202)
         Me.btnBatal.Name = "btnBatal"
         Me.btnBatal.Size = New System.Drawing.Size(150, 44)
@@ -327,7 +329,7 @@ Partial Class UcTambahPesanan
         Me.lblJamAmbil.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.lblJamAmbil.AutoSize = True
         Me.lblJamAmbil.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblJamAmbil.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.lblJamAmbil.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblJamAmbil.Location = New System.Drawing.Point(375, 154)
         Me.lblJamAmbil.Name = "lblJamAmbil"
         Me.lblJamAmbil.Size = New System.Drawing.Size(101, 25)
@@ -347,12 +349,14 @@ Partial Class UcTambahPesanan
         'btnSimpan
         '
         Me.btnSimpan.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.btnSimpan.BackColor = System.Drawing.Color.FromArgb(CType(CType(107, Byte), Integer), CType(CType(143, Byte), Integer), CType(CType(116, Byte), Integer))
+        Me.btnSimpan.BackColor = System.Drawing.Color.FromArgb(CType(CType(102, Byte), Integer), CType(CType(134, Byte), Integer), CType(CType(107, Byte), Integer))
         Me.btnSimpan.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnSimpan.FlatAppearance.BorderSize = 0
+        Me.btnSimpan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(85, Byte), Integer), CType(CType(116, Byte), Integer), CType(CType(90, Byte), Integer))
+        Me.btnSimpan.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(CType(CType(220, Byte), Integer), CType(CType(232, Byte), Integer), CType(CType(220, Byte), Integer))
         Me.btnSimpan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnSimpan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnSimpan.ForeColor = System.Drawing.Color.White
+        Me.btnSimpan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.btnSimpan.Location = New System.Drawing.Point(503, 202)
         Me.btnSimpan.Name = "btnSimpan"
         Me.btnSimpan.Size = New System.Drawing.Size(150, 44)
@@ -374,7 +378,7 @@ Partial Class UcTambahPesanan
         Me.Label26.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.Label26.AutoSize = True
         Me.Label26.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label26.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label26.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label26.Location = New System.Drawing.Point(375, 106)
         Me.Label26.Name = "Label26"
         Me.Label26.Size = New System.Drawing.Size(92, 25)
@@ -395,7 +399,7 @@ Partial Class UcTambahPesanan
         Me.Label25.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.Label25.AutoSize = True
         Me.Label25.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label25.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label25.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label25.Location = New System.Drawing.Point(375, 58)
         Me.Label25.Name = "Label25"
         Me.Label25.Size = New System.Drawing.Size(91, 25)
@@ -430,7 +434,7 @@ Partial Class UcTambahPesanan
         '
         Me.Label23.AutoSize = True
         Me.Label23.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label23.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label23.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label23.Location = New System.Drawing.Point(20, 154)
         Me.Label23.Name = "Label23"
         Me.Label23.Size = New System.Drawing.Size(117, 25)
@@ -441,7 +445,7 @@ Partial Class UcTambahPesanan
         '
         Me.Label22.AutoSize = True
         Me.Label22.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label22.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label22.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label22.Location = New System.Drawing.Point(20, 106)
         Me.Label22.Name = "Label22"
         Me.Label22.Size = New System.Drawing.Size(72, 25)
@@ -452,7 +456,7 @@ Partial Class UcTambahPesanan
         '
         Me.Label21.AutoSize = True
         Me.Label21.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label21.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label21.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label21.Location = New System.Drawing.Point(20, 58)
         Me.Label21.Name = "Label21"
         Me.Label21.Size = New System.Drawing.Size(62, 25)
@@ -463,7 +467,7 @@ Partial Class UcTambahPesanan
         '
         Me.Label20.AutoSize = True
         Me.Label20.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label20.ForeColor = System.Drawing.Color.FromArgb(CType(CType(60, Byte), Integer), CType(CType(56, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.Label20.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.Label20.Location = New System.Drawing.Point(20, 10)
         Me.Label20.Name = "Label20"
         Me.Label20.Size = New System.Drawing.Size(194, 32)
@@ -472,7 +476,7 @@ Partial Class UcTambahPesanan
         '
         'pnlKatalog
         '
-        Me.pnlKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.pnlKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.pnlKatalog.Controls.Add(Me.flpDaftar)
         Me.pnlKatalog.Controls.Add(Me.pnlJudulKatalog)
         Me.pnlKatalog.Controls.Add(Me.tlpFilter)
@@ -487,7 +491,7 @@ Partial Class UcTambahPesanan
         'flpDaftar
         '
         Me.flpDaftar.AutoScroll = True
-        Me.flpDaftar.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.flpDaftar.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.flpDaftar.Controls.Add(Me.tlpBarisContoh)
         Me.flpDaftar.Controls.Add(Me.lblTidakAda)
         Me.flpDaftar.Dock = System.Windows.Forms.DockStyle.Fill
@@ -501,7 +505,7 @@ Partial Class UcTambahPesanan
         '
         'tlpBarisContoh
         '
-        Me.tlpBarisContoh.BackColor = System.Drawing.Color.White
+        Me.tlpBarisContoh.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.tlpBarisContoh.ColumnCount = 7
         Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30.0!))
         Me.tlpBarisContoh.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 14.0!))
@@ -530,7 +534,7 @@ Partial Class UcTambahPesanan
         Me.lblContohNama.AutoEllipsis = True
         Me.lblContohNama.Dock = System.Windows.Forms.DockStyle.Fill
         Me.lblContohNama.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!)
-        Me.lblContohNama.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblContohNama.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblContohNama.Location = New System.Drawing.Point(0, 0)
         Me.lblContohNama.Margin = New System.Windows.Forms.Padding(0)
         Me.lblContohNama.Name = "lblContohNama"
@@ -545,7 +549,7 @@ Partial Class UcTambahPesanan
         Me.lblContohKategori.AutoEllipsis = True
         Me.lblContohKategori.Dock = System.Windows.Forms.DockStyle.Fill
         Me.lblContohKategori.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.lblContohKategori.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblContohKategori.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblContohKategori.Location = New System.Drawing.Point(192, 0)
         Me.lblContohKategori.Margin = New System.Windows.Forms.Padding(0)
         Me.lblContohKategori.Name = "lblContohKategori"
@@ -559,7 +563,7 @@ Partial Class UcTambahPesanan
         Me.lblContohHarga.AutoEllipsis = True
         Me.lblContohHarga.Dock = System.Windows.Forms.DockStyle.Fill
         Me.lblContohHarga.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblContohHarga.ForeColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(82, Byte), Integer))
+        Me.lblContohHarga.ForeColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.lblContohHarga.Location = New System.Drawing.Point(281, 0)
         Me.lblContohHarga.Margin = New System.Windows.Forms.Padding(0)
         Me.lblContohHarga.Name = "lblContohHarga"
@@ -570,10 +574,10 @@ Partial Class UcTambahPesanan
         '
         'lblContohStatus
         '
-        Me.lblContohStatus.BackColor = System.Drawing.Color.FromArgb(CType(CType(46, Byte), Integer), CType(CType(125, Byte), Integer), CType(CType(50, Byte), Integer))
+        Me.lblContohStatus.BackColor = System.Drawing.Color.FromArgb(CType(CType(85, Byte), Integer), CType(CType(116, Byte), Integer), CType(CType(90, Byte), Integer))
         Me.lblContohStatus.Dock = System.Windows.Forms.DockStyle.Fill
         Me.lblContohStatus.Font = New System.Drawing.Font("Segoe UI", 8.5!, System.Drawing.FontStyle.Bold)
-        Me.lblContohStatus.ForeColor = System.Drawing.Color.White
+        Me.lblContohStatus.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.lblContohStatus.Location = New System.Drawing.Point(389, 16)
         Me.lblContohStatus.Margin = New System.Windows.Forms.Padding(6, 16, 6, 16)
         Me.lblContohStatus.Name = "lblContohStatus"
@@ -584,14 +588,14 @@ Partial Class UcTambahPesanan
         '
         'btnContohMin
         '
-        Me.btnContohMin.BackColor = System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(190, Byte), Integer), CType(CType(184, Byte), Integer))
+        Me.btnContohMin.BackColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(215, Byte), Integer), CType(CType(204, Byte), Integer))
         Me.btnContohMin.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnContohMin.Dock = System.Windows.Forms.DockStyle.Fill
         Me.btnContohMin.Enabled = False
         Me.btnContohMin.FlatAppearance.BorderSize = 0
         Me.btnContohMin.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnContohMin.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnContohMin.ForeColor = System.Drawing.Color.White
+        Me.btnContohMin.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.btnContohMin.Location = New System.Drawing.Point(514, 11)
         Me.btnContohMin.Margin = New System.Windows.Forms.Padding(3, 11, 3, 11)
         Me.btnContohMin.Name = "btnContohMin"
@@ -604,7 +608,7 @@ Partial Class UcTambahPesanan
         '
         Me.lblContohQty.Dock = System.Windows.Forms.DockStyle.Fill
         Me.lblContohQty.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblContohQty.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblContohQty.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblContohQty.Location = New System.Drawing.Point(562, 0)
         Me.lblContohQty.Margin = New System.Windows.Forms.Padding(0)
         Me.lblContohQty.Name = "lblContohQty"
@@ -615,13 +619,13 @@ Partial Class UcTambahPesanan
         '
         'btnContohPlus
         '
-        Me.btnContohPlus.BackColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.btnContohPlus.BackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.btnContohPlus.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnContohPlus.Dock = System.Windows.Forms.DockStyle.Fill
         Me.btnContohPlus.FlatAppearance.BorderSize = 0
         Me.btnContohPlus.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnContohPlus.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnContohPlus.ForeColor = System.Drawing.Color.White
+        Me.btnContohPlus.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.btnContohPlus.Location = New System.Drawing.Point(603, 11)
         Me.btnContohPlus.Margin = New System.Windows.Forms.Padding(3, 11, 3, 11)
         Me.btnContohPlus.Name = "btnContohPlus"
@@ -633,7 +637,7 @@ Partial Class UcTambahPesanan
         'lblTidakAda
         '
         Me.lblTidakAda.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.lblTidakAda.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblTidakAda.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblTidakAda.Location = New System.Drawing.Point(13, 86)
         Me.lblTidakAda.Name = "lblTidakAda"
         Me.lblTidakAda.Size = New System.Drawing.Size(640, 64)
@@ -644,7 +648,7 @@ Partial Class UcTambahPesanan
         '
         'pnlJudulKatalog
         '
-        Me.pnlJudulKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(220, Byte), Integer))
+        Me.pnlJudulKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlJudulKatalog.Controls.Add(Me.tlpJudulKatalog)
         Me.pnlJudulKatalog.Dock = System.Windows.Forms.DockStyle.Top
         Me.pnlJudulKatalog.Location = New System.Drawing.Point(10, 110)
@@ -655,7 +659,7 @@ Partial Class UcTambahPesanan
         '
         'tlpJudulKatalog
         '
-        Me.tlpJudulKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(220, Byte), Integer))
+        Me.tlpJudulKatalog.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.tlpJudulKatalog.ColumnCount = 7
         Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30.0!))
         Me.tlpJudulKatalog.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 14.0!))
@@ -682,8 +686,8 @@ Partial Class UcTambahPesanan
         '
         Me.lblJudulNama.AutoEllipsis = True
         Me.lblJudulNama.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulNama.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulNama.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulNama.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulNama.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulNama.Location = New System.Drawing.Point(0, 0)
         Me.lblJudulNama.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulNama.Name = "lblJudulNama"
@@ -697,8 +701,8 @@ Partial Class UcTambahPesanan
         '
         Me.lblJudulKategori.AutoEllipsis = True
         Me.lblJudulKategori.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulKategori.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulKategori.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulKategori.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulKategori.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulKategori.Location = New System.Drawing.Point(191, 0)
         Me.lblJudulKategori.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulKategori.Name = "lblJudulKategori"
@@ -711,8 +715,8 @@ Partial Class UcTambahPesanan
         '
         Me.lblJudulHarga.AutoEllipsis = True
         Me.lblJudulHarga.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulHarga.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulHarga.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulHarga.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulHarga.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulHarga.Location = New System.Drawing.Point(280, 0)
         Me.lblJudulHarga.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulHarga.Name = "lblJudulHarga"
@@ -725,8 +729,8 @@ Partial Class UcTambahPesanan
         '
         Me.lblJudulStatus.AutoEllipsis = True
         Me.lblJudulStatus.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulStatus.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulStatus.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulStatus.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulStatus.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulStatus.Location = New System.Drawing.Point(382, 0)
         Me.lblJudulStatus.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulStatus.Name = "lblJudulStatus"
@@ -740,8 +744,8 @@ Partial Class UcTambahPesanan
         Me.lblJudulJumlah.AutoEllipsis = True
         Me.tlpJudulKatalog.SetColumnSpan(Me.lblJudulJumlah, 3)
         Me.lblJudulJumlah.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.lblJudulJumlah.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Bold)
-        Me.lblJudulJumlah.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblJudulJumlah.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJudulJumlah.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
         Me.lblJudulJumlah.Location = New System.Drawing.Point(509, 0)
         Me.lblJudulJumlah.Margin = New System.Windows.Forms.Padding(0)
         Me.lblJudulJumlah.Name = "lblJudulJumlah"
@@ -752,7 +756,7 @@ Partial Class UcTambahPesanan
         '
         'tlpFilter
         '
-        Me.tlpFilter.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.tlpFilter.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.tlpFilter.ColumnCount = 2
         Me.tlpFilter.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 62.0!))
         Me.tlpFilter.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 38.0!))
@@ -792,7 +796,7 @@ Partial Class UcTambahPesanan
         '
         Me.Label1.Dock = System.Windows.Forms.DockStyle.Top
         Me.Label1.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.Label1.Location = New System.Drawing.Point(10, 10)
         Me.Label1.Name = "Label1"
         Me.Label1.Padding = New System.Windows.Forms.Padding(10, 0, 0, 0)
@@ -803,7 +807,7 @@ Partial Class UcTambahPesanan
         '
         'pnlHeader
         '
-        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(241, Byte), Integer), CType(CType(244, Byte), Integer))
+        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.pnlHeader.Controls.Add(Me.lblDeskripsiHalaman)
         Me.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top
         Me.pnlHeader.Location = New System.Drawing.Point(0, 0)
@@ -815,7 +819,7 @@ Partial Class UcTambahPesanan
         '
         Me.lblDeskripsiHalaman.AutoSize = True
         Me.lblDeskripsiHalaman.Font = New System.Drawing.Font("Segoe UI", 10.5!)
-        Me.lblDeskripsiHalaman.ForeColor = System.Drawing.Color.FromArgb(CType(CType(108, Byte), Integer), CType(CType(108, Byte), Integer), CType(CType(116, Byte), Integer))
+        Me.lblDeskripsiHalaman.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblDeskripsiHalaman.Location = New System.Drawing.Point(24, 10)
         Me.lblDeskripsiHalaman.Name = "lblDeskripsiHalaman"
         Me.lblDeskripsiHalaman.Size = New System.Drawing.Size(629, 30)
@@ -826,7 +830,7 @@ Partial Class UcTambahPesanan
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(11.0!, 28.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.Controls.Add(Me.tlpUtama)
         Me.Font = New System.Drawing.Font("Segoe UI", 10.0!)
         Me.Name = "UcTambahPesanan"

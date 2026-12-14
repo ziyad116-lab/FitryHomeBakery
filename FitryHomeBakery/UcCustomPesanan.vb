@@ -1,10 +1,13 @@
 ﻿Imports System.Globalization
 Imports System.IO
+Imports System.Drawing
+Imports System.Windows.Forms
 
 Public Class UcCustomPesanan
 
     Private lokasiReferensi As String = ""
     Private gambarBawaan As Image
+    Private sedangAturLayout As Boolean = False
     Private ReadOnly ofdReferensi As New OpenFileDialog With {
         .Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp",
         .Title = "Pilih Foto Referensi"
@@ -16,6 +19,16 @@ Public Class UcCustomPesanan
         gambarBawaan = PictureBox1.Image
         Label2.Cursor = Cursors.Hand
         Label2.Text = "Upload Referensi (klik gambar)"
+        Label2.AutoSize = False
+        Label2.Width = PictureBox1.Width
+        Label2.Left = PictureBox1.Left
+        Label2.TextAlign = ContentAlignment.MiddleCenter
+
+        Panel1.AutoScroll = True
+        Panel1.AutoScrollMinSize = New Size(920, 590)
+        AddHandler Panel1.SizeChanged, AddressOf Panel1_SizeChanged
+        TerapkanTemaCustom()
+        AturLayoutResponsif()
 
         ComboBox2.Items.AddRange(New Object() {
         "Diameter 16 cm",
@@ -27,7 +40,7 @@ Public Class UcCustomPesanan
     })
 
         Try
-            ComboBox1.DataSource = DataStore.AmbilKategoriRoti()
+            ComboBox1.DataSource = KatalogProdukRepository.AmbilKategori()
             ComboBox1.DisplayMember = "nama_kategori"
             ComboBox1.ValueMember = "id_kategori"
             ComboBox1.SelectedIndex = -1
@@ -49,6 +62,112 @@ Public Class UcCustomPesanan
         PlaceholderHelper.SetPlaceholder(TextBox4, "Catatan tambahan dari pelanggan...")
 
         Kosongkan()
+    End Sub
+
+    ' ============================================================
+    '  TEMA DAN LAYOUT RESPONSIF
+    ' ============================================================
+    Private Sub TerapkanTemaCustom()
+        BackColor = Tema.Krem
+        Panel1.BackColor = Tema.Krem
+        pnlHeader.BackColor = Tema.Krem
+        lblDeskripsiHalaman.BackColor = Color.Transparent
+        lblDeskripsiHalaman.ForeColor = Tema.TeksRedup
+
+        For Each lbl As Label In New Label() {
+            lblNamaPelanggan, lblNoWA, lblTglAmbil,
+            Label21, Label3, Label4, Label5, Label6, Label7
+        }
+            lbl.ForeColor = Tema.CoklatSedang
+            lbl.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold)
+            lbl.BackColor = Color.Transparent
+        Next
+
+        Label2.ForeColor = Tema.Aksen
+        Label2.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold)
+        Label2.BackColor = Color.Transparent
+
+        For Each txt As TextBox In New TextBox() {
+            txtNamaPelanggan, txtNoWA, TextBox1, TextBox2, TextBox3, TextBox4
+        }
+            txt.BackColor = Tema.Kartu
+            txt.ForeColor = Tema.TeksUtama
+            txt.BorderStyle = BorderStyle.FixedSingle
+            txt.Font = New Font("Segoe UI", 9.5F, FontStyle.Regular)
+        Next
+
+        For Each cmb As ComboBox In New ComboBox() {ComboBox1, ComboBox2}
+            cmb.BackColor = Tema.Kartu
+            cmb.ForeColor = Tema.TeksUtama
+            cmb.FlatStyle = FlatStyle.Flat
+            cmb.Font = New Font("Segoe UI", 9.5F, FontStyle.Regular)
+        Next
+
+        PictureBox1.BackColor = Tema.Kartu
+        PictureBox1.BorderStyle = BorderStyle.FixedSingle
+
+        For Each dtp As DateTimePicker In New DateTimePicker() {dtpTglAmbil, dtpJamAmbil}
+            dtp.CalendarForeColor = Tema.TeksUtama
+            dtp.CalendarMonthBackground = Tema.Kartu
+            dtp.CalendarTitleBackColor = Tema.Aksen
+            dtp.CalendarTitleForeColor = Tema.TeksTerang
+            dtp.CalendarTrailingForeColor = Tema.TeksRedup
+            dtp.Font = New Font("Segoe UI", 9.5F, FontStyle.Regular)
+        Next
+
+        btnSimpan.UseVisualStyleBackColor = False
+        btnSimpan.BackColor = Tema.TombolSimpan
+        btnSimpan.ForeColor = Tema.TeksTerang
+        btnSimpan.FlatStyle = FlatStyle.Flat
+        btnSimpan.FlatAppearance.BorderSize = 0
+        btnSimpan.FlatAppearance.MouseOverBackColor = Tema.TombolSimpanHover
+        btnSimpan.FlatAppearance.MouseDownBackColor = Tema.TombolSimpanTekan
+
+        btnHapus.UseVisualStyleBackColor = False
+        btnHapus.BackColor = Tema.TombolBatal
+        btnHapus.ForeColor = Tema.TeksTerang
+        btnHapus.FlatStyle = FlatStyle.Flat
+        btnHapus.FlatAppearance.BorderSize = 0
+        btnHapus.FlatAppearance.MouseOverBackColor = Tema.TombolBatalHover
+        btnHapus.FlatAppearance.MouseDownBackColor = Tema.TombolBatalTekan
+    End Sub
+
+    Private Sub Panel1_SizeChanged(sender As Object, e As EventArgs)
+        AturLayoutResponsif()
+    End Sub
+
+    Private Sub AturLayoutResponsif()
+        If Panel1 Is Nothing OrElse Panel1.IsDisposed OrElse sedangAturLayout Then Return
+
+        sedangAturLayout = True
+        Try
+            ' DisplayRectangle mencakup area virtual AutoScroll, sehingga kontrol
+            ' tetap berada di dalam layout walaupun lebar viewport lebih kecil.
+            Dim lebarPanel As Integer = Math.Max(Panel1.ClientSize.Width, Panel1.DisplayRectangle.Width)
+            If lebarPanel <= 0 Then Return
+
+            ' Semua kolom input mengikuti lebar panel dan menyisakan margin kanan 24 px.
+            Dim daftarInput As Control() = {
+                txtNamaPelanggan, txtNoWA, ComboBox1, ComboBox2,
+                TextBox1, TextBox2, TextBox3, TextBox4
+            }
+
+            For Each kontrol As Control In daftarInput
+                kontrol.Width = Math.Max(200, lebarPanel - kontrol.Left - 24)
+                kontrol.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
+            Next
+
+            ' Tombol selalu menempel di kanan dengan jarak yang konsisten.
+            btnSimpan.Left = Math.Max(24, lebarPanel - 24 - btnSimpan.Width)
+            btnHapus.Left = Math.Max(24, btnSimpan.Left - 16 - btnHapus.Width)
+            btnSimpan.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+            btnHapus.Anchor = AnchorStyles.Top Or AnchorStyles.Right
+
+            PictureBox1.Anchor = AnchorStyles.Top Or AnchorStyles.Left
+            Label2.Anchor = AnchorStyles.Top Or AnchorStyles.Left
+        Finally
+            sedangAturLayout = False
+        End Try
     End Sub
 
     ' ============================================================
@@ -119,6 +238,32 @@ Public Class UcCustomPesanan
         kontrol.Focus()
     End Sub
 
+    ' Salin foto ke folder aplikasi agar tidak bergantung pada lokasi file asli pelanggan.
+    ' Database menyimpan path file hasil salinan ini.
+    Private Function SimpanFotoReferensiPermanen(pathAsal As String) As String
+        If String.IsNullOrWhiteSpace(pathAsal) Then Return String.Empty
+        If Not File.Exists(pathAsal) Then
+            Throw New FileNotFoundException("File foto referensi tidak ditemukan.", pathAsal)
+        End If
+
+        Dim ekstensi As String = Path.GetExtension(pathAsal).ToLowerInvariant()
+        If ekstensi <> ".jpg" AndAlso ekstensi <> ".jpeg" AndAlso
+           ekstensi <> ".png" AndAlso ekstensi <> ".bmp" Then
+            Throw New InvalidOperationException("Format foto referensi harus JPG, JPEG, PNG, atau BMP.")
+        End If
+
+        Dim folder As String = Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+            "FitryHomeBakery", "ReferensiCustom")
+        Directory.CreateDirectory(folder)
+
+        Dim namaFile As String = DateTime.Now.ToString("yyyyMMdd_HHmmss_fff") & "_" &
+                                 Guid.NewGuid().ToString("N") & ekstensi
+        Dim tujuan As String = Path.Combine(folder, namaFile)
+        File.Copy(pathAsal, tujuan, False)
+        Return tujuan
+    End Function
+
     Private Sub btnSimpan_Click(sender As Object, e As EventArgs) Handles btnSimpan.Click
         If txtNamaPelanggan.Text.Trim() = "" Then Peringatan("Nama pelanggan harus diisi.", txtNamaPelanggan) : Return
         If txtNoWA.Text.Trim() = "" Then Peringatan("Nomor WhatsApp harus diisi.", txtNoWA) : Return
@@ -132,27 +277,51 @@ Public Class UcCustomPesanan
         End If
         If dtpTglAmbil.Value.Date < Date.Today Then Peringatan("Tanggal ambil tidak boleh sebelum hari ini.", dtpTglAmbil) : Return
 
-        Dim catatan As New List(Of String)
-        If TextBox1.Text.Trim() <> "" Then catatan.Add("Warna/Tema: " & TextBox1.Text.Trim())
-        If TextBox2.Text.Trim() <> "" Then catatan.Add("Tulisan: " & TextBox2.Text.Trim())
-        If TextBox4.Text.Trim() <> "" Then catatan.Add("Catatan: " & TextBox4.Text.Trim())
-
-        Dim items As New List(Of ItemKeranjang) From {
-            New ItemKeranjang With {.Nama = "Custom " & ComboBox1.Text & " " & ComboBox2.Text, .Harga = harga, .Qty = 1}
-        }
-
         Dim nominal As Decimal? = DialogBantu.TanyaNominal(
             "Total " & Tema.Rupiah(harga) & "." & vbCrLf & "Masukkan nominal DP (angka saja, kosongkan jika belum ada DP):",
             "DP Pesanan Custom", harga, True)
         Dim dp As Decimal = If(nominal.HasValue, nominal.Value, 0D)
 
-        Dim nomor As String = DataStore.SimpanPesanan(
-            txtNamaPelanggan.Text.Trim(), txtNoWA.Text.Trim(), "Custom", items,
-            Date.Today, dtpTglAmbil.Value, dtpJamAmbil.Value.ToString("HH:mm"),
-            String.Join("; ", catatan), lokasiReferensi, dp, "Tunai")
+        Dim fotoUntukDatabase As String = String.Empty
+        Try
+            If Not String.IsNullOrWhiteSpace(lokasiReferensi) Then
+                fotoUntukDatabase = SimpanFotoReferensiPermanen(lokasiReferensi)
+            End If
 
-        MessageBox.Show("Pesanan custom " & nomor & " berhasil disimpan.", "Berhasil", MessageBoxButtons.OK, MessageBoxIcon.Information)
-        Kosongkan()
+            Dim idKategori As Integer = Convert.ToInt32(ComboBox1.SelectedValue)
+            Dim idPesanan As Integer = PesananRepository.SimpanPesananCustom(
+                txtNamaPelanggan.Text.Trim(),
+                txtNoWA.Text.Trim(),
+                Date.Today,
+                dtpTglAmbil.Value.Date,
+                dtpJamAmbil.Value.TimeOfDay,
+                idKategori,
+                ComboBox2.Text,
+                TextBox1.Text.Trim(),
+                TextBox2.Text.Trim(),
+                fotoUntukDatabase,
+                TextBox4.Text.Trim(),
+                harga,
+                dp,
+                "Tunai"
+            )
+
+            MessageBox.Show("Pesanan custom #" & idPesanan.ToString() & " berhasil disimpan ke MariaDB.",
+                            "Berhasil", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            Kosongkan()
+        Catch ex As Exception
+            ' Jika transaksi database gagal, hapus salinan foto yang belum terpakai.
+            If fotoUntukDatabase <> String.Empty AndAlso File.Exists(fotoUntukDatabase) Then
+                Try
+                    File.Delete(fotoUntukDatabase)
+                Catch
+                    ' Kegagalan pembersihan tidak boleh menutupi error utama.
+                End Try
+            End If
+
+            MessageBox.Show("Pesanan custom gagal disimpan ke MariaDB:" & vbCrLf & ex.Message,
+                            "Kesalahan Database", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
     End Sub
 
     Private Sub pnlHeader_Paint(sender As Object, e As PaintEventArgs) Handles pnlHeader.Paint

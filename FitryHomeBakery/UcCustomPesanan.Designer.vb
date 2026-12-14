@@ -52,7 +52,7 @@ Partial Class UcCustomPesanan
         '
         'Panel1
         '
-        Me.Panel1.BackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(241, Byte), Integer), CType(CType(244, Byte), Integer))
+        Me.Panel1.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.Panel1.Controls.Add(Me.TextBox4)
         Me.Panel1.Controls.Add(Me.Label7)
         Me.Panel1.Controls.Add(Me.TextBox3)
@@ -85,12 +85,13 @@ Partial Class UcCustomPesanan
         '
         'TextBox4
         '
-        Me.TextBox4.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.TextBox4.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.TextBox4.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.TextBox4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.TextBox4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.TextBox4.Location = New System.Drawing.Point(531, 408)
         Me.TextBox4.Multiline = True
         Me.TextBox4.Name = "TextBox4"
+        Me.TextBox4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TextBox4.ScrollBars = System.Windows.Forms.ScrollBars.Vertical
         Me.TextBox4.Size = New System.Drawing.Size(543, 90)
         Me.TextBox4.TabIndex = 20
@@ -100,7 +101,7 @@ Partial Class UcCustomPesanan
         Me.Label7.AutoSize = True
         Me.Label7.BackColor = System.Drawing.Color.Transparent
         Me.Label7.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label7.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label7.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label7.Location = New System.Drawing.Point(377, 412)
         Me.Label7.Name = "Label7"
         Me.Label7.Size = New System.Drawing.Size(148, 25)
@@ -109,11 +110,12 @@ Partial Class UcCustomPesanan
         '
         'TextBox3
         '
-        Me.TextBox3.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.TextBox3.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.TextBox3.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.TextBox3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.TextBox3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.TextBox3.Location = New System.Drawing.Point(531, 360)
         Me.TextBox3.Name = "TextBox3"
+        Me.TextBox3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TextBox3.Size = New System.Drawing.Size(543, 33)
         Me.TextBox3.TabIndex = 18
         '
@@ -122,7 +124,7 @@ Partial Class UcCustomPesanan
         Me.Label6.AutoSize = True
         Me.Label6.BackColor = System.Drawing.Color.Transparent
         Me.Label6.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label6.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label6.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label6.Location = New System.Drawing.Point(377, 364)
         Me.Label6.Name = "Label6"
         Me.Label6.Size = New System.Drawing.Size(64, 25)
@@ -132,14 +134,14 @@ Partial Class UcCustomPesanan
         'btnHapus
         '
         Me.btnHapus.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.btnHapus.BackColor = System.Drawing.Color.Brown
+        Me.btnHapus.BackColor = System.Drawing.Color.FromArgb(CType(CType(185, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.btnHapus.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnHapus.FlatAppearance.BorderSize = 0
-        Me.btnHapus.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(CType(CType(249, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(224, Byte), Integer))
-        Me.btnHapus.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(145, Byte), Integer), CType(CType(48, Byte), Integer), CType(CType(40, Byte), Integer))
+        Me.btnHapus.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(219, Byte), Integer))
+        Me.btnHapus.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(164, Byte), Integer), CType(CType(94, Byte), Integer), CType(CType(88, Byte), Integer))
         Me.btnHapus.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnHapus.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnHapus.ForeColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(251, Byte), Integer), CType(CType(249, Byte), Integer))
+        Me.btnHapus.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.btnHapus.Location = New System.Drawing.Point(810, 520)
         Me.btnHapus.Name = "btnHapus"
         Me.btnHapus.Size = New System.Drawing.Size(126, 40)
@@ -149,25 +151,26 @@ Partial Class UcCustomPesanan
         '
         'TextBox2
         '
-        Me.TextBox2.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.TextBox2.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.TextBox2.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.TextBox2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.TextBox2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.TextBox2.Location = New System.Drawing.Point(531, 312)
         Me.TextBox2.Name = "TextBox2"
+        Me.TextBox2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TextBox2.Size = New System.Drawing.Size(543, 33)
         Me.TextBox2.TabIndex = 16
         '
         'btnSimpan
         '
         Me.btnSimpan.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.btnSimpan.BackColor = System.Drawing.Color.OliveDrab
+        Me.btnSimpan.BackColor = System.Drawing.Color.FromArgb(CType(CType(102, Byte), Integer), CType(CType(134, Byte), Integer), CType(CType(107, Byte), Integer))
         Me.btnSimpan.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnSimpan.FlatAppearance.BorderSize = 0
-        Me.btnSimpan.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(90, Byte), Integer), CType(CType(10, Byte), Integer))
-        Me.btnSimpan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(90, Byte), Integer), CType(CType(10, Byte), Integer))
+        Me.btnSimpan.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(CType(CType(220, Byte), Integer), CType(CType(232, Byte), Integer), CType(CType(220, Byte), Integer))
+        Me.btnSimpan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(85, Byte), Integer), CType(CType(116, Byte), Integer), CType(CType(90, Byte), Integer))
         Me.btnSimpan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnSimpan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.btnSimpan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(251, Byte), Integer), CType(CType(249, Byte), Integer))
+        Me.btnSimpan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.btnSimpan.Location = New System.Drawing.Point(948, 520)
         Me.btnSimpan.Name = "btnSimpan"
         Me.btnSimpan.Size = New System.Drawing.Size(126, 40)
@@ -177,20 +180,21 @@ Partial Class UcCustomPesanan
         '
         'TextBox1
         '
-        Me.TextBox1.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.TextBox1.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.TextBox1.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.TextBox1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.TextBox1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.TextBox1.Location = New System.Drawing.Point(531, 264)
         Me.TextBox1.Name = "TextBox1"
+        Me.TextBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TextBox1.Size = New System.Drawing.Size(543, 33)
         Me.TextBox1.TabIndex = 14
         '
         'ComboBox2
         '
-        Me.ComboBox2.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.ComboBox2.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.ComboBox2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.ComboBox2.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.ComboBox2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.ComboBox2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.ComboBox2.FormattingEnabled = True
         Me.ComboBox2.Location = New System.Drawing.Point(531, 216)
         Me.ComboBox2.Name = "ComboBox2"
@@ -199,10 +203,10 @@ Partial Class UcCustomPesanan
         '
         'ComboBox1
         '
-        Me.ComboBox1.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.ComboBox1.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.ComboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.ComboBox1.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.ComboBox1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.ComboBox1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.ComboBox1.FormattingEnabled = True
         Me.ComboBox1.Location = New System.Drawing.Point(531, 168)
         Me.ComboBox1.Name = "ComboBox1"
@@ -214,7 +218,7 @@ Partial Class UcCustomPesanan
         Me.Label5.AutoSize = True
         Me.Label5.BackColor = System.Drawing.Color.Transparent
         Me.Label5.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label5.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label5.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label5.Location = New System.Drawing.Point(377, 316)
         Me.Label5.Name = "Label5"
         Me.Label5.Size = New System.Drawing.Size(72, 25)
@@ -226,7 +230,7 @@ Partial Class UcCustomPesanan
         Me.Label4.AutoSize = True
         Me.Label4.BackColor = System.Drawing.Color.Transparent
         Me.Label4.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label4.Location = New System.Drawing.Point(377, 268)
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(120, 25)
@@ -238,7 +242,7 @@ Partial Class UcCustomPesanan
         Me.Label3.AutoSize = True
         Me.Label3.BackColor = System.Drawing.Color.Transparent
         Me.Label3.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label3.Location = New System.Drawing.Point(377, 220)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(74, 25)
@@ -250,7 +254,7 @@ Partial Class UcCustomPesanan
         Me.Label21.AutoSize = True
         Me.Label21.BackColor = System.Drawing.Color.Transparent
         Me.Label21.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label21.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label21.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.Label21.Location = New System.Drawing.Point(377, 172)
         Me.Label21.Name = "Label21"
         Me.Label21.Size = New System.Drawing.Size(85, 25)
@@ -259,13 +263,14 @@ Partial Class UcCustomPesanan
         '
         'Label2
         '
-        Me.Label2.AutoSize = True
+        Me.Label2.AutoSize = False
         Me.Label2.BackColor = System.Drawing.Color.Transparent
+        Me.Label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         Me.Label2.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.Label2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.Label2.Location = New System.Drawing.Point(24, 303)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(158, 25)
+        Me.Label2.Size = New System.Drawing.Size(324, 25)
         Me.Label2.TabIndex = 1
         Me.Label2.Text = "Upload Referensi"
         '
@@ -281,7 +286,7 @@ Partial Class UcCustomPesanan
         '
         'PictureBox1
         '
-        Me.PictureBox1.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.PictureBox1.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.PictureBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.PictureBox1.Cursor = System.Windows.Forms.Cursors.Hand
         Me.PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), System.Drawing.Image)
@@ -294,10 +299,10 @@ Partial Class UcCustomPesanan
         '
         'dtpTglAmbil
         '
-        Me.dtpTglAmbil.CalendarForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
-        Me.dtpTglAmbil.CalendarMonthBackground = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
-        Me.dtpTglAmbil.CalendarTitleBackColor = System.Drawing.Color.FromArgb(CType(CType(207, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(17, Byte), Integer))
-        Me.dtpTglAmbil.CalendarTitleForeColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(251, Byte), Integer), CType(CType(249, Byte), Integer))
+        Me.dtpTglAmbil.CalendarForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        Me.dtpTglAmbil.CalendarMonthBackground = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        Me.dtpTglAmbil.CalendarTitleBackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
+        Me.dtpTglAmbil.CalendarTitleForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.dtpTglAmbil.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
         Me.dtpTglAmbil.Location = New System.Drawing.Point(531, 120)
         Me.dtpTglAmbil.Name = "dtpTglAmbil"
@@ -306,10 +311,10 @@ Partial Class UcCustomPesanan
         '
         'dtpJamAmbil
         '
-        Me.dtpJamAmbil.CalendarForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
-        Me.dtpJamAmbil.CalendarMonthBackground = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
-        Me.dtpJamAmbil.CalendarTitleBackColor = System.Drawing.Color.FromArgb(CType(CType(207, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(17, Byte), Integer))
-        Me.dtpJamAmbil.CalendarTitleForeColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(251, Byte), Integer), CType(CType(249, Byte), Integer))
+        Me.dtpJamAmbil.CalendarForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        Me.dtpJamAmbil.CalendarMonthBackground = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        Me.dtpJamAmbil.CalendarTitleBackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
+        Me.dtpJamAmbil.CalendarTitleForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.dtpJamAmbil.CustomFormat = "HH:mm"
         Me.dtpJamAmbil.Format = System.Windows.Forms.DateTimePickerFormat.Custom
         Me.dtpJamAmbil.Location = New System.Drawing.Point(771, 120)
@@ -323,7 +328,7 @@ Partial Class UcCustomPesanan
         Me.lblTglAmbil.AutoSize = True
         Me.lblTglAmbil.BackColor = System.Drawing.Color.Transparent
         Me.lblTglAmbil.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblTglAmbil.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.lblTglAmbil.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblTglAmbil.Location = New System.Drawing.Point(377, 124)
         Me.lblTglAmbil.Name = "lblTglAmbil"
         Me.lblTglAmbil.Size = New System.Drawing.Size(134, 25)
@@ -332,11 +337,12 @@ Partial Class UcCustomPesanan
         '
         'txtNoWA
         '
-        Me.txtNoWA.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.txtNoWA.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.txtNoWA.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.txtNoWA.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.txtNoWA.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.txtNoWA.Location = New System.Drawing.Point(531, 72)
         Me.txtNoWA.Name = "txtNoWA"
+        Me.txtNoWA.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.txtNoWA.Size = New System.Drawing.Size(543, 33)
         Me.txtNoWA.TabIndex = 6
         '
@@ -345,7 +351,7 @@ Partial Class UcCustomPesanan
         Me.lblNoWA.AutoSize = True
         Me.lblNoWA.BackColor = System.Drawing.Color.Transparent
         Me.lblNoWA.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNoWA.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.lblNoWA.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblNoWA.Location = New System.Drawing.Point(377, 76)
         Me.lblNoWA.Name = "lblNoWA"
         Me.lblNoWA.Size = New System.Drawing.Size(131, 25)
@@ -354,11 +360,12 @@ Partial Class UcCustomPesanan
         '
         'txtNamaPelanggan
         '
-        Me.txtNamaPelanggan.BackColor = System.Drawing.Color.FromArgb(CType(CType(253, Byte), Integer), CType(CType(253, Byte), Integer), CType(CType(254, Byte), Integer))
+        Me.txtNamaPelanggan.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.txtNamaPelanggan.Font = New System.Drawing.Font("Segoe UI", 9.5!)
-        Me.txtNamaPelanggan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(52, Byte), Integer), CType(CType(56, Byte), Integer))
+        Me.txtNamaPelanggan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.txtNamaPelanggan.Location = New System.Drawing.Point(531, 24)
         Me.txtNamaPelanggan.Name = "txtNamaPelanggan"
+        Me.txtNamaPelanggan.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.txtNamaPelanggan.Size = New System.Drawing.Size(543, 33)
         Me.txtNamaPelanggan.TabIndex = 4
         '
@@ -367,7 +374,7 @@ Partial Class UcCustomPesanan
         Me.lblNamaPelanggan.AutoSize = True
         Me.lblNamaPelanggan.BackColor = System.Drawing.Color.Transparent
         Me.lblNamaPelanggan.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNamaPelanggan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(92, Byte), Integer), CType(CType(98, Byte), Integer))
+        Me.lblNamaPelanggan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblNamaPelanggan.Location = New System.Drawing.Point(377, 28)
         Me.lblNamaPelanggan.Name = "lblNamaPelanggan"
         Me.lblNamaPelanggan.Size = New System.Drawing.Size(156, 25)
@@ -376,7 +383,7 @@ Partial Class UcCustomPesanan
         '
         'pnlHeader
         '
-        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(241, Byte), Integer), CType(CType(244, Byte), Integer))
+        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.pnlHeader.Controls.Add(Me.lblDeskripsiHalaman)
         Me.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top
         Me.pnlHeader.Location = New System.Drawing.Point(0, 0)
@@ -389,7 +396,7 @@ Partial Class UcCustomPesanan
         Me.lblDeskripsiHalaman.AutoSize = True
         Me.lblDeskripsiHalaman.BackColor = System.Drawing.Color.Transparent
         Me.lblDeskripsiHalaman.Font = New System.Drawing.Font("Segoe UI", 10.5!)
-        Me.lblDeskripsiHalaman.ForeColor = System.Drawing.Color.FromArgb(CType(CType(108, Byte), Integer), CType(CType(108, Byte), Integer), CType(CType(116, Byte), Integer))
+        Me.lblDeskripsiHalaman.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblDeskripsiHalaman.Location = New System.Drawing.Point(24, 10)
         Me.lblDeskripsiHalaman.Name = "lblDeskripsiHalaman"
         Me.lblDeskripsiHalaman.Size = New System.Drawing.Size(759, 30)
@@ -400,7 +407,7 @@ Partial Class UcCustomPesanan
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(11.0!, 28.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(241, Byte), Integer), CType(CType(244, Byte), Integer))
+        Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.Controls.Add(Me.Panel1)
         Me.Controls.Add(Me.pnlHeader)
         Me.Font = New System.Drawing.Font("Segoe UI", 10.0!)

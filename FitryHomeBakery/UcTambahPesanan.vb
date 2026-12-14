@@ -10,14 +10,16 @@
     End Class
 
     ' Sumber data produk
-    Private ReadOnly sumberProduk As IKatalogProdukSumber = New KatalogProdukDummy()
+    Private ReadOnly sumberProduk As IKatalogProdukSumber = New KatalogProdukDatabase()
     Private ReadOnly daftarProduk As New List(Of KatalogProduk)
     Private ReadOnly qtyProduk As New Dictionary(Of Integer, Integer)
     Private ReadOnly daftarBaris As New List(Of BarisProduk)
 
-    Private idPesananBaru As String = ""
     Private tampilanSudahDiatur As Boolean = False
     Private sedangMemuat As Boolean = False
+
+    ' Pengelola dropdown saran pencarian produk.
+    Private saranCari As SaranPencarian
 
     ' Font
     Private ReadOnly fonNama As New Font("Segoe UI Semibold", 9.5F)
@@ -27,10 +29,10 @@
     Private ReadOnly fonTombol As New Font("Segoe UI", 10.0F, FontStyle.Bold)
     Private ReadOnly fonKeranjang As New Font("Segoe UI", 9.5F)
 
-    Private ReadOnly warnaHijau As Color = Color.FromArgb(46, 125, 50)
-    Private ReadOnly warnaMerah As Color = Color.FromArgb(176, 58, 46)
-    Private ReadOnly warnaTombolAktif As Color = Color.FromArgb(121, 85, 72)
-    Private ReadOnly warnaTombolMati As Color = Color.FromArgb(200, 190, 184)
+    Private ReadOnly warnaHijau As Color = Tema.Sukses
+    Private ReadOnly warnaMerah As Color = Tema.Bahaya
+    Private ReadOnly warnaTombolAktif As Color = Tema.Aksen
+    Private ReadOnly warnaTombolMati As Color = Tema.Pasir
 
     ' Skala ukuran sesuai DPI layar
     Private Function Px(nilai As Integer) As Integer
@@ -89,6 +91,16 @@
 
         cmbKategori.SelectedIndex = 0
         sedangMemuat = False
+
+        ' Saran otomatis seperti pada halaman Manajemen Produk.
+        ' Handler saran dipasang sebelum handler filter agar daftar saran
+        ' diperbarui lebih dahulu ketika teks pencarian berubah.
+        If saranCari Is Nothing Then
+            saranCari = New SaranPencarian(
+                txtCari,
+                Function() daftarProduk.Select(Function(p) p.Nama)
+            )
+        End If
 
         TerapkanKolomKatalog(tlpJudulKatalog)
 
@@ -162,6 +174,7 @@
         ' ===== 5. ISIAN DATA PELANGGAN =====
         PlaceholderHelper.SetPlaceholder(TextBox1, "Nama pelanggan")
         PlaceholderHelper.SetPlaceholder(TextBox2, "Nomor WhatsApp")
+        PlaceholderHelper.SetPlaceholder(txtCari, "Cari nama produk...")
         ComboBox1.Items.AddRange(New Object() {"Belum Bayar", "DP", "Lunas"})
         SetelAwalForm()
 
@@ -180,6 +193,7 @@
 
     Private Sub TerapkanTemaVisual()
         Me.BackColor = Tema.Krem
+        tlpUtama.BackColor = Tema.Krem
 
         pnlHeader.BackColor = Tema.Krem
         lblDeskripsiHalaman.BackColor = Color.Transparent
@@ -188,20 +202,51 @@
         pnlKatalog.BackColor = Tema.Krem
         Label1.BackColor = Tema.Krem
         Label1.ForeColor = Tema.CoklatTua
+        flpDaftar.BackColor = Tema.Krem
+        tlpFilter.BackColor = Tema.Krem
 
-        ' Pengaturan warna kartu produk dilewati
-        ' karena nama panel harus disesuaikan dengan Designer.
+        txtCari.BackColor = Tema.Kartu
+        txtCari.ForeColor = Tema.TeksUtama
+        cmbKategori.BackColor = Tema.Kartu
+        cmbKategori.ForeColor = Tema.TeksUtama
+
+        ' Header katalog mengikuti palet header tabel Tema.vb.
+        pnlJudulKatalog.BackColor = Tema.LatarTabelHeader
+        tlpJudulKatalog.BackColor = Tema.LatarTabelHeader
+
+        For Each lbl As Label In New Label() {
+            lblJudulNama, lblJudulKategori, lblJudulHarga,
+            lblJudulStatus, lblJudulJumlah
+        }
+            lbl.ForeColor = Tema.TeksTabelHeader
+            lbl.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold)
+        Next
 
         Panel7.BackColor = Tema.Kartu
         Label8.BackColor = Tema.Kartu
         Label8.ForeColor = Tema.CoklatTua
+        pnlIsiKeranjang.BackColor = Tema.Kartu
+        flpKeranjang.BackColor = Tema.Kartu
+        pnlJudulKeranjang.BackColor = Tema.LatarTabelHeader
+        tlpJudulKeranjang.BackColor = Tema.LatarTabelHeader
+
+        ' Header tabel keranjang menggunakan gaya yang sama dengan katalog.
+        For Each lbl As Label In New Label() {
+            lblJudulProduk, lblJudulQty, lblJudulSubtotal
+        }
+            lbl.ForeColor = Tema.TeksTabelHeader
+            lbl.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold)
+        Next
+
+        RemoveHandler pnlJudulKatalog.Paint, AddressOf GambarGarisHeaderTabel
+        AddHandler pnlJudulKatalog.Paint, AddressOf GambarGarisHeaderTabel
+        RemoveHandler pnlJudulKeranjang.Paint, AddressOf GambarGarisHeaderTabel
+        AddHandler pnlJudulKeranjang.Paint, AddressOf GambarGarisHeaderTabel
 
         FlowLayoutPanel1.BackColor = Tema.Aksen
         FlowLayoutPanel1.ForeColor = Tema.TeksTerang
-
         Label18.BackColor = Tema.Aksen
         Label18.ForeColor = Tema.TeksTerang
-
         Label19.BackColor = Tema.Aksen
         Label19.ForeColor = Tema.TeksTerang
 
@@ -214,6 +259,9 @@
             lbl.ForeColor = Tema.CoklatSedang
         Next
 
+        lblIdPesanan.ForeColor = Tema.CoklatSedang
+        lblTidakAda.ForeColor = Tema.TeksRedup
+
         For Each kontrol As Control In New Control() {
             TextBox1, TextBox2, ComboBox1,
             DateTimePicker1, DateTimePicker2, dtpJamAmbil
@@ -222,20 +270,30 @@
             kontrol.ForeColor = Tema.TeksUtama
         Next
 
-        btnBatal.BackColor = Tema.Pasir
-        btnBatal.ForeColor = Tema.TeksUtama
+        btnBatal.BackColor = Tema.TombolBatal
+        btnBatal.ForeColor = Tema.TeksTerang
         btnBatal.FlatStyle = FlatStyle.Flat
         btnBatal.FlatAppearance.BorderSize = 0
-        btnBatal.FlatAppearance.MouseOverBackColor = Tema.CoklatHover
+        btnBatal.FlatAppearance.MouseOverBackColor = Tema.TombolBatalHover
+        btnBatal.FlatAppearance.MouseDownBackColor = Tema.TombolBatalTekan
         btnBatal.UseVisualStyleBackColor = False
 
-        btnSimpan.BackColor = Tema.Aksen
+        btnSimpan.BackColor = Tema.TombolSimpan
         btnSimpan.ForeColor = Tema.TeksTerang
         btnSimpan.FlatStyle = FlatStyle.Flat
         btnSimpan.FlatAppearance.BorderSize = 0
-        btnSimpan.FlatAppearance.MouseOverBackColor = Tema.TombolHover
-        btnSimpan.FlatAppearance.MouseDownBackColor = Tema.TombolHover
+        btnSimpan.FlatAppearance.MouseOverBackColor = Tema.TombolSimpanHover
+        btnSimpan.FlatAppearance.MouseDownBackColor = Tema.TombolSimpanTekan
         btnSimpan.UseVisualStyleBackColor = False
+    End Sub
+
+    Private Sub GambarGarisHeaderTabel(sender As Object, e As PaintEventArgs)
+        Dim panelHeader As Control = DirectCast(sender, Control)
+
+        Using pena As New Pen(Tema.GarisTabel)
+            Dim y As Integer = panelHeader.ClientSize.Height - 1
+            e.Graphics.DrawLine(pena, 0, y, panelHeader.ClientSize.Width, y)
+        End Using
     End Sub
 
     ' ============================================================
@@ -265,13 +323,15 @@
             .Margin = New Padding(Px(2), Px(7), Px(2), Px(7)),
             .FlatStyle = FlatStyle.Flat,
             .BackColor = warnaTombolAktif,
-            .ForeColor = Color.White,
+            .ForeColor = Tema.TeksTerang,
             .Font = fonTombol,
             .Cursor = Cursors.Hand,
             .UseVisualStyleBackColor = False
         }
 
         b.FlatAppearance.BorderSize = 0
+        b.FlatAppearance.MouseOverBackColor = Tema.TombolHover
+        b.FlatAppearance.MouseDownBackColor = Tema.TombolTekan
 
         Return b
     End Function
@@ -286,7 +346,7 @@
             .RowCount = 1,
             .Height = Px(44),
             .Margin = New Padding(0, 0, 0, Px(6)),
-            .BackColor = Color.White
+            .BackColor = Tema.Kartu
         }
 
         t.RowStyles.Add(New RowStyle(SizeType.Percent, 100.0F))
@@ -315,7 +375,7 @@
             Tema.Rupiah(p.Harga),
             ContentAlignment.MiddleLeft,
             fonHarga,
-            Color.FromArgb(184, 111, 82)
+            Tema.Aksen
         )
 
         Dim lblStatus As New Label With {
@@ -324,7 +384,7 @@
             .Margin = New Padding(Px(4), Px(10), Px(4), Px(10)),
             .TextAlign = ContentAlignment.MiddleCenter,
             .Font = fonStatus,
-            .ForeColor = Color.White,
+            .ForeColor = Tema.TeksTerang,
             .BackColor = If(p.Tersedia, warnaHijau, warnaMerah)
         }
 
@@ -376,6 +436,13 @@
             warnaTombolAktif,
             warnaTombolMati
         )
+        b.BtnMin.ForeColor = If(b.BtnMin.Enabled, Tema.TeksTerang, Tema.TeksRedup)
+        b.BtnMin.FlatAppearance.MouseOverBackColor = If(
+            b.BtnMin.Enabled, Tema.TombolHover, Tema.Pasir
+        )
+        b.BtnMin.FlatAppearance.MouseDownBackColor = If(
+            b.BtnMin.Enabled, Tema.TombolTekan, Tema.Pasir
+        )
 
         b.BtnPlus.Enabled = b.Produk.Tersedia
 
@@ -383,6 +450,13 @@
             b.BtnPlus.Enabled,
             warnaTombolAktif,
             warnaTombolMati
+        )
+        b.BtnPlus.ForeColor = If(b.BtnPlus.Enabled, Tema.TeksTerang, Tema.TeksRedup)
+        b.BtnPlus.FlatAppearance.MouseOverBackColor = If(
+            b.BtnPlus.Enabled, Tema.TombolHover, Tema.Pasir
+        )
+        b.BtnPlus.FlatAppearance.MouseDownBackColor = If(
+            b.BtnPlus.Enabled, Tema.TombolTekan, Tema.Pasir
         )
     End Sub
 
@@ -642,8 +716,8 @@
         End If
     End Sub
 
-    Private Function KumpulkanItem() As List(Of ItemPesananSementara)
-        Dim hasil As New List(Of ItemPesananSementara)
+    Private Function KumpulkanItem() As List(Of ItemKeranjang)
+        Dim hasil As New List(Of ItemKeranjang)
 
         For Each p In daftarProduk
 
@@ -652,8 +726,8 @@
             If q > 0 Then
 
                 hasil.Add(
-                    New ItemPesananSementara With {
-                        .ProdukId = p.Id,
+                    New ItemKeranjang With {
+                        .IdProduk = p.Id,
                         .Nama = p.Nama,
                         .Harga = p.Harga,
                         .Qty = q
@@ -671,11 +745,8 @@
     ' ============================================================
 
     Private Sub MuatIdPesanan()
-        idPesananBaru =
-            PesananSementaraStore.BuatNomorBerikutnya()
-
-        lblIdPesanan.Text =
-            "No. Pesanan: " & idPesananBaru
+        ' ID dibuat oleh AUTO_INCREMENT MariaDB ketika pesanan benar-benar disimpan.
+        lblIdPesanan.Text = "No. Pesanan: otomatis saat disimpan"
     End Sub
 
     ' ============================================================
@@ -770,7 +841,7 @@
 
         End If
 
-        Dim items As List(Of ItemPesananSementara) =
+        Dim items As List(Of ItemKeranjang) =
             KumpulkanItem()
 
         If items.Count = 0 Then
@@ -835,37 +906,38 @@
 
         End Select
 
-        ' Penyimpanan sementara (belum menggunakan database)
-        Dim pesanan As PesananSementara =
-            PesananSementaraStore.Simpan(
+        Try
+            Dim idPesanan As Integer = PesananRepository.SimpanPesananReguler(
                 TextBox1.Text.Trim(),
                 TextBox2.Text.Trim(),
                 DateTimePicker1.Value.Date,
                 DateTimePicker2.Value.Date,
-                dtpJamAmbil.Value.ToString("HH:mm"),
-                ComboBox1.Text,
+                dtpJamAmbil.Value.TimeOfDay,
+                items,
                 dp,
-                items
+                "Tunai"
             )
 
-        MessageBox.Show(
-            "Pesanan " & pesanan.Nomor &
-            " berhasil disimpan sementara (tanpa database)." &
-            vbCrLf &
-            "Total: " & Tema.Rupiah(total) &
-            If(
-                dp > 0D,
-                vbCrLf & "Dibayar: " & Tema.Rupiah(dp),
-                ""
-            ),
-            "Berhasil",
-            MessageBoxButtons.OK,
-            MessageBoxIcon.Information
-        )
+            MessageBox.Show(
+                "Pesanan #" & idPesanan.ToString() & " berhasil disimpan ke MariaDB." &
+                vbCrLf & "Total: " & Tema.Rupiah(total) &
+                If(dp > 0D, vbCrLf & "Dibayar: " & Tema.Rupiah(dp), ""),
+                "Berhasil",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information
+            )
 
-        SetelAwalForm()
-        PerbaruiKeranjang()
-        MuatIdPesanan()
+            SetelAwalForm()
+            PerbaruiKeranjang()
+            MuatIdPesanan()
+        Catch ex As Exception
+            MessageBox.Show(
+                "Pesanan gagal disimpan ke MariaDB:" & vbCrLf & ex.Message,
+                "Kesalahan Database",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Error
+            )
+        End Try
 
     End Sub
 

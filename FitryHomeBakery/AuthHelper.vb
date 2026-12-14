@@ -35,7 +35,7 @@ Public Class AuthHelper
                     End If
 
                     ' Simpan ke session
-                    UserSession.CurrentUserId = reader("id_pengguna").ToString()
+                    UserSession.CurrentUserId = Convert.ToInt32(reader("id_pengguna"))
                     UserSession.CurrentNama = reader("nama_pengguna").ToString()
                     UserSession.CurrentRole = reader("role").ToString()
                     Return True

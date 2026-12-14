@@ -1,9 +1,11 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿Imports System.Drawing
+Imports System.Windows.Forms
+
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class FrmDetailPesanan
     Inherits System.Windows.Forms.Form
 
-    'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -14,307 +16,324 @@ Partial Class FrmDetailPesanan
         End Try
     End Sub
 
-    'Required by the Windows Form Designer
     Private components As System.ComponentModel.IContainer
 
-    'NOTE: The following procedure is required by the Windows Form Designer
-    'It can be modified using the Windows Form Designer.  
-    'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        lblJudul = New Label()
-        lblPelangganJudul = New Label()
-        lblPelanggan = New Label()
-        lblTanggalJudul = New Label()
-        lblTanggal = New Label()
-        lblStatus = New Label()
-        lblJenis = New Label()
-        lblStatusJudul = New Label()
-        pnlJudul = New Panel()
-        lblJenisJudul = New Label()
-        lblCatatanJudul = New Label()
-        lblCatatan = New Label()
-        lblTotal = New Label()
-        pnlItem = New Panel()
-        tblItem = New TableLayoutPanel()
-        lblSisa = New Label()
-        btnSimpan = New Button()
-        btnTutup = New Button()
-        lblInfoSelesai = New Label()
-        pnlJudul.SuspendLayout()
-        pnlItem.SuspendLayout()
-        SuspendLayout()
-        ' 
-        ' lblJudul
-        ' 
-        lblJudul.AutoSize = True
-        lblJudul.Font = New Font("Segoe UI", 15F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblJudul.ForeColor = Color.White
-        lblJudul.Location = New Point(24, 12)
-        lblJudul.Name = "lblJudul"
-        lblJudul.Size = New Size(253, 28)
-        lblJudul.TabIndex = 1
-        lblJudul.Text = "Detail Pesanan PSN-0001"
-        ' 
-        ' lblPelangganJudul
-        ' 
-        lblPelangganJudul.AutoSize = True
-        lblPelangganJudul.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblPelangganJudul.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblPelangganJudul.Location = New Point(24, 74)
-        lblPelangganJudul.Name = "lblPelangganJudul"
-        lblPelangganJudul.Size = New Size(64, 15)
-        lblPelangganJudul.TabIndex = 2
-        lblPelangganJudul.Text = "Pelanggan"
-        ' 
-        ' lblPelanggan
-        ' 
-        lblPelanggan.AutoEllipsis = True
-        lblPelanggan.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblPelanggan.Location = New Point(176, 72)
-        lblPelanggan.Name = "lblPelanggan"
-        lblPelanggan.Size = New Size(440, 24)
-        lblPelanggan.TabIndex = 3
-        lblPelanggan.Text = "Label3"
-        ' 
-        ' lblTanggalJudul
-        ' 
-        lblTanggalJudul.AutoSize = True
-        lblTanggalJudul.Font = New Font("Segoe UI", 9F, FontStyle.Bold)
-        lblTanggalJudul.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblTanggalJudul.Location = New Point(24, 102)
-        lblTanggalJudul.Name = "lblTanggalJudul"
-        lblTanggalJudul.Size = New Size(82, 15)
-        lblTanggalJudul.TabIndex = 4
-        lblTanggalJudul.Text = "Tanggal ambil"
-        ' 
-        ' lblTanggal
-        ' 
-        lblTanggal.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblTanggal.Location = New Point(176, 100)
-        lblTanggal.Name = "lblTanggal"
-        lblTanggal.Size = New Size(440, 24)
-        lblTanggal.TabIndex = 5
-        lblTanggal.Text = "Label5"
-        ' 
-        ' lblStatus
-        ' 
-        lblStatus.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblStatus.Location = New Point(176, 128)
-        lblStatus.Name = "lblStatus"
-        lblStatus.Size = New Size(440, 24)
-        lblStatus.TabIndex = 7
-        lblStatus.Text = "Label7"
-        ' 
-        ' lblJenis
-        ' 
-        lblJenis.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblJenis.Location = New Point(176, 156)
-        lblJenis.Name = "lblJenis"
-        lblJenis.Size = New Size(440, 24)
-        lblJenis.TabIndex = 10
-        lblJenis.Text = "Label2"
-        ' 
-        ' lblStatusJudul
-        ' 
-        lblStatusJudul.AutoSize = True
-        lblStatusJudul.Font = New Font("Segoe UI", 9F, FontStyle.Bold)
-        lblStatusJudul.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblStatusJudul.Location = New Point(24, 130)
-        lblStatusJudul.Name = "lblStatusJudul"
-        lblStatusJudul.Size = New Size(42, 15)
-        lblStatusJudul.TabIndex = 21
-        lblStatusJudul.Text = "Status"
-        ' 
+        Me.pnlJudul = New System.Windows.Forms.Panel()
+        Me.lblJudul = New System.Windows.Forms.Label()
+        Me.lblPelangganJudul = New System.Windows.Forms.Label()
+        Me.lblPelanggan = New System.Windows.Forms.Label()
+        Me.lblTanggalJudul = New System.Windows.Forms.Label()
+        Me.lblTanggal = New System.Windows.Forms.Label()
+        Me.lblStatusJudul = New System.Windows.Forms.Label()
+        Me.lblStatus = New System.Windows.Forms.Label()
+        Me.lblJenisJudul = New System.Windows.Forms.Label()
+        Me.lblJenis = New System.Windows.Forms.Label()
+        Me.lblCatatanJudul = New System.Windows.Forms.Label()
+        Me.lblCatatan = New System.Windows.Forms.Label()
+        Me.pnlItem = New System.Windows.Forms.Panel()
+        Me.tblItem = New System.Windows.Forms.TableLayoutPanel()
+        Me.lblTotal = New System.Windows.Forms.Label()
+        Me.lblSisa = New System.Windows.Forms.Label()
+        Me.btnSimpan = New System.Windows.Forms.Button()
+        Me.btnTutup = New System.Windows.Forms.Button()
+        Me.lblInfoSelesai = New System.Windows.Forms.Label()
+        Me.pnlJudul.SuspendLayout()
+        Me.pnlItem.SuspendLayout()
+        Me.SuspendLayout()
+        '
         ' pnlJudul
-        ' 
-        pnlJudul.BackColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        pnlJudul.Controls.Add(lblJudul)
-        pnlJudul.Dock = DockStyle.Top
-        pnlJudul.Location = New Point(0, 0)
-        pnlJudul.Name = "pnlJudul"
-        pnlJudul.Size = New Size(640, 56)
-        pnlJudul.TabIndex = 8
-        ' 
+        '
+        Me.pnlJudul.BackColor = System.Drawing.Color.FromArgb(233, 222, 209)
+        Me.pnlJudul.Controls.Add(Me.lblJudul)
+        Me.pnlJudul.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlJudul.Location = New System.Drawing.Point(0, 0)
+        Me.pnlJudul.Name = "pnlJudul"
+        Me.pnlJudul.Size = New System.Drawing.Size(920, 56)
+        Me.pnlJudul.TabIndex = 0
+        '
+        ' lblJudul
+        '
+        Me.lblJudul.AutoSize = True
+        Me.lblJudul.Font = New System.Drawing.Font("Segoe UI", 15.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblJudul.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.lblJudul.Location = New System.Drawing.Point(24, 12)
+        Me.lblJudul.Name = "lblJudul"
+        Me.lblJudul.Size = New System.Drawing.Size(224, 41)
+        Me.lblJudul.TabIndex = 1
+        Me.lblJudul.Text = "Detail Pesanan"
+        '
+        ' lblPelangganJudul
+        '
+        Me.lblPelangganJudul.AutoSize = True
+        Me.lblPelangganJudul.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblPelangganJudul.ForeColor = System.Drawing.Color.FromArgb(122, 104, 92)
+        Me.lblPelangganJudul.Location = New System.Drawing.Point(24, 78)
+        Me.lblPelangganJudul.Name = "lblPelangganJudul"
+        Me.lblPelangganJudul.Size = New System.Drawing.Size(101, 25)
+        Me.lblPelangganJudul.TabIndex = 2
+        Me.lblPelangganJudul.Text = "Pelanggan"
+        '
+        ' lblPelanggan
+        '
+        Me.lblPelanggan.AutoEllipsis = True
+        Me.lblPelanggan.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.lblPelanggan.Location = New System.Drawing.Point(174, 78)
+        Me.lblPelanggan.Name = "lblPelanggan"
+        Me.lblPelanggan.Size = New System.Drawing.Size(722, 24)
+        Me.lblPelanggan.TabIndex = 3
+        Me.lblPelanggan.Text = "Nama Pelanggan"
+        Me.lblPelanggan.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        '
+        ' lblTanggalJudul
+        '
+        Me.lblTanggalJudul.AutoSize = True
+        Me.lblTanggalJudul.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblTanggalJudul.ForeColor = System.Drawing.Color.FromArgb(122, 104, 92)
+        Me.lblTanggalJudul.Location = New System.Drawing.Point(24, 106)
+        Me.lblTanggalJudul.Name = "lblTanggalJudul"
+        Me.lblTanggalJudul.Size = New System.Drawing.Size(131, 25)
+        Me.lblTanggalJudul.TabIndex = 4
+        Me.lblTanggalJudul.Text = "Tanggal ambil"
+        '
+        ' lblTanggal
+        '
+        Me.lblTanggal.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.lblTanggal.Location = New System.Drawing.Point(174, 106)
+        Me.lblTanggal.Name = "lblTanggal"
+        Me.lblTanggal.Size = New System.Drawing.Size(722, 24)
+        Me.lblTanggal.TabIndex = 5
+        Me.lblTanggal.Text = "Tanggal Pengambilan"
+        Me.lblTanggal.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        '
+        ' lblStatusJudul
+        '
+        Me.lblStatusJudul.AutoSize = True
+        Me.lblStatusJudul.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblStatusJudul.ForeColor = System.Drawing.Color.FromArgb(122, 104, 92)
+        Me.lblStatusJudul.Location = New System.Drawing.Point(24, 134)
+        Me.lblStatusJudul.Name = "lblStatusJudul"
+        Me.lblStatusJudul.Size = New System.Drawing.Size(65, 25)
+        Me.lblStatusJudul.TabIndex = 6
+        Me.lblStatusJudul.Text = "Status"
+        '
+        ' lblStatus
+        '
+        Me.lblStatus.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.lblStatus.Location = New System.Drawing.Point(174, 134)
+        Me.lblStatus.Name = "lblStatus"
+        Me.lblStatus.Size = New System.Drawing.Size(722, 24)
+        Me.lblStatus.TabIndex = 7
+        Me.lblStatus.Text = "Status Pesanan"
+        Me.lblStatus.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        '
         ' lblJenisJudul
-        ' 
-        lblJenisJudul.AutoSize = True
-        lblJenisJudul.Font = New Font("Segoe UI", 9F, FontStyle.Bold)
-        lblJenisJudul.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblJenisJudul.Location = New Point(24, 158)
-        lblJenisJudul.Name = "lblJenisJudul"
-        lblJenisJudul.Size = New Size(34, 15)
-        lblJenisJudul.TabIndex = 22
-        lblJenisJudul.Text = "Jenis"
-        ' 
+        '
+        Me.lblJenisJudul.AutoSize = True
+        Me.lblJenisJudul.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblJenisJudul.ForeColor = System.Drawing.Color.FromArgb(122, 104, 92)
+        Me.lblJenisJudul.Location = New System.Drawing.Point(24, 162)
+        Me.lblJenisJudul.Name = "lblJenisJudul"
+        Me.lblJenisJudul.Size = New System.Drawing.Size(54, 25)
+        Me.lblJenisJudul.TabIndex = 8
+        Me.lblJenisJudul.Text = "Jenis"
+        '
+        ' lblJenis
+        '
+        Me.lblJenis.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.lblJenis.Location = New System.Drawing.Point(174, 162)
+        Me.lblJenis.Name = "lblJenis"
+        Me.lblJenis.Size = New System.Drawing.Size(722, 24)
+        Me.lblJenis.TabIndex = 9
+        Me.lblJenis.Text = "Jenis Pesanan"
+        Me.lblJenis.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        '
         ' lblCatatanJudul
-        ' 
-        lblCatatanJudul.AutoSize = True
-        lblCatatanJudul.Font = New Font("Segoe UI", 9F, FontStyle.Bold)
-        lblCatatanJudul.ForeColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        lblCatatanJudul.Location = New Point(24, 186)
-        lblCatatanJudul.Name = "lblCatatanJudul"
-        lblCatatanJudul.Size = New Size(49, 15)
-        lblCatatanJudul.TabIndex = 11
-        lblCatatanJudul.Text = "Catatan"
-        ' 
+        '
+        Me.lblCatatanJudul.AutoSize = True
+        Me.lblCatatanJudul.Font = New System.Drawing.Font("Segoe UI", 9.0!, System.Drawing.FontStyle.Bold)
+        Me.lblCatatanJudul.ForeColor = System.Drawing.Color.FromArgb(122, 104, 92)
+        Me.lblCatatanJudul.Location = New System.Drawing.Point(24, 190)
+        Me.lblCatatanJudul.Name = "lblCatatanJudul"
+        Me.lblCatatanJudul.Size = New System.Drawing.Size(78, 25)
+        Me.lblCatatanJudul.TabIndex = 10
+        Me.lblCatatanJudul.Text = "Catatan"
+        '
         ' lblCatatan
-        ' 
-        lblCatatan.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblCatatan.Location = New Point(176, 184)
-        lblCatatan.Name = "lblCatatan"
-        lblCatatan.Size = New Size(440, 24)
-        lblCatatan.TabIndex = 12
-        lblCatatan.Text = "Label8"
-        ' 
-        ' lblTotal
-        ' 
-        lblTotal.Font = New Font("Segoe UI", 12F, FontStyle.Bold)
-        lblTotal.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblTotal.Location = New Point(24, 424)
-        lblTotal.Name = "lblTotal"
-        lblTotal.Size = New Size(592, 28)
-        lblTotal.TabIndex = 14
-        lblTotal.Text = "Label9"
-        lblTotal.TextAlign = ContentAlignment.MiddleRight
-        ' 
+        '
+        Me.lblCatatan.AutoEllipsis = True
+        Me.lblCatatan.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.lblCatatan.Location = New System.Drawing.Point(174, 190)
+        Me.lblCatatan.Name = "lblCatatan"
+        Me.lblCatatan.Size = New System.Drawing.Size(722, 40)
+        Me.lblCatatan.TabIndex = 11
+        Me.lblCatatan.Text = "Catatan Pesanan"
+        Me.lblCatatan.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        '
         ' pnlItem
-        ' 
-        pnlItem.AutoScroll = True
-        pnlItem.BackColor = Color.White
-        pnlItem.Controls.Add(tblItem)
-        pnlItem.Location = New Point(24, 222)
-        pnlItem.Name = "pnlItem"
-        pnlItem.Size = New Size(592, 190)
-        pnlItem.TabIndex = 15
-        ' 
+        '
+        Me.pnlItem.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.pnlItem.AutoScroll = True
+        Me.pnlItem.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.pnlItem.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.pnlItem.Controls.Add(Me.tblItem)
+        Me.pnlItem.Location = New System.Drawing.Point(24, 238)
+        Me.pnlItem.Name = "pnlItem"
+        Me.pnlItem.Size = New System.Drawing.Size(872, 444)
+        Me.pnlItem.TabIndex = 12
+        '
         ' tblItem
-        ' 
-        tblItem.AutoSize = True
-        tblItem.BackColor = Color.White
-        tblItem.ColumnCount = 4
-        tblItem.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 215F))
-        tblItem.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 110F))
-        tblItem.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 90F))
-        tblItem.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 160F))
-        tblItem.ForeColor = Color.White
-        tblItem.Location = New Point(0, 0)
-        tblItem.Name = "tblItem"
-        tblItem.RowCount = 1
-        tblItem.RowStyles.Add(New RowStyle(SizeType.Percent, 100F))
-        tblItem.RowStyles.Add(New RowStyle(SizeType.Absolute, 20F))
-        tblItem.Size = New Size(592, 32)
-        tblItem.TabIndex = 0
-        ' 
+        '
+        Me.tblItem.AutoSize = False
+        Me.tblItem.BackColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.tblItem.ColumnCount = 4
+        Me.tblItem.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 42.0!))
+        Me.tblItem.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 18.0!))
+        Me.tblItem.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 16.0!))
+        Me.tblItem.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 24.0!))
+        Me.tblItem.Dock = System.Windows.Forms.DockStyle.Top
+        Me.tblItem.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.tblItem.Location = New System.Drawing.Point(0, 0)
+        Me.tblItem.Name = "tblItem"
+        Me.tblItem.RowCount = 1
+        Me.tblItem.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 38.0!))
+        Me.tblItem.Size = New System.Drawing.Size(870, 38)
+        Me.tblItem.TabIndex = 0
+        '
+        ' lblTotal
+        '
+        Me.lblTotal.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.lblTotal.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
+        Me.lblTotal.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.lblTotal.Location = New System.Drawing.Point(24, 702)
+        Me.lblTotal.Name = "lblTotal"
+        Me.lblTotal.Size = New System.Drawing.Size(872, 28)
+        Me.lblTotal.TabIndex = 13
+        Me.lblTotal.Text = "Total: Rp0"
+        Me.lblTotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        '
         ' lblSisa
-        ' 
-        lblSisa.Font = New Font("Segoe UI", 9F)
-        lblSisa.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        lblSisa.Location = New Point(24, 452)
-        lblSisa.Name = "lblSisa"
-        lblSisa.Size = New Size(592, 24)
-        lblSisa.TabIndex = 16
-        lblSisa.Text = "Label10"
-        lblSisa.TextAlign = ContentAlignment.MiddleRight
-        ' 
+        '
+        Me.lblSisa.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.lblSisa.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.lblSisa.ForeColor = System.Drawing.Color.FromArgb(168, 121, 69)
+        Me.lblSisa.Location = New System.Drawing.Point(24, 730)
+        Me.lblSisa.Name = "lblSisa"
+        Me.lblSisa.Size = New System.Drawing.Size(872, 24)
+        Me.lblSisa.TabIndex = 14
+        Me.lblSisa.Text = "Dibayar Rp0 - Sisa Rp0"
+        Me.lblSisa.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        '
         ' btnSimpan
-        ' 
-        btnSimpan.BackColor = Color.FromArgb(CByte(121), CByte(85), CByte(72))
-        btnSimpan.Cursor = Cursors.Hand
-        btnSimpan.FlatAppearance.BorderSize = 0
-        btnSimpan.FlatStyle = FlatStyle.Flat
-        btnSimpan.Font = New Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnSimpan.ForeColor = Color.White
-        btnSimpan.Location = New Point(310, 486)
-        btnSimpan.Name = "btnSimpan"
-        btnSimpan.Size = New Size(170, 40)
-        btnSimpan.TabIndex = 17
-        btnSimpan.Text = "Simpan Perubahan"
-        btnSimpan.UseVisualStyleBackColor = False
-        ' 
+        '
+        Me.btnSimpan.Anchor = System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right
+        Me.btnSimpan.BackColor = System.Drawing.Color.FromArgb(102, 134, 107)
+        Me.btnSimpan.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnSimpan.FlatAppearance.BorderSize = 0
+        Me.btnSimpan.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(220, 232, 220)
+        Me.btnSimpan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(85, 116, 90)
+        Me.btnSimpan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnSimpan.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnSimpan.ForeColor = System.Drawing.Color.FromArgb(255, 252, 248)
+        Me.btnSimpan.Location = New System.Drawing.Point(594, 774)
+        Me.btnSimpan.Name = "btnSimpan"
+        Me.btnSimpan.Size = New System.Drawing.Size(160, 40)
+        Me.btnSimpan.TabIndex = 15
+        Me.btnSimpan.Text = "Simpan Perubahan"
+        Me.btnSimpan.UseVisualStyleBackColor = False
+        '
         ' btnTutup
-        ' 
-        btnTutup.BackColor = Color.FromArgb(CByte(233), CByte(222), CByte(211))
-        btnTutup.Cursor = Cursors.Hand
-        btnTutup.DialogResult = DialogResult.Cancel
-        btnTutup.FlatAppearance.BorderSize = 0
-        btnTutup.FlatStyle = FlatStyle.Flat
-        btnTutup.Font = New Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnTutup.ForeColor = Color.FromArgb(CByte(73), CByte(51), CByte(43))
-        btnTutup.Location = New Point(486, 488)
-        btnTutup.Name = "btnTutup"
-        btnTutup.Size = New Size(130, 40)
-        btnTutup.TabIndex = 18
-        btnTutup.Text = "Batal"
-        btnTutup.UseVisualStyleBackColor = False
-        ' 
+        '
+        Me.btnTutup.Anchor = System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Right
+        Me.btnTutup.BackColor = System.Drawing.Color.FromArgb(233, 222, 209)
+        Me.btnTutup.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnTutup.DialogResult = System.Windows.Forms.DialogResult.Cancel
+        Me.btnTutup.FlatAppearance.BorderSize = 0
+        Me.btnTutup.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(226, 215, 204)
+        Me.btnTutup.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(243, 229, 217)
+        Me.btnTutup.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnTutup.Font = New System.Drawing.Font("Segoe UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnTutup.ForeColor = System.Drawing.Color.FromArgb(81, 70, 62)
+        Me.btnTutup.Location = New System.Drawing.Point(766, 774)
+        Me.btnTutup.Name = "btnTutup"
+        Me.btnTutup.Size = New System.Drawing.Size(130, 40)
+        Me.btnTutup.TabIndex = 16
+        Me.btnTutup.Text = "Tutup"
+        Me.btnTutup.UseVisualStyleBackColor = False
+        '
         ' lblInfoSelesai
-        ' 
-        lblInfoSelesai.AutoSize = True
-        lblInfoSelesai.ForeColor = Color.FromArgb(CByte(117), CByte(107), CByte(101))
-        lblInfoSelesai.Location = New Point(24, 541)
-        lblInfoSelesai.Name = "lblInfoSelesai"
-        lblInfoSelesai.Size = New Size(428, 19)
-        lblInfoSelesai.TabIndex = 20
-        lblInfoSelesai.Text = "Pesanan yang sudah selesai / dibatalkan tidak bisa diubah jumlahnya"
-        ' 
+        '
+        Me.lblInfoSelesai.Anchor = System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left Or System.Windows.Forms.AnchorStyles.Right
+        Me.lblInfoSelesai.AutoSize = False
+        Me.lblInfoSelesai.Font = New System.Drawing.Font("Segoe UI", 9.0!)
+        Me.lblInfoSelesai.ForeColor = System.Drawing.Color.FromArgb(130, 119, 110)
+        Me.lblInfoSelesai.Location = New System.Drawing.Point(24, 774)
+        Me.lblInfoSelesai.Name = "lblInfoSelesai"
+        Me.lblInfoSelesai.Size = New System.Drawing.Size(546, 34)
+        Me.lblInfoSelesai.TabIndex = 17
+        Me.lblInfoSelesai.Text = "Pesanan yang sudah selesai / dibatalkan tidak bisa diubah jumlahnya"
+        Me.lblInfoSelesai.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
         ' FrmDetailPesanan
-        ' 
-        AutoScaleDimensions = New SizeF(7F, 17F)
-        AutoScaleMode = AutoScaleMode.Font
-        BackColor = Color.FromArgb(CByte(247), CByte(243), CByte(235))
-        ClientSize = New Size(640, 588)
-        Controls.Add(lblJenisJudul)
-        Controls.Add(lblStatusJudul)
-        Controls.Add(lblInfoSelesai)
-        Controls.Add(btnTutup)
-        Controls.Add(btnSimpan)
-        Controls.Add(lblSisa)
-        Controls.Add(pnlItem)
-        Controls.Add(lblTotal)
-        Controls.Add(lblCatatan)
-        Controls.Add(lblCatatanJudul)
-        Controls.Add(lblTanggal)
-        Controls.Add(lblJenis)
-        Controls.Add(pnlJudul)
-        Controls.Add(lblStatus)
-        Controls.Add(lblTanggalJudul)
-        Controls.Add(lblPelanggan)
-        Controls.Add(lblPelangganJudul)
-        Font = New Font("Segoe UI", 10F)
-        FormBorderStyle = FormBorderStyle.FixedDialog
-        MaximizeBox = False
-        MinimizeBox = False
-        Name = "FrmDetailPesanan"
-        ShowInTaskbar = False
-        StartPosition = FormStartPosition.CenterParent
-        Text = "Detail Pesanan"
-        pnlJudul.ResumeLayout(False)
-        pnlJudul.PerformLayout()
-        pnlItem.ResumeLayout(False)
-        pnlItem.PerformLayout()
-        ResumeLayout(False)
-        PerformLayout()
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(11.0!, 28.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.BackColor = System.Drawing.Color.FromArgb(247, 243, 237)
+        Me.CancelButton = Me.btnTutup
+        Me.ClientSize = New System.Drawing.Size(920, 830)
+        Me.Controls.Add(Me.lblInfoSelesai)
+        Me.Controls.Add(Me.btnTutup)
+        Me.Controls.Add(Me.btnSimpan)
+        Me.Controls.Add(Me.lblSisa)
+        Me.Controls.Add(Me.lblTotal)
+        Me.Controls.Add(Me.pnlItem)
+        Me.Controls.Add(Me.lblCatatan)
+        Me.Controls.Add(Me.lblCatatanJudul)
+        Me.Controls.Add(Me.lblJenis)
+        Me.Controls.Add(Me.lblJenisJudul)
+        Me.Controls.Add(Me.lblStatus)
+        Me.Controls.Add(Me.lblStatusJudul)
+        Me.Controls.Add(Me.lblTanggal)
+        Me.Controls.Add(Me.lblTanggalJudul)
+        Me.Controls.Add(Me.lblPelanggan)
+        Me.Controls.Add(Me.lblPelangganJudul)
+        Me.Controls.Add(Me.pnlJudul)
+        Me.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable
+        Me.MaximizeBox = True
+        Me.MinimizeBox = False
+        Me.MinimumSize = New System.Drawing.Size(820, 720)
+        Me.Name = "FrmDetailPesanan"
+        Me.ShowInTaskbar = False
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent
+        Me.Text = "Detail Pesanan"
+        Me.pnlJudul.ResumeLayout(False)
+        Me.pnlJudul.PerformLayout()
+        Me.pnlItem.ResumeLayout(False)
+        Me.ResumeLayout(False)
+        Me.PerformLayout()
+
     End Sub
 
-    Friend WithEvents lblJudul As Label
-    Friend WithEvents lblPelangganJudul As Label
-    Friend WithEvents lblPelanggan As Label
-    Friend WithEvents lblTanggalJudul As Label
-    Friend WithEvents lblTanggal As Label
-    Friend WithEvents lblStatusJudul As Label
-    Friend WithEvents lblStatus As Label
-    Friend WithEvents lblJenisJudul As Label
-    Friend WithEvents lblJenis As Label
-    Friend WithEvents pnlJudul As Panel
-    Friend WithEvents lblCatatanJudul As Label
-    Friend WithEvents lblCatatan As Label
-    Friend WithEvents lblTotal As Label
-    Friend WithEvents pnlItem As Panel
-    Friend WithEvents tblItem As TableLayoutPanel
-    Friend WithEvents lblSisa As Label
-    Friend WithEvents btnSimpan As Button
-    Friend WithEvents btnTutup As Button
-    Friend WithEvents lblInfoSelesai As Label
+    Friend WithEvents lblJudul As System.Windows.Forms.Label
+    Friend WithEvents lblPelangganJudul As System.Windows.Forms.Label
+    Friend WithEvents lblPelanggan As System.Windows.Forms.Label
+    Friend WithEvents lblTanggalJudul As System.Windows.Forms.Label
+    Friend WithEvents lblTanggal As System.Windows.Forms.Label
+    Friend WithEvents lblStatusJudul As System.Windows.Forms.Label
+    Friend WithEvents lblStatus As System.Windows.Forms.Label
+    Friend WithEvents lblJenisJudul As System.Windows.Forms.Label
+    Friend WithEvents lblJenis As System.Windows.Forms.Label
+    Friend WithEvents pnlJudul As System.Windows.Forms.Panel
+    Friend WithEvents lblCatatanJudul As System.Windows.Forms.Label
+    Friend WithEvents lblCatatan As System.Windows.Forms.Label
+    Friend WithEvents lblTotal As System.Windows.Forms.Label
+    Friend WithEvents pnlItem As System.Windows.Forms.Panel
+    Friend WithEvents tblItem As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents lblSisa As System.Windows.Forms.Label
+    Friend WithEvents btnSimpan As System.Windows.Forms.Button
+    Friend WithEvents btnTutup As System.Windows.Forms.Button
+    Friend WithEvents lblInfoSelesai As System.Windows.Forms.Label
 
 End Class

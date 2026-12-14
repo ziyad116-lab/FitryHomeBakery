@@ -1,30 +1,42 @@
-﻿Public Class UcDataPesanan
+﻿Imports System.Collections.Generic
+Imports System.Drawing
+Imports System.Linq
+Imports System.Windows.Forms
+Imports System.Data
+
+Public Class UcDataPesanan
 
     Private saran As SaranPencarian
     Private ReadOnly menuStatus As New ContextMenuStrip()
     Private sedangMuat As Boolean = True
+    Private dtPesanan As DataTable
 
     Private Sub UcDataPesanan_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         If Me.DesignMode Then Return
 
         SiapkanKolom()
 
+        cmbFilterStatus.Items.Clear()
         cmbFilterStatus.Items.Add("Semua Status")
-        cmbFilterStatus.Items.AddRange(DataStore.DaftarStatus.Cast(Of Object)().ToArray())
+        cmbFilterStatus.Items.AddRange(PesananRepository.DaftarStatus.Cast(Of Object)().ToArray())
         cmbFilterStatus.SelectedIndex = 0
 
         SiapkanMenuStatus()
         saran = New SaranPencarian(txtCariPesanan, AddressOf DaftarSaran)
 
+        ' Placeholder yang hilang otomatis saat pengguna mulai mengetik.
+        PlaceholderHelper.SetPlaceholder(
+            txtCariPesanan,
+            "Cari nomor pesanan, nama pelanggan, atau produk..."
+        )
+
         sedangMuat = False
-        TampilkanData()
+        MuatDataPesanan()
     End Sub
 
-    ' ============================================================
-    '  KOLOM TABEL
-    ' ============================================================
     Private Sub SiapkanKolom()
         With dgvDataPesanan
+            .Columns.Clear()
             .Columns.Add("colNomor", "No. Pesanan")
             .Columns.Add("colNama", "Nama Pelanggan")
             .Columns.Add("colProduk", "Produk")
@@ -61,39 +73,79 @@
             .RowHeadersVisible = False
             .SelectionMode = DataGridViewSelectionMode.FullRowSelect
         End With
+
+        ' Tampilan tabel mengikuti palet Tema.vb.
+        With dgvDataPesanan
+            .BackgroundColor = Tema.Kartu
+            .GridColor = Tema.GarisTabel
+            .DefaultCellStyle.BackColor = Tema.Kartu
+            .DefaultCellStyle.ForeColor = Tema.TeksUtama
+            .DefaultCellStyle.SelectionBackColor = Tema.CoklatHover
+            .DefaultCellStyle.SelectionForeColor = Tema.TeksUtama
+            .DefaultCellStyle.Padding = New Padding(7, 0, 7, 0)
+            .AlternatingRowsDefaultCellStyle.BackColor = Tema.Krem
+            .AlternatingRowsDefaultCellStyle.ForeColor = Tema.TeksUtama
+            .AlternatingRowsDefaultCellStyle.SelectionBackColor = Tema.CoklatHover
+            .AlternatingRowsDefaultCellStyle.SelectionForeColor = Tema.TeksUtama
+            .ColumnHeadersDefaultCellStyle.BackColor = Tema.LatarTabelHeader
+            .ColumnHeadersDefaultCellStyle.ForeColor = Tema.TeksTabelHeader
+            .ColumnHeadersDefaultCellStyle.SelectionBackColor = Tema.LatarTabelHeader
+            .ColumnHeadersDefaultCellStyle.SelectionForeColor = Tema.TeksTabelHeader
+            .ColumnHeadersDefaultCellStyle.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold)
+            .ColumnHeadersDefaultCellStyle.Padding = New Padding(7, 0, 7, 0)
+            .ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.False
+            .EnableHeadersVisualStyles = False
+            .ColumnHeadersHeight = 42
+            .RowTemplate.Height = 42
+        End With
+
+        ' Perataan judul kolom mengikuti jenis datanya.
+        dgvDataPesanan.Columns("colNomor").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleLeft
+        dgvDataPesanan.Columns("colNama").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleLeft
+        dgvDataPesanan.Columns("colProduk").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleLeft
+        dgvDataPesanan.Columns("colJumlah").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleCenter
+        dgvDataPesanan.Columns("colTglAmbil").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleCenter
+        dgvDataPesanan.Columns("colJam").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleCenter
+        dgvDataPesanan.Columns("colTotal").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleRight
+        dgvDataPesanan.Columns("colStatus").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleCenter
+        dgvDataPesanan.Columns("colBayar").HeaderCell.Style.Alignment = DataGridViewContentAlignment.MiddleCenter
     End Sub
 
-    ' ============================================================
-    '  SARAN PENCARIAN: nomor pesanan, nama pelanggan, nama produk
-    ' ============================================================
+    Private Sub MuatDataPesanan()
+        Try
+            dtPesanan = PesananRepository.AmbilRingkasanPesanan()
+            TampilkanData()
+        Catch ex As Exception
+            MessageBox.Show("Data pesanan gagal dimuat dari MariaDB:" & vbCrLf & ex.Message,
+                            "Kesalahan Database", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
     Private Function DaftarSaran() As IEnumerable(Of String)
         Dim hasil As New List(Of String)
-        For Each r As DataRow In DataStore.Pesanan.Rows
+        If dtPesanan Is Nothing Then Return hasil
+
+        For Each r As DataRow In dtPesanan.Rows
             hasil.Add(r("NomorPesanan").ToString())
             hasil.Add(r("NamaPelanggan").ToString())
-        Next
-        For Each r As DataRow In DataStore.ItemPesanan.Rows
-            hasil.Add(r("NamaProduk").ToString())
+            hasil.Add(r("Produk").ToString())
         Next
         Return hasil
     End Function
 
-    ' ============================================================
-    '  ISI TABEL + FILTER
-    ' ============================================================
     Private Sub TampilkanData()
-        If sedangMuat Then Return
+        If sedangMuat OrElse dtPesanan Is Nothing Then Return
 
         Dim kata As String = txtCariPesanan.Text.Trim()
         Dim status As String = If(cmbFilterStatus.SelectedIndex > 0, cmbFilterStatus.Text, "")
         Dim dipilih As String = NomorTerpilih()
 
-        Dim baris As List(Of DataRow) = DataStore.Pesanan.Rows.Cast(Of DataRow)().
+        Dim baris As List(Of DataRow) = dtPesanan.Rows.Cast(Of DataRow)().
             OrderBy(Function(r) CDate(r("TanggalAmbil")).Date).
-            ThenBy(Function(r) r("NomorPesanan").ToString()).ToList()
+            ThenBy(Function(r) Convert.ToInt32(r("NomorPesanan"))).ToList()
 
         dgvDataPesanan.Rows.Clear()
-        For Each r In baris
+        For Each r As DataRow In baris
             Dim nomor As String = r("NomorPesanan").ToString()
             Dim tglAmbil As Date = CDate(r("TanggalAmbil")).Date
 
@@ -108,18 +160,26 @@
             If dtpTanggalMulai.Checked AndAlso tglAmbil < dtpTanggalMulai.Value.Date Then Continue For
             If dtpTanggalAkhir.Checked AndAlso tglAmbil > dtpTanggalAkhir.Value.Date Then Continue For
 
+            Dim sisa As Decimal = Convert.ToDecimal(r("SisaTagihan"))
+            Dim statusBayar As String = If(sisa <= 0D, "Lunas", "Belum Lunas")
+
             dgvDataPesanan.Rows.Add(
-                nomor, r("NamaPelanggan").ToString(), r("Produk").ToString(), CInt(r("Jumlah")),
-                tglAmbil.ToString("dd/MM/yyyy"), r("JamAmbil").ToString(),
-                Tema.Rupiah(CDec(r("TotalTagihan"))), r("Status").ToString(),
-                DataStore.StatusPembayaran(nomor))
+                nomor,
+                r("NamaPelanggan").ToString(),
+                r("Produk").ToString(),
+                Convert.ToInt32(r("Jumlah")),
+                tglAmbil.ToString("dd/MM/yyyy"),
+                r("JamAmbil").ToString(),
+                Tema.Rupiah(Convert.ToDecimal(r("TotalTagihan"))),
+                r("Status").ToString(),
+                statusBayar)
         Next
 
-        ' kembalikan pilihan baris sebelumnya
         dgvDataPesanan.ClearSelection()
         If dipilih <> "" Then
             For Each row As DataGridViewRow In dgvDataPesanan.Rows
-                If row.Cells("colNomor").Value.ToString() = dipilih Then
+                If row.Cells("colNomor").Value IsNot Nothing AndAlso
+                   row.Cells("colNomor").Value.ToString() = dipilih Then
                     row.Selected = True
                     Exit For
                 End If
@@ -133,10 +193,10 @@
 
     Private Function NomorTerpilih() As String
         If dgvDataPesanan.SelectedRows.Count = 0 Then Return ""
-        Return dgvDataPesanan.SelectedRows(0).Cells("colNomor").Value.ToString()
+        Dim nilai As Object = dgvDataPesanan.SelectedRows(0).Cells("colNomor").Value
+        Return If(nilai Is Nothing, "", nilai.ToString())
     End Function
 
-    ' warna status & pembayaran
     Private Sub dgvDataPesanan_CellFormatting(sender As Object, e As DataGridViewCellFormattingEventArgs) Handles dgvDataPesanan.CellFormatting
         If e.RowIndex < 0 OrElse e.Value Is Nothing Then Return
         Dim kolom As String = dgvDataPesanan.Columns(e.ColumnIndex).Name
@@ -157,9 +217,6 @@
         e.CellStyle.SelectionForeColor = e.CellStyle.ForeColor
     End Sub
 
-    ' ============================================================
-    '  EVENT FILTER
-    ' ============================================================
     Private Sub txtCariPesanan_TextChanged(sender As Object, e As EventArgs) Handles txtCariPesanan.TextChanged
         TampilkanData()
     End Sub
@@ -189,9 +246,6 @@
         TampilkanData()
     End Sub
 
-    ' ============================================================
-    '  DETAIL (ubah jumlah dengan NumericUpDown) & UBAH STATUS
-    ' ============================================================
     Private Sub dgvDataPesanan_CellDoubleClick(sender As Object, e As DataGridViewCellEventArgs) Handles dgvDataPesanan.CellDoubleClick
         If e.RowIndex >= 0 Then BukaDetail()
     End Sub
@@ -206,16 +260,27 @@
             MessageBox.Show("Pilih satu pesanan terlebih dahulu.", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information)
             Return
         End If
-        Using f As New FrmDetailPesanan(nomor)
-            f.ShowDialog(Me.FindForm())
-        End Using
-        TampilkanData()
+
+        Try
+            Using f As New FrmDetailPesanan(nomor)
+                f.ShowDialog(Me.FindForm())
+            End Using
+            MuatDataPesanan()
+        Catch ex As Exception
+            MessageBox.Show("Detail pesanan gagal dibuka atau diperbarui:" & vbCrLf & ex.Message,
+                            "Kesalahan", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
     End Sub
 
     Private Sub SiapkanMenuStatus()
+        menuStatus.Items.Clear()
         menuStatus.Font = New Font("Segoe UI", 10.0F)
-        For Each s In DataStore.DaftarStatus
+        menuStatus.BackColor = Tema.Kartu
+        menuStatus.ForeColor = Tema.TeksUtama
+        For Each s As String In PesananRepository.DaftarStatus
             Dim item As New ToolStripMenuItem(s)
+            item.BackColor = Tema.Kartu
+            item.ForeColor = Tema.TeksUtama
             AddHandler item.Click, AddressOf SaatStatusDipilih
             menuStatus.Items.Add(item)
         Next
@@ -232,13 +297,25 @@
     Private Sub SaatStatusDipilih(sender As Object, e As EventArgs)
         Dim nomor As String = NomorTerpilih()
         If nomor = "" Then Return
-        Dim statusBaru As String = DirectCast(sender, ToolStripMenuItem).Text
+        Dim idPesanan As Integer
+        If Not Integer.TryParse(nomor, idPesanan) Then Return
 
+        Dim statusBaru As String = DirectCast(sender, ToolStripMenuItem).Text
         If statusBaru = "Dibatalkan" Then
-            If MessageBox.Show("Batalkan pesanan " & nomor & "?", "Konfirmasi", MessageBoxButtons.YesNo, MessageBoxIcon.Question) <> DialogResult.Yes Then Return
+            If MessageBox.Show("Batalkan pesanan " & nomor & "?", "Konfirmasi",
+                               MessageBoxButtons.YesNo, MessageBoxIcon.Question) <> DialogResult.Yes Then Return
         End If
-        DataStore.UbahStatus(nomor, statusBaru)
-        TampilkanData()
+
+        Try
+            PesananRepository.UbahStatusPesanan(idPesanan, statusBaru)
+            MuatDataPesanan()
+        Catch ex As Exception
+            MessageBox.Show("Status pesanan gagal diperbarui:" & vbCrLf & ex.Message,
+                            "Kesalahan Database", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
+    Private Sub lblDeskripsiHalaman_Click(sender As Object, e As EventArgs) Handles lblDeskripsiHalaman.Click
     End Sub
 
 End Class

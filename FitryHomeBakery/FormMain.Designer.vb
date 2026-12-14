@@ -25,22 +25,22 @@ Partial Class FormMain
         Dim lblDeskripsiPesananMendatang As System.Windows.Forms.Label
         Dim lblDeskripsiRingkasanPenjualan As System.Windows.Forms.Label
         Dim lblDeskripsiProdukTerlaris As System.Windows.Forms.Label
-        Dim DataGridViewCellStyle1 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle2 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle6 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle3 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle4 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle5 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle7 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle8 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle16 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle9 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle10 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle11 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle12 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle13 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle14 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle15 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle17 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle18 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle22 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle19 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle20 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle21 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle23 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle24 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle32 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle25 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle26 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle27 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle28 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle29 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle30 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle31 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
         Me.pnlSidebar = New System.Windows.Forms.Panel()
         Me.btnLogout = New System.Windows.Forms.Button()
         Me.btnPengaturanAkun = New System.Windows.Forms.Button()
@@ -169,7 +169,7 @@ Partial Class FormMain
         '
         'pnlSidebar
         '
-        Me.pnlSidebar.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.pnlSidebar.BackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(209, Byte), Integer))
         Me.pnlSidebar.Controls.Add(Me.btnLogout)
         Me.pnlSidebar.Controls.Add(Me.btnPengaturanAkun)
         Me.pnlSidebar.Controls.Add(Me.btnMenuPesanan)
@@ -191,30 +191,32 @@ Partial Class FormMain
         'btnLogout
         '
         Me.btnLogout.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left), System.Windows.Forms.AnchorStyles)
-        Me.btnLogout.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.btnLogout.BackColor = System.Drawing.Color.FromArgb(CType(CType(185, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.btnLogout.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnLogout.FlatAppearance.BorderSize = 0
-        Me.btnLogout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnLogout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(CType(CType(240, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(219, Byte), Integer))
+        Me.btnLogout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(164, Byte), Integer), CType(CType(94, Byte), Integer), CType(CType(88, Byte), Integer))
         Me.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnLogout.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnLogout.ForeColor = System.Drawing.Color.White
+        Me.btnLogout.ForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.btnLogout.Location = New System.Drawing.Point(16, 628)
         Me.btnLogout.Name = "btnLogout"
+        Me.btnLogout.Padding = New System.Windows.Forms.Padding(12, 0, 0, 0)
         Me.btnLogout.Size = New System.Drawing.Size(210, 45)
         Me.btnLogout.TabIndex = 11
-        Me.btnLogout.Text = "Logout"
+        Me.btnLogout.Text = "↪  Logout"
         Me.btnLogout.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         Me.btnLogout.UseVisualStyleBackColor = False
         '
         'btnPengaturanAkun
         '
-        Me.btnPengaturanAkun.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.btnPengaturanAkun.BackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(209, Byte), Integer))
         Me.btnPengaturanAkun.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnPengaturanAkun.FlatAppearance.BorderSize = 0
-        Me.btnPengaturanAkun.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnPengaturanAkun.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnPengaturanAkun.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnPengaturanAkun.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnPengaturanAkun.ForeColor = System.Drawing.Color.White
+        Me.btnPengaturanAkun.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnPengaturanAkun.Location = New System.Drawing.Point(16, 339)
         Me.btnPengaturanAkun.Name = "btnPengaturanAkun"
         Me.btnPengaturanAkun.Size = New System.Drawing.Size(210, 45)
@@ -225,13 +227,13 @@ Partial Class FormMain
         '
         'btnMenuPesanan
         '
-        Me.btnMenuPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.btnMenuPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(209, Byte), Integer))
         Me.btnMenuPesanan.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnMenuPesanan.FlatAppearance.BorderSize = 0
-        Me.btnMenuPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnMenuPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnMenuPesanan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnMenuPesanan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnMenuPesanan.ForeColor = System.Drawing.Color.White
+        Me.btnMenuPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnMenuPesanan.Location = New System.Drawing.Point(16, 121)
         Me.btnMenuPesanan.Name = "btnMenuPesanan"
         Me.btnMenuPesanan.Size = New System.Drawing.Size(210, 45)
@@ -242,13 +244,13 @@ Partial Class FormMain
         '
         'btnLaporan
         '
-        Me.btnLaporan.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.btnLaporan.BackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(209, Byte), Integer))
         Me.btnLaporan.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnLaporan.FlatAppearance.BorderSize = 0
-        Me.btnLaporan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnLaporan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnLaporan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnLaporan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnLaporan.ForeColor = System.Drawing.Color.White
+        Me.btnLaporan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnLaporan.Location = New System.Drawing.Point(16, 275)
         Me.btnLaporan.Name = "btnLaporan"
         Me.btnLaporan.Size = New System.Drawing.Size(210, 45)
@@ -259,13 +261,13 @@ Partial Class FormMain
         '
         'btnPembayaran
         '
-        Me.btnPembayaran.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.btnPembayaran.BackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(209, Byte), Integer))
         Me.btnPembayaran.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnPembayaran.FlatAppearance.BorderSize = 0
-        Me.btnPembayaran.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnPembayaran.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnPembayaran.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnPembayaran.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnPembayaran.ForeColor = System.Drawing.Color.White
+        Me.btnPembayaran.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnPembayaran.Location = New System.Drawing.Point(16, 223)
         Me.btnPembayaran.Name = "btnPembayaran"
         Me.btnPembayaran.Size = New System.Drawing.Size(210, 45)
@@ -276,30 +278,30 @@ Partial Class FormMain
         '
         'btnDataProduk
         '
-        Me.btnDataProduk.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.btnDataProduk.BackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(209, Byte), Integer))
         Me.btnDataProduk.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnDataProduk.FlatAppearance.BorderSize = 0
-        Me.btnDataProduk.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnDataProduk.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnDataProduk.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnDataProduk.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnDataProduk.ForeColor = System.Drawing.Color.White
+        Me.btnDataProduk.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnDataProduk.Location = New System.Drawing.Point(16, 172)
         Me.btnDataProduk.Name = "btnDataProduk"
         Me.btnDataProduk.Size = New System.Drawing.Size(210, 45)
         Me.btnDataProduk.TabIndex = 5
-        Me.btnDataProduk.Text = "Data Produk"
+        Me.btnDataProduk.Text = "Manajemen Produk"
         Me.btnDataProduk.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         Me.btnDataProduk.UseVisualStyleBackColor = False
         '
         'btnCustomPesanan
         '
-        Me.btnCustomPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(58, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(34, Byte), Integer))
+        Me.btnCustomPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(241, Byte), Integer), CType(CType(233, Byte), Integer), CType(CType(225, Byte), Integer))
         Me.btnCustomPesanan.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnCustomPesanan.FlatAppearance.BorderSize = 0
-        Me.btnCustomPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnCustomPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnCustomPesanan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnCustomPesanan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnCustomPesanan.ForeColor = System.Drawing.Color.White
+        Me.btnCustomPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnCustomPesanan.Location = New System.Drawing.Point(16, 223)
         Me.btnCustomPesanan.Name = "btnCustomPesanan"
         Me.btnCustomPesanan.Padding = New System.Windows.Forms.Padding(20, 0, 0, 0)
@@ -312,13 +314,13 @@ Partial Class FormMain
         '
         'btnDataPesanan
         '
-        Me.btnDataPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(58, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(34, Byte), Integer))
+        Me.btnDataPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(241, Byte), Integer), CType(CType(233, Byte), Integer), CType(CType(225, Byte), Integer))
         Me.btnDataPesanan.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnDataPesanan.FlatAppearance.BorderSize = 0
-        Me.btnDataPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnDataPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnDataPesanan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnDataPesanan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnDataPesanan.ForeColor = System.Drawing.Color.White
+        Me.btnDataPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnDataPesanan.Location = New System.Drawing.Point(16, 172)
         Me.btnDataPesanan.Name = "btnDataPesanan"
         Me.btnDataPesanan.Padding = New System.Windows.Forms.Padding(20, 0, 0, 0)
@@ -331,13 +333,13 @@ Partial Class FormMain
         '
         'btnTambahPesanan
         '
-        Me.btnTambahPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(58, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(34, Byte), Integer))
+        Me.btnTambahPesanan.BackColor = System.Drawing.Color.FromArgb(CType(CType(241, Byte), Integer), CType(CType(233, Byte), Integer), CType(CType(225, Byte), Integer))
         Me.btnTambahPesanan.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnTambahPesanan.FlatAppearance.BorderSize = 0
-        Me.btnTambahPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnTambahPesanan.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
         Me.btnTambahPesanan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnTambahPesanan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnTambahPesanan.ForeColor = System.Drawing.Color.White
+        Me.btnTambahPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnTambahPesanan.Location = New System.Drawing.Point(16, 121)
         Me.btnTambahPesanan.Name = "btnTambahPesanan"
         Me.btnTambahPesanan.Padding = New System.Windows.Forms.Padding(20, 0, 0, 0)
@@ -350,13 +352,13 @@ Partial Class FormMain
         '
         'btnBeranda
         '
-        Me.btnBeranda.BackColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.btnBeranda.BackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.btnBeranda.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnBeranda.FlatAppearance.BorderSize = 0
-        Me.btnBeranda.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(96, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(58, Byte), Integer))
+        Me.btnBeranda.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(CType(CType(174, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(88, Byte), Integer))
         Me.btnBeranda.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnBeranda.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnBeranda.ForeColor = System.Drawing.Color.White
+        Me.btnBeranda.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.btnBeranda.Location = New System.Drawing.Point(16, 70)
         Me.btnBeranda.Name = "btnBeranda"
         Me.btnBeranda.Size = New System.Drawing.Size(210, 45)
@@ -371,7 +373,7 @@ Partial Class FormMain
         Me.lblNamaUsaha.Cursor = System.Windows.Forms.Cursors.Hand
         Me.lblNamaUsaha.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.lblNamaUsaha.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNamaUsaha.ForeColor = System.Drawing.Color.White
+        Me.lblNamaUsaha.ForeColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.lblNamaUsaha.Location = New System.Drawing.Point(16, 23)
         Me.lblNamaUsaha.Name = "lblNamaUsaha"
         Me.lblNamaUsaha.Size = New System.Drawing.Size(207, 28)
@@ -381,7 +383,7 @@ Partial Class FormMain
         '
         'pnlHeader
         '
-        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.pnlHeader.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.pnlHeader.Controls.Add(Me.lblJudulHalaman)
         Me.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top
         Me.pnlHeader.Location = New System.Drawing.Point(240, 0)
@@ -393,7 +395,7 @@ Partial Class FormMain
         '
         Me.lblJudulHalaman.AutoSize = True
         Me.lblJudulHalaman.Font = New System.Drawing.Font("Segoe UI", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblJudulHalaman.ForeColor = System.Drawing.Color.White
+        Me.lblJudulHalaman.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblJudulHalaman.Location = New System.Drawing.Point(16, 13)
         Me.lblJudulHalaman.Name = "lblJudulHalaman"
         Me.lblJudulHalaman.Size = New System.Drawing.Size(144, 45)
@@ -404,7 +406,7 @@ Partial Class FormMain
         '
         Me.pnlContent.AutoScroll = True
         Me.pnlContent.AutoScrollMargin = New System.Drawing.Size(0, 24)
-        Me.pnlContent.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.pnlContent.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.pnlContent.Controls.Add(Me.pnlProdukTerlaris)
         Me.pnlContent.Controls.Add(Me.pnlRingkasanPenjualan)
         Me.pnlContent.Controls.Add(Me.pnlPesananMendatang)
@@ -422,12 +424,12 @@ Partial Class FormMain
         '
         Me.pnlProdukTerlaris.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) _
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.pnlProdukTerlaris.BackColor = System.Drawing.Color.White
+        Me.pnlProdukTerlaris.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlProdukTerlaris.Controls.Add(Me.lblBelumAdaProduk)
         Me.pnlProdukTerlaris.Controls.Add(Me.dgvProdukTerlaris)
         Me.pnlProdukTerlaris.Controls.Add(lblDeskripsiProdukTerlaris)
         Me.pnlProdukTerlaris.Controls.Add(Me.lblJudulProdukTerlaris)
-        Me.pnlProdukTerlaris.Location = New System.Drawing.Point(24, 1153)
+        Me.pnlProdukTerlaris.Location = New System.Drawing.Point(24, 1205)
         Me.pnlProdukTerlaris.Name = "pnlProdukTerlaris"
         Me.pnlProdukTerlaris.Padding = New System.Windows.Forms.Padding(15)
         Me.pnlProdukTerlaris.Size = New System.Drawing.Size(768, 276)
@@ -437,7 +439,7 @@ Partial Class FormMain
         '
         Me.lblBelumAdaProduk.Anchor = System.Windows.Forms.AnchorStyles.Top
         Me.lblBelumAdaProduk.BackColor = System.Drawing.Color.Transparent
-        Me.lblBelumAdaProduk.ForeColor = System.Drawing.Color.FromArgb(CType(CType(117, Byte), Integer), CType(CType(107, Byte), Integer), CType(CType(101, Byte), Integer))
+        Me.lblBelumAdaProduk.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblBelumAdaProduk.Location = New System.Drawing.Point(171, 130)
         Me.lblBelumAdaProduk.Name = "lblBelumAdaProduk"
         Me.lblBelumAdaProduk.Size = New System.Drawing.Size(425, 38)
@@ -449,37 +451,37 @@ Partial Class FormMain
         '
         Me.dgvProdukTerlaris.AllowUserToAddRows = False
         Me.dgvProdukTerlaris.AllowUserToDeleteRows = False
-        DataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
-        DataGridViewCellStyle1.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        Me.dgvProdukTerlaris.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
+        DataGridViewCellStyle17.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
+        DataGridViewCellStyle17.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle17.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        Me.dgvProdukTerlaris.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle17
         Me.dgvProdukTerlaris.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
             Or System.Windows.Forms.AnchorStyles.Left) _
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.dgvProdukTerlaris.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill
-        Me.dgvProdukTerlaris.BackgroundColor = System.Drawing.Color.White
+        Me.dgvProdukTerlaris.BackgroundColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.dgvProdukTerlaris.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.dgvProdukTerlaris.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal
-        DataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle2.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        DataGridViewCellStyle2.ForeColor = System.Drawing.Color.White
-        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.dgvProdukTerlaris.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
+        DataGridViewCellStyle18.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle18.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        DataGridViewCellStyle18.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        DataGridViewCellStyle18.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
+        DataGridViewCellStyle18.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        DataGridViewCellStyle18.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
+        DataGridViewCellStyle18.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvProdukTerlaris.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle18
         Me.dgvProdukTerlaris.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
         Me.dgvProdukTerlaris.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.No, Me.NamaProduk, Me.JumlahTerjual})
-        DataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle6.BackColor = System.Drawing.Color.White
-        DataGridViewCellStyle6.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        DataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(211, Byte), Integer))
-        DataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.dgvProdukTerlaris.DefaultCellStyle = DataGridViewCellStyle6
+        DataGridViewCellStyle22.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle22.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        DataGridViewCellStyle22.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        DataGridViewCellStyle22.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        DataGridViewCellStyle22.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
+        DataGridViewCellStyle22.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        DataGridViewCellStyle22.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dgvProdukTerlaris.DefaultCellStyle = DataGridViewCellStyle22
         Me.dgvProdukTerlaris.EnableHeadersVisualStyles = False
-        Me.dgvProdukTerlaris.GridColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(211, Byte), Integer))
+        Me.dgvProdukTerlaris.GridColor = System.Drawing.Color.FromArgb(CType(CType(222, Byte), Integer), CType(CType(213, Byte), Integer), CType(CType(202, Byte), Integer))
         Me.dgvProdukTerlaris.Location = New System.Drawing.Point(15, 72)
         Me.dgvProdukTerlaris.MultiSelect = False
         Me.dgvProdukTerlaris.Name = "dgvProdukTerlaris"
@@ -494,8 +496,8 @@ Partial Class FormMain
         'No
         '
         Me.No.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.No.DefaultCellStyle = DataGridViewCellStyle3
+        DataGridViewCellStyle19.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        Me.No.DefaultCellStyle = DataGridViewCellStyle19
         Me.No.HeaderText = "No."
         Me.No.MinimumWidth = 8
         Me.No.Name = "No"
@@ -505,8 +507,8 @@ Partial Class FormMain
         'NamaProduk
         '
         Me.NamaProduk.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        Me.NamaProduk.DefaultCellStyle = DataGridViewCellStyle4
+        DataGridViewCellStyle20.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        Me.NamaProduk.DefaultCellStyle = DataGridViewCellStyle20
         Me.NamaProduk.HeaderText = "Nama Produk"
         Me.NamaProduk.MinimumWidth = 8
         Me.NamaProduk.Name = "NamaProduk"
@@ -516,8 +518,8 @@ Partial Class FormMain
         'JumlahTerjual
         '
         Me.JumlahTerjual.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.JumlahTerjual.DefaultCellStyle = DataGridViewCellStyle5
+        DataGridViewCellStyle21.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        Me.JumlahTerjual.DefaultCellStyle = DataGridViewCellStyle21
         Me.JumlahTerjual.HeaderText = "Jumlah Terjual"
         Me.JumlahTerjual.MinimumWidth = 8
         Me.JumlahTerjual.Name = "JumlahTerjual"
@@ -530,7 +532,7 @@ Partial Class FormMain
         Me.lblJudulProdukTerlaris.BackColor = System.Drawing.Color.Transparent
         Me.lblJudulProdukTerlaris.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblJudulProdukTerlaris.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblJudulProdukTerlaris.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblJudulProdukTerlaris.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblJudulProdukTerlaris.Location = New System.Drawing.Point(15, 15)
         Me.lblJudulProdukTerlaris.Name = "lblJudulProdukTerlaris"
         Me.lblJudulProdukTerlaris.Size = New System.Drawing.Size(187, 32)
@@ -542,7 +544,7 @@ Partial Class FormMain
         '
         Me.pnlRingkasanPenjualan.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) _
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.pnlRingkasanPenjualan.BackColor = System.Drawing.Color.White
+        Me.pnlRingkasanPenjualan.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlRingkasanPenjualan.Controls.Add(Me.pnlGrafikPenjualan)
         Me.pnlRingkasanPenjualan.Controls.Add(Me.cmbPeriodePenjualan)
         Me.pnlRingkasanPenjualan.Controls.Add(Me.lblPeriodePenjualan)
@@ -550,7 +552,7 @@ Partial Class FormMain
         Me.pnlRingkasanPenjualan.Controls.Add(Me.lblTotalPenjualan)
         Me.pnlRingkasanPenjualan.Controls.Add(lblDeskripsiRingkasanPenjualan)
         Me.pnlRingkasanPenjualan.Controls.Add(Me.lblJudulRingkasanPenjualan)
-        Me.pnlRingkasanPenjualan.Location = New System.Drawing.Point(24, 664)
+        Me.pnlRingkasanPenjualan.Location = New System.Drawing.Point(24, 716)
         Me.pnlRingkasanPenjualan.Name = "pnlRingkasanPenjualan"
         Me.pnlRingkasanPenjualan.Padding = New System.Windows.Forms.Padding(15)
         Me.pnlRingkasanPenjualan.Size = New System.Drawing.Size(768, 473)
@@ -560,7 +562,7 @@ Partial Class FormMain
         '
         Me.pnlGrafikPenjualan.Anchor = CType(((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left) _
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.pnlGrafikPenjualan.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.pnlGrafikPenjualan.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.pnlGrafikPenjualan.Controls.Add(Me.lblKeteranganGrafik)
         Me.pnlGrafikPenjualan.Controls.Add(Me.pnlBatangPenjualan4)
         Me.pnlGrafikPenjualan.Controls.Add(Me.pnlBatangPenjualan3)
@@ -577,7 +579,7 @@ Partial Class FormMain
         Me.lblKeteranganGrafik.AutoSize = True
         Me.lblKeteranganGrafik.BackColor = System.Drawing.Color.Transparent
         Me.lblKeteranganGrafik.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.lblKeteranganGrafik.ForeColor = System.Drawing.Color.FromArgb(CType(CType(117, Byte), Integer), CType(CType(107, Byte), Integer), CType(CType(101, Byte), Integer))
+        Me.lblKeteranganGrafik.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblKeteranganGrafik.Location = New System.Drawing.Point(15, 44)
         Me.lblKeteranganGrafik.Name = "lblKeteranganGrafik"
         Me.lblKeteranganGrafik.Size = New System.Drawing.Size(340, 25)
@@ -587,7 +589,7 @@ Partial Class FormMain
         'pnlBatangPenjualan4
         '
         Me.pnlBatangPenjualan4.Anchor = System.Windows.Forms.AnchorStyles.Bottom
-        Me.pnlBatangPenjualan4.BackColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(82, Byte), Integer))
+        Me.pnlBatangPenjualan4.BackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.pnlBatangPenjualan4.Location = New System.Drawing.Point(552, 138)
         Me.pnlBatangPenjualan4.Name = "pnlBatangPenjualan4"
         Me.pnlBatangPenjualan4.Size = New System.Drawing.Size(35, 113)
@@ -596,7 +598,7 @@ Partial Class FormMain
         'pnlBatangPenjualan3
         '
         Me.pnlBatangPenjualan3.Anchor = System.Windows.Forms.AnchorStyles.Bottom
-        Me.pnlBatangPenjualan3.BackColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(82, Byte), Integer))
+        Me.pnlBatangPenjualan3.BackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.pnlBatangPenjualan3.Location = New System.Drawing.Point(408, 215)
         Me.pnlBatangPenjualan3.Name = "pnlBatangPenjualan3"
         Me.pnlBatangPenjualan3.Size = New System.Drawing.Size(35, 36)
@@ -605,7 +607,7 @@ Partial Class FormMain
         'pnlBatangPenjualan2
         '
         Me.pnlBatangPenjualan2.Anchor = System.Windows.Forms.AnchorStyles.Bottom
-        Me.pnlBatangPenjualan2.BackColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(82, Byte), Integer))
+        Me.pnlBatangPenjualan2.BackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.pnlBatangPenjualan2.Location = New System.Drawing.Point(280, 154)
         Me.pnlBatangPenjualan2.Name = "pnlBatangPenjualan2"
         Me.pnlBatangPenjualan2.Size = New System.Drawing.Size(35, 97)
@@ -614,7 +616,7 @@ Partial Class FormMain
         'pnlBatangPenjualan1
         '
         Me.pnlBatangPenjualan1.Anchor = System.Windows.Forms.AnchorStyles.Bottom
-        Me.pnlBatangPenjualan1.BackColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(82, Byte), Integer))
+        Me.pnlBatangPenjualan1.BackColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.pnlBatangPenjualan1.Location = New System.Drawing.Point(136, 186)
         Me.pnlBatangPenjualan1.Name = "pnlBatangPenjualan1"
         Me.pnlBatangPenjualan1.Size = New System.Drawing.Size(35, 65)
@@ -625,7 +627,7 @@ Partial Class FormMain
         Me.lblJudulGrafikPenjualan.AutoSize = True
         Me.lblJudulGrafikPenjualan.BackColor = System.Drawing.Color.Transparent
         Me.lblJudulGrafikPenjualan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblJudulGrafikPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblJudulGrafikPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblJudulGrafikPenjualan.Location = New System.Drawing.Point(15, 12)
         Me.lblJudulGrafikPenjualan.Name = "lblJudulGrafikPenjualan"
         Me.lblJudulGrafikPenjualan.Size = New System.Drawing.Size(168, 28)
@@ -635,10 +637,10 @@ Partial Class FormMain
         'cmbPeriodePenjualan
         '
         Me.cmbPeriodePenjualan.Anchor = CType((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.cmbPeriodePenjualan.BackColor = System.Drawing.Color.White
+        Me.cmbPeriodePenjualan.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.cmbPeriodePenjualan.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.cmbPeriodePenjualan.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.cmbPeriodePenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.cmbPeriodePenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.cmbPeriodePenjualan.FormattingEnabled = True
         Me.cmbPeriodePenjualan.Items.AddRange(New Object() {"Hari Ini", "Minggu Ini", "Bulan Ini", "Bulan Lalu", "Tahun Ini"})
         Me.cmbPeriodePenjualan.Location = New System.Drawing.Point(603, 18)
@@ -651,7 +653,7 @@ Partial Class FormMain
         Me.lblPeriodePenjualan.AutoSize = True
         Me.lblPeriodePenjualan.BackColor = System.Drawing.Color.Transparent
         Me.lblPeriodePenjualan.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.lblPeriodePenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(117, Byte), Integer), CType(CType(107, Byte), Integer), CType(CType(101, Byte), Integer))
+        Me.lblPeriodePenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblPeriodePenjualan.Location = New System.Drawing.Point(15, 159)
         Me.lblPeriodePenjualan.Name = "lblPeriodePenjualan"
         Me.lblPeriodePenjualan.Size = New System.Drawing.Size(247, 25)
@@ -663,7 +665,7 @@ Partial Class FormMain
         Me.lblNominalPenjualan.AutoSize = True
         Me.lblNominalPenjualan.BackColor = System.Drawing.Color.Transparent
         Me.lblNominalPenjualan.Font = New System.Drawing.Font("Segoe UI", 20.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNominalPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(184, Byte), Integer), CType(CType(111, Byte), Integer), CType(CType(82, Byte), Integer))
+        Me.lblNominalPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(197, Byte), Integer), CType(CType(139, Byte), Integer), CType(CType(104, Byte), Integer))
         Me.lblNominalPenjualan.Location = New System.Drawing.Point(15, 105)
         Me.lblNominalPenjualan.Name = "lblNominalPenjualan"
         Me.lblNominalPenjualan.Size = New System.Drawing.Size(97, 54)
@@ -675,7 +677,7 @@ Partial Class FormMain
         Me.lblTotalPenjualan.AutoSize = True
         Me.lblTotalPenjualan.BackColor = System.Drawing.Color.Transparent
         Me.lblTotalPenjualan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblTotalPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblTotalPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblTotalPenjualan.Location = New System.Drawing.Point(15, 80)
         Me.lblTotalPenjualan.Name = "lblTotalPenjualan"
         Me.lblTotalPenjualan.Size = New System.Drawing.Size(157, 28)
@@ -688,7 +690,7 @@ Partial Class FormMain
         Me.lblJudulRingkasanPenjualan.BackColor = System.Drawing.Color.Transparent
         Me.lblJudulRingkasanPenjualan.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblJudulRingkasanPenjualan.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblJudulRingkasanPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblJudulRingkasanPenjualan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblJudulRingkasanPenjualan.Location = New System.Drawing.Point(15, 15)
         Me.lblJudulRingkasanPenjualan.Name = "lblJudulRingkasanPenjualan"
         Me.lblJudulRingkasanPenjualan.Size = New System.Drawing.Size(251, 32)
@@ -700,12 +702,12 @@ Partial Class FormMain
         '
         Me.pnlPesananMendatang.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) _
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.pnlPesananMendatang.BackColor = System.Drawing.Color.White
+        Me.pnlPesananMendatang.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlPesananMendatang.Controls.Add(Me.lblBelumAdaPesanan)
         Me.pnlPesananMendatang.Controls.Add(Me.dgvPesananMendatang)
         Me.pnlPesananMendatang.Controls.Add(lblDeskripsiPesananMendatang)
         Me.pnlPesananMendatang.Controls.Add(Me.lblJudulPesananMendatang)
-        Me.pnlPesananMendatang.Location = New System.Drawing.Point(24, 352)
+        Me.pnlPesananMendatang.Location = New System.Drawing.Point(24, 404)
         Me.pnlPesananMendatang.Name = "pnlPesananMendatang"
         Me.pnlPesananMendatang.Padding = New System.Windows.Forms.Padding(15)
         Me.pnlPesananMendatang.Size = New System.Drawing.Size(768, 296)
@@ -715,7 +717,7 @@ Partial Class FormMain
         '
         Me.lblBelumAdaPesanan.Anchor = System.Windows.Forms.AnchorStyles.Top
         Me.lblBelumAdaPesanan.BackColor = System.Drawing.Color.Transparent
-        Me.lblBelumAdaPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(117, Byte), Integer), CType(CType(107, Byte), Integer), CType(CType(101, Byte), Integer))
+        Me.lblBelumAdaPesanan.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblBelumAdaPesanan.Location = New System.Drawing.Point(171, 130)
         Me.lblBelumAdaPesanan.Name = "lblBelumAdaPesanan"
         Me.lblBelumAdaPesanan.Size = New System.Drawing.Size(425, 38)
@@ -727,37 +729,37 @@ Partial Class FormMain
         '
         Me.dgvPesananMendatang.AllowUserToAddRows = False
         Me.dgvPesananMendatang.AllowUserToDeleteRows = False
-        DataGridViewCellStyle7.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
-        DataGridViewCellStyle7.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        DataGridViewCellStyle7.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        Me.dgvPesananMendatang.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle7
+        DataGridViewCellStyle23.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
+        DataGridViewCellStyle23.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        DataGridViewCellStyle23.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        Me.dgvPesananMendatang.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle23
         Me.dgvPesananMendatang.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
             Or System.Windows.Forms.AnchorStyles.Left) _
             Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
         Me.dgvPesananMendatang.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill
-        Me.dgvPesananMendatang.BackgroundColor = System.Drawing.Color.White
+        Me.dgvPesananMendatang.BackgroundColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.dgvPesananMendatang.BorderStyle = System.Windows.Forms.BorderStyle.None
         Me.dgvPesananMendatang.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal
-        DataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        DataGridViewCellStyle8.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle8.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        DataGridViewCellStyle8.ForeColor = System.Drawing.Color.White
-        DataGridViewCellStyle8.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.dgvPesananMendatang.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle8
+        DataGridViewCellStyle24.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        DataGridViewCellStyle24.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        DataGridViewCellStyle24.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        DataGridViewCellStyle24.ForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
+        DataGridViewCellStyle24.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        DataGridViewCellStyle24.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(118, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(95, Byte), Integer))
+        DataGridViewCellStyle24.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.dgvPesananMendatang.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle24
         Me.dgvPesananMendatang.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
         Me.dgvPesananMendatang.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.NoPesanan, Me.NamaPelanggan, Me.Produk, Me.Jumlah, Me.TanggalAmbil, Me.JamAmbil, Me.StatusPesanan})
-        DataGridViewCellStyle16.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle16.BackColor = System.Drawing.Color.White
-        DataGridViewCellStyle16.Font = New System.Drawing.Font("Segoe UI", 10.0!)
-        DataGridViewCellStyle16.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle16.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(211, Byte), Integer))
-        DataGridViewCellStyle16.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
-        DataGridViewCellStyle16.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.dgvPesananMendatang.DefaultCellStyle = DataGridViewCellStyle16
+        DataGridViewCellStyle32.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle32.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
+        DataGridViewCellStyle32.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        DataGridViewCellStyle32.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        DataGridViewCellStyle32.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(243, Byte), Integer), CType(CType(229, Byte), Integer), CType(CType(217, Byte), Integer))
+        DataGridViewCellStyle32.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
+        DataGridViewCellStyle32.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.dgvPesananMendatang.DefaultCellStyle = DataGridViewCellStyle32
         Me.dgvPesananMendatang.EnableHeadersVisualStyles = False
-        Me.dgvPesananMendatang.GridColor = System.Drawing.Color.FromArgb(CType(CType(233, Byte), Integer), CType(CType(222, Byte), Integer), CType(CType(211, Byte), Integer))
+        Me.dgvPesananMendatang.GridColor = System.Drawing.Color.FromArgb(CType(CType(222, Byte), Integer), CType(CType(213, Byte), Integer), CType(CType(202, Byte), Integer))
         Me.dgvPesananMendatang.Location = New System.Drawing.Point(15, 72)
         Me.dgvPesananMendatang.MultiSelect = False
         Me.dgvPesananMendatang.Name = "dgvPesananMendatang"
@@ -772,8 +774,8 @@ Partial Class FormMain
         'NoPesanan
         '
         Me.NoPesanan.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.NoPesanan.DefaultCellStyle = DataGridViewCellStyle9
+        DataGridViewCellStyle25.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        Me.NoPesanan.DefaultCellStyle = DataGridViewCellStyle25
         Me.NoPesanan.HeaderText = "No. Pesanan"
         Me.NoPesanan.MinimumWidth = 8
         Me.NoPesanan.Name = "NoPesanan"
@@ -783,8 +785,8 @@ Partial Class FormMain
         '
         Me.NamaPelanggan.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
         Me.NamaPelanggan.DataPropertyName = "nama_pelanggan"
-        DataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        Me.NamaPelanggan.DefaultCellStyle = DataGridViewCellStyle10
+        DataGridViewCellStyle26.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        Me.NamaPelanggan.DefaultCellStyle = DataGridViewCellStyle26
         Me.NamaPelanggan.HeaderText = "Nama Pelanggan"
         Me.NamaPelanggan.MinimumWidth = 8
         Me.NamaPelanggan.Name = "NamaPelanggan"
@@ -793,8 +795,8 @@ Partial Class FormMain
         'Produk
         '
         Me.Produk.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        Me.Produk.DefaultCellStyle = DataGridViewCellStyle11
+        DataGridViewCellStyle27.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        Me.Produk.DefaultCellStyle = DataGridViewCellStyle27
         Me.Produk.HeaderText = "Produk"
         Me.Produk.MinimumWidth = 8
         Me.Produk.Name = "Produk"
@@ -803,8 +805,8 @@ Partial Class FormMain
         'Jumlah
         '
         Me.Jumlah.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.Jumlah.DefaultCellStyle = DataGridViewCellStyle12
+        DataGridViewCellStyle28.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        Me.Jumlah.DefaultCellStyle = DataGridViewCellStyle28
         Me.Jumlah.HeaderText = "Jumlah"
         Me.Jumlah.MinimumWidth = 8
         Me.Jumlah.Name = "Jumlah"
@@ -813,8 +815,8 @@ Partial Class FormMain
         'TanggalAmbil
         '
         Me.TanggalAmbil.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle13.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.TanggalAmbil.DefaultCellStyle = DataGridViewCellStyle13
+        DataGridViewCellStyle29.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        Me.TanggalAmbil.DefaultCellStyle = DataGridViewCellStyle29
         Me.TanggalAmbil.HeaderText = "Tanggal Pengambilan"
         Me.TanggalAmbil.MinimumWidth = 8
         Me.TanggalAmbil.Name = "TanggalAmbil"
@@ -823,8 +825,8 @@ Partial Class FormMain
         'JamAmbil
         '
         Me.JamAmbil.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle14.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.JamAmbil.DefaultCellStyle = DataGridViewCellStyle14
+        DataGridViewCellStyle30.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        Me.JamAmbil.DefaultCellStyle = DataGridViewCellStyle30
         Me.JamAmbil.HeaderText = "Jam Pengambilan"
         Me.JamAmbil.MinimumWidth = 8
         Me.JamAmbil.Name = "JamAmbil"
@@ -833,8 +835,8 @@ Partial Class FormMain
         'StatusPesanan
         '
         Me.StatusPesanan.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        DataGridViewCellStyle15.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
-        Me.StatusPesanan.DefaultCellStyle = DataGridViewCellStyle15
+        DataGridViewCellStyle31.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter
+        Me.StatusPesanan.DefaultCellStyle = DataGridViewCellStyle31
         Me.StatusPesanan.HeaderText = "Status Pesanan"
         Me.StatusPesanan.MinimumWidth = 8
         Me.StatusPesanan.Name = "StatusPesanan"
@@ -846,7 +848,7 @@ Partial Class FormMain
         Me.lblJudulPesananMendatang.BackColor = System.Drawing.Color.Transparent
         Me.lblJudulPesananMendatang.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblJudulPesananMendatang.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblJudulPesananMendatang.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblJudulPesananMendatang.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblJudulPesananMendatang.Location = New System.Drawing.Point(15, 15)
         Me.lblJudulPesananMendatang.Name = "lblJudulPesananMendatang"
         Me.lblJudulPesananMendatang.Size = New System.Drawing.Size(246, 32)
@@ -875,7 +877,7 @@ Partial Class FormMain
         '
         'pnlBelumLunas
         '
-        Me.pnlBelumLunas.BackColor = System.Drawing.Color.White
+        Me.pnlBelumLunas.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlBelumLunas.Controls.Add(Me.lblKeteranganBelumLunas)
         Me.pnlBelumLunas.Controls.Add(Me.lblNamaBelumLunas)
         Me.pnlBelumLunas.Controls.Add(Me.lblAngkaBelumLunas)
@@ -891,7 +893,7 @@ Partial Class FormMain
         '
         Me.lblKeteranganBelumLunas.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.lblKeteranganBelumLunas.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.lblKeteranganBelumLunas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(180, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.lblKeteranganBelumLunas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(168, Byte), Integer), CType(CType(121, Byte), Integer), CType(CType(69, Byte), Integer))
         Me.lblKeteranganBelumLunas.Location = New System.Drawing.Point(15, 81)
         Me.lblKeteranganBelumLunas.Name = "lblKeteranganBelumLunas"
         Me.lblKeteranganBelumLunas.Size = New System.Drawing.Size(342, 30)
@@ -902,7 +904,7 @@ Partial Class FormMain
         '
         Me.lblNamaBelumLunas.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblNamaBelumLunas.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNamaBelumLunas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(180, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.lblNamaBelumLunas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(168, Byte), Integer), CType(CType(121, Byte), Integer), CType(CType(69, Byte), Integer))
         Me.lblNamaBelumLunas.Location = New System.Drawing.Point(15, 12)
         Me.lblNamaBelumLunas.Name = "lblNamaBelumLunas"
         Me.lblNamaBelumLunas.Size = New System.Drawing.Size(342, 30)
@@ -914,7 +916,7 @@ Partial Class FormMain
         Me.lblAngkaBelumLunas.AutoSize = True
         Me.lblAngkaBelumLunas.BackColor = System.Drawing.Color.Transparent
         Me.lblAngkaBelumLunas.Font = New System.Drawing.Font("Segoe UI", 22.0!, System.Drawing.FontStyle.Bold)
-        Me.lblAngkaBelumLunas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblAngkaBelumLunas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblAngkaBelumLunas.Location = New System.Drawing.Point(18, 31)
         Me.lblAngkaBelumLunas.Name = "lblAngkaBelumLunas"
         Me.lblAngkaBelumLunas.Size = New System.Drawing.Size(50, 60)
@@ -923,7 +925,7 @@ Partial Class FormMain
         '
         'pnlBelumSelesai
         '
-        Me.pnlBelumSelesai.BackColor = System.Drawing.Color.White
+        Me.pnlBelumSelesai.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlBelumSelesai.Controls.Add(Me.lblKeteranganBelumSelesai)
         Me.pnlBelumSelesai.Controls.Add(Me.lblNamaBelumSelesai)
         Me.pnlBelumSelesai.Controls.Add(Me.lblAngkaBelumSelesai)
@@ -939,7 +941,7 @@ Partial Class FormMain
         '
         Me.lblKeteranganBelumSelesai.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.lblKeteranganBelumSelesai.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.lblKeteranganBelumSelesai.ForeColor = System.Drawing.Color.FromArgb(CType(CType(117, Byte), Integer), CType(CType(107, Byte), Integer), CType(CType(101, Byte), Integer))
+        Me.lblKeteranganBelumSelesai.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblKeteranganBelumSelesai.Location = New System.Drawing.Point(15, 81)
         Me.lblKeteranganBelumSelesai.Name = "lblKeteranganBelumSelesai"
         Me.lblKeteranganBelumSelesai.Size = New System.Drawing.Size(342, 30)
@@ -950,7 +952,7 @@ Partial Class FormMain
         '
         Me.lblNamaBelumSelesai.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblNamaBelumSelesai.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNamaBelumSelesai.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblNamaBelumSelesai.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblNamaBelumSelesai.Location = New System.Drawing.Point(15, 12)
         Me.lblNamaBelumSelesai.Name = "lblNamaBelumSelesai"
         Me.lblNamaBelumSelesai.Size = New System.Drawing.Size(342, 30)
@@ -962,7 +964,7 @@ Partial Class FormMain
         Me.lblAngkaBelumSelesai.AutoSize = True
         Me.lblAngkaBelumSelesai.BackColor = System.Drawing.Color.Transparent
         Me.lblAngkaBelumSelesai.Font = New System.Drawing.Font("Segoe UI", 22.0!, System.Drawing.FontStyle.Bold)
-        Me.lblAngkaBelumSelesai.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblAngkaBelumSelesai.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblAngkaBelumSelesai.Location = New System.Drawing.Point(18, 31)
         Me.lblAngkaBelumSelesai.Name = "lblAngkaBelumSelesai"
         Me.lblAngkaBelumSelesai.Size = New System.Drawing.Size(50, 60)
@@ -971,7 +973,7 @@ Partial Class FormMain
         '
         'pnlPesananBesok
         '
-        Me.pnlPesananBesok.BackColor = System.Drawing.Color.White
+        Me.pnlPesananBesok.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlPesananBesok.Controls.Add(Me.lblKeteranganPesananBesok)
         Me.pnlPesananBesok.Controls.Add(Me.lblNamaPesananBesok)
         Me.pnlPesananBesok.Controls.Add(Me.lblAngkaPesananBesok)
@@ -987,7 +989,7 @@ Partial Class FormMain
         '
         Me.lblKeteranganPesananBesok.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.lblKeteranganPesananBesok.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.lblKeteranganPesananBesok.ForeColor = System.Drawing.Color.FromArgb(CType(CType(117, Byte), Integer), CType(CType(107, Byte), Integer), CType(CType(101, Byte), Integer))
+        Me.lblKeteranganPesananBesok.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblKeteranganPesananBesok.Location = New System.Drawing.Point(15, 81)
         Me.lblKeteranganPesananBesok.Name = "lblKeteranganPesananBesok"
         Me.lblKeteranganPesananBesok.Size = New System.Drawing.Size(342, 30)
@@ -998,7 +1000,7 @@ Partial Class FormMain
         '
         Me.lblNamaPesananBesok.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblNamaPesananBesok.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNamaPesananBesok.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblNamaPesananBesok.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblNamaPesananBesok.Location = New System.Drawing.Point(15, 12)
         Me.lblNamaPesananBesok.Name = "lblNamaPesananBesok"
         Me.lblNamaPesananBesok.Size = New System.Drawing.Size(342, 30)
@@ -1010,7 +1012,7 @@ Partial Class FormMain
         Me.lblAngkaPesananBesok.AutoSize = True
         Me.lblAngkaPesananBesok.BackColor = System.Drawing.Color.Transparent
         Me.lblAngkaPesananBesok.Font = New System.Drawing.Font("Segoe UI", 22.0!, System.Drawing.FontStyle.Bold)
-        Me.lblAngkaPesananBesok.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblAngkaPesananBesok.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblAngkaPesananBesok.Location = New System.Drawing.Point(18, 29)
         Me.lblAngkaPesananBesok.Name = "lblAngkaPesananBesok"
         Me.lblAngkaPesananBesok.Size = New System.Drawing.Size(50, 60)
@@ -1019,7 +1021,7 @@ Partial Class FormMain
         '
         'pnlPesananHariIni
         '
-        Me.pnlPesananHariIni.BackColor = System.Drawing.Color.White
+        Me.pnlPesananHariIni.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(252, Byte), Integer), CType(CType(248, Byte), Integer))
         Me.pnlPesananHariIni.Controls.Add(Me.lblKeteranganPesananHariIni)
         Me.pnlPesananHariIni.Controls.Add(Me.lblNamaPesananHariIni)
         Me.pnlPesananHariIni.Controls.Add(Me.lblAngkaPesananHariIni)
@@ -1035,7 +1037,7 @@ Partial Class FormMain
         '
         Me.lblKeteranganPesananHariIni.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.lblKeteranganPesananHariIni.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.lblKeteranganPesananHariIni.ForeColor = System.Drawing.Color.FromArgb(CType(CType(117, Byte), Integer), CType(CType(107, Byte), Integer), CType(CType(101, Byte), Integer))
+        Me.lblKeteranganPesananHariIni.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblKeteranganPesananHariIni.Location = New System.Drawing.Point(15, 81)
         Me.lblKeteranganPesananHariIni.Name = "lblKeteranganPesananHariIni"
         Me.lblKeteranganPesananHariIni.Size = New System.Drawing.Size(342, 30)
@@ -1046,7 +1048,7 @@ Partial Class FormMain
         '
         Me.lblNamaPesananHariIni.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblNamaPesananHariIni.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblNamaPesananHariIni.ForeColor = System.Drawing.Color.FromArgb(CType(CType(121, Byte), Integer), CType(CType(85, Byte), Integer), CType(CType(72, Byte), Integer))
+        Me.lblNamaPesananHariIni.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
         Me.lblNamaPesananHariIni.Location = New System.Drawing.Point(15, 12)
         Me.lblNamaPesananHariIni.Name = "lblNamaPesananHariIni"
         Me.lblNamaPesananHariIni.Size = New System.Drawing.Size(342, 30)
@@ -1058,7 +1060,7 @@ Partial Class FormMain
         Me.lblAngkaPesananHariIni.AutoSize = True
         Me.lblAngkaPesananHariIni.BackColor = System.Drawing.Color.Transparent
         Me.lblAngkaPesananHariIni.Font = New System.Drawing.Font("Segoe UI", 22.0!, System.Drawing.FontStyle.Bold)
-        Me.lblAngkaPesananHariIni.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblAngkaPesananHariIni.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblAngkaPesananHariIni.Location = New System.Drawing.Point(18, 29)
         Me.lblAngkaPesananHariIni.Name = "lblAngkaPesananHariIni"
         Me.lblAngkaPesananHariIni.Size = New System.Drawing.Size(50, 60)
@@ -1079,17 +1081,16 @@ Partial Class FormMain
         Me.lblRingkasanAktivitas.AutoSize = True
         Me.lblRingkasanAktivitas.Dock = System.Windows.Forms.DockStyle.Top
         Me.lblRingkasanAktivitas.Font = New System.Drawing.Font("Segoe UI", 20.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblRingkasanAktivitas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.lblRingkasanAktivitas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
         Me.lblRingkasanAktivitas.Location = New System.Drawing.Point(0, 48)
         Me.lblRingkasanAktivitas.Name = "lblRingkasanAktivitas"
-        Me.lblRingkasanAktivitas.Size = New System.Drawing.Size(394, 54)
+        Me.lblRingkasanAktivitas.Size = New System.Drawing.Size(416, 54)
         Me.lblRingkasanAktivitas.TabIndex = 0
-        Me.lblRingkasanAktivitas.Text = "Ringkasan Aktivitas"
-        Me.lblRingkasanAktivitas.Visible = False
+        Me.lblRingkasanAktivitas.Text = "  Ringkasan Aktivitas"
         '
         'pnlBannerBeranda
         '
-        Me.pnlBannerBeranda.BackColor = System.Drawing.Color.FromArgb(CType(CType(73, Byte), Integer), CType(CType(51, Byte), Integer), CType(CType(43, Byte), Integer))
+        Me.pnlBannerBeranda.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.pnlBannerBeranda.Controls.Add(Me.lblDeskripsiDashboard)
         Me.pnlBannerBeranda.Dock = System.Windows.Forms.DockStyle.Top
         Me.pnlBannerBeranda.Location = New System.Drawing.Point(0, 0)
@@ -1101,7 +1102,7 @@ Partial Class FormMain
         '
         Me.lblDeskripsiDashboard.AutoSize = True
         Me.lblDeskripsiDashboard.Font = New System.Drawing.Font("Segoe UI", 10.5!)
-        Me.lblDeskripsiDashboard.ForeColor = System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(228, Byte), Integer), CType(CType(220, Byte), Integer))
+        Me.lblDeskripsiDashboard.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
         Me.lblDeskripsiDashboard.Location = New System.Drawing.Point(24, 10)
         Me.lblDeskripsiDashboard.Name = "lblDeskripsiDashboard"
         Me.lblDeskripsiDashboard.Size = New System.Drawing.Size(525, 30)
@@ -1111,7 +1112,7 @@ Partial Class FormMain
         'FormMain
         '
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None
-        Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(248, Byte), Integer), CType(CType(244, Byte), Integer), CType(CType(238, Byte), Integer))
+        Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.ClientSize = New System.Drawing.Size(1082, 682)
         Me.Controls.Add(Me.pnlContent)
         Me.Controls.Add(Me.pnlHeader)

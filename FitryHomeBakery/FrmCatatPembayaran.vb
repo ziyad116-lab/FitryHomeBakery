@@ -1,3 +1,6 @@
+Imports System.Collections.Generic
+Imports System.Data
+Imports System.Windows.Forms
 Imports System.Globalization
 
 Public Class FrmCatatPembayaran
@@ -23,6 +26,9 @@ Public Class FrmCatatPembayaran
     '  LOAD
     ' ============================================================
     Private Sub FrmCatatPembayaran_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Tema.Terapkan(Me)
+        Tema.TerapkanJudul(Me)
+
         cmbMetodePembayaran.SelectedIndex = -1   ' dikosongkan: dipilih sendiri oleh pengguna
         IsiDaftarPesanan()
     End Sub
@@ -145,21 +151,31 @@ Public Class FrmCatatPembayaran
             Return
         End If
 
-        ' Simpan sebagai transaksi BARU, data pembayaran lama tidak diubah
-        Dim idBaru As String = "PAY" & (dtTransaksi.Rows.Count + 1).ToString("000")
-        dtTransaksi.Rows.Add(idBaru,
-                             cmbPilihPesanan.SelectedValue.ToString(),
-                             jumlah,
-                             cmbMetodePembayaran.Text,
-                             dtpTanggalPembayaran.Value.Date)
+        Try
+            ' Simpan langsung ke MariaDB melalui repository.
+            Dim idPesanan As Integer
+            If Not Integer.TryParse(cmbPilihPesanan.SelectedValue.ToString(), idPesanan) Then
+                Throw New InvalidOperationException("Nomor pesanan yang dipilih tidak valid.")
+            End If
 
-        Dim sisaBaru As Decimal = sisaTerpilih - jumlah
-        MessageBox.Show("Pembayaran " & Rp(jumlah) & " berhasil dicatat." & vbCrLf &
-                        If(sisaBaru = 0D, "Status pesanan: Lunas.", "Sisa tagihan: " & Rp(sisaBaru)),
-                        "Berhasil", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            PesananRepository.CatatPembayaran(
+                idPesanan,
+                jumlah,
+                cmbMetodePembayaran.Text,
+                dtpTanggalPembayaran.Value
+            )
 
-        DialogResult = DialogResult.OK
-        Close()
+            Dim sisaBaru As Decimal = sisaTerpilih - jumlah
+            MessageBox.Show("Pembayaran " & Rp(jumlah) & " berhasil dicatat ke MariaDB." & vbCrLf &
+                            If(sisaBaru = 0D, "Status pesanan: Lunas.", "Sisa tagihan: " & Rp(sisaBaru)),
+                            "Berhasil", MessageBoxButtons.OK, MessageBoxIcon.Information)
+
+            DialogResult = DialogResult.OK
+            Close()
+        Catch ex As Exception
+            MessageBox.Show("Pembayaran gagal disimpan:" & vbCrLf & ex.Message,
+                            "Kesalahan Database", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
     End Sub
 
     Private Sub btnBatalPembayaran_Click(sender As Object, e As EventArgs) Handles btnBatalPembayaran.Click

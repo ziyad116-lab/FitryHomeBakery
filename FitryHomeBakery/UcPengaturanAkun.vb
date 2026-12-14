@@ -6,19 +6,23 @@ Public Class UcPengaturanAkun
     Private selectedId As Integer = 0
     Private isBusy As Boolean = False
 
+    ' Placeholder visual untuk kolom input (tidak menjadi nilai TextBox).
+    Private placeholderSudahDipasang As Boolean = False
+    Private placeholderNama As Label
+    Private placeholderUsername As Label
+    Private placeholderPassword As Label
+
     ' ================= TAMPILAN =================
-    Private ReadOnly warnaUtama As Color = ColorTranslator.FromHtml("#CF6811")
-    Private ReadOnly warnaCoklat As Color = ColorTranslator.FromHtml("#4A3228")
-    Private ReadOnly warnaLatar As Color = ColorTranslator.FromHtml("#FAF6F2")
-    Private ReadOnly warnaPasir As Color = ColorTranslator.FromHtml("#E8DDD3")
-    Private ReadOnly warnaTeksRedup As Color = ColorTranslator.FromHtml("#6B5B52")
+    Private ReadOnly warnaUtama As Color = Tema.Aksen
+    Private ReadOnly warnaCoklat As Color = Tema.CoklatTua
+    Private ReadOnly warnaLatar As Color = Tema.Krem
+    Private ReadOnly warnaPasir As Color = Tema.Pasir
+    Private ReadOnly warnaTeksRedup As Color = Tema.TeksRedup
 
     Private Sub TerapkanTampilan()
         Me.BackColor = warnaLatar
         Dim fonIsi As New Font("Segoe UI", 10.5F)
         Dim fonLabel As New Font("Segoe UI", 9.5F, FontStyle.Bold)
-
-        lblJudul.Visible = False
 
         For Each l As Label In New Label() {lblNama, lblUsername, lblPassword, lblRole}
             l.Font = fonLabel
@@ -33,7 +37,7 @@ Public Class UcPengaturanAkun
         For Each t As TextBox In New TextBox() {txtNama, txtUsername, txtPassword}
             t.Font = fonIsi
             t.BorderStyle = BorderStyle.FixedSingle
-            t.BackColor = Color.White
+            t.BackColor = Tema.Kartu
             t.ForeColor = warnaCoklat
         Next
         txtNama.SetBounds(24, 48, 280, 30)
@@ -43,7 +47,7 @@ Public Class UcPengaturanAkun
 
         cmbRole.Font = fonIsi
         cmbRole.FlatStyle = FlatStyle.Flat
-        cmbRole.BackColor = Color.White
+        cmbRole.BackColor = Tema.Kartu
         cmbRole.ForeColor = warnaCoklat
         cmbRole.DropDownStyle = ComboBoxStyle.DropDownList
         cmbRole.SetBounds(804, 48, 150, 30)
@@ -53,32 +57,33 @@ Public Class UcPengaturanAkun
         chkAktif.AutoSize = True
         chkAktif.Location = New Point(24, 92)
 
-        GayaTombol(btnSimpan, True, "Simpan", New Rectangle(24, 128, 120, 40))
-        GayaTombol(btnUbah, True, "Ubah", New Rectangle(154, 128, 100, 40))
-        GayaTombol(btnResetPass, True, "Reset Password", New Rectangle(264, 128, 160, 40))
-        GayaTombol(btnBatal, False, "Batal", New Rectangle(434, 128, 100, 40))
+        GayaTombol(btnSimpan, "Simpan", New Rectangle(24, 128, 120, 40))
+        GayaTombol(btnUbah, "Ubah", New Rectangle(154, 128, 100, 40))
+        GayaTombol(btnResetPass, "Reset Password", New Rectangle(264, 128, 160, 40))
+        GayaTombol(btnBatal, "Batal", New Rectangle(434, 128, 100, 40))
 
         With dgvUsers
             .BorderStyle = BorderStyle.None
-            .BackgroundColor = Color.White
+            .BackgroundColor = Tema.Kartu
             .EnableHeadersVisualStyles = False
             .ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None
             .ColumnHeadersHeight = 42
             .ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing
-            .ColumnHeadersDefaultCellStyle.BackColor = warnaCoklat
-            .ColumnHeadersDefaultCellStyle.ForeColor = Color.White
-            .ColumnHeadersDefaultCellStyle.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
-            .ColumnHeadersDefaultCellStyle.SelectionBackColor = warnaCoklat
+            .ColumnHeadersDefaultCellStyle.BackColor = Tema.LatarTabelHeader
+            .ColumnHeadersDefaultCellStyle.ForeColor = Tema.TeksTabelHeader
+            .ColumnHeadersDefaultCellStyle.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold)
+            .ColumnHeadersDefaultCellStyle.SelectionBackColor = Tema.LatarTabelHeader
+            .ColumnHeadersDefaultCellStyle.SelectionForeColor = Tema.TeksTabelHeader
             .ColumnHeadersDefaultCellStyle.Padding = New Padding(8, 0, 0, 0)
             .DefaultCellStyle.Font = fonIsi
-            .DefaultCellStyle.ForeColor = warnaCoklat
-            .DefaultCellStyle.BackColor = Color.White
-            .DefaultCellStyle.SelectionBackColor = ColorTranslator.FromHtml("#F6DDC8")
-            .DefaultCellStyle.SelectionForeColor = warnaCoklat
+            .DefaultCellStyle.ForeColor = Tema.TeksUtama
+            .DefaultCellStyle.BackColor = Tema.Kartu
+            .DefaultCellStyle.SelectionBackColor = Tema.CoklatHover
+            .DefaultCellStyle.SelectionForeColor = Tema.TeksUtama
             .DefaultCellStyle.Padding = New Padding(8, 0, 0, 0)
-            .AlternatingRowsDefaultCellStyle.BackColor = warnaLatar
+            .AlternatingRowsDefaultCellStyle.BackColor = Tema.Krem
             .CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal
-            .GridColor = warnaPasir
+            .GridColor = Tema.GarisTabel
             .RowTemplate.Height = 38
             .RowHeadersVisible = False
             .AllowUserToAddRows = False
@@ -92,29 +97,83 @@ Public Class UcPengaturanAkun
         UkuranTabel()
     End Sub
 
-    Private Sub GayaTombol(b As Button, utama As Boolean, teks As String, area As Rectangle)
+    ' ================= PLACEHOLDER INPUT =================
+    Private Sub PasangPlaceholder()
+        If placeholderSudahDipasang Then Return
+
+        placeholderNama = BuatLabelPlaceholder(txtNama, "Masukkan nama lengkap")
+        placeholderUsername = BuatLabelPlaceholder(txtUsername, "Masukkan username")
+        placeholderPassword = BuatLabelPlaceholder(txtPassword, "Masukkan password")
+
+        placeholderSudahDipasang = True
+    End Sub
+
+    Private Function BuatLabelPlaceholder(kotak As TextBox, teks As String) As Label
+        Dim lbl As New Label()
+        With lbl
+            .AutoSize = False
+            .Text = teks
+            .Font = kotak.Font
+            .ForeColor = warnaTeksRedup
+            .BackColor = kotak.BackColor
+            .TextAlign = ContentAlignment.MiddleLeft
+            .Location = New Point(kotak.Left + 4, kotak.Top + 2)
+            .Size = New Size(Math.Max(0, kotak.Width - 8), Math.Max(0, kotak.Height - 4))
+            .Cursor = Cursors.IBeam
+            .TabStop = False
+        End With
+
+        AddHandler kotak.TextChanged, Sub(sender, e) PerbaruiPlaceholder(kotak, lbl)
+        AddHandler kotak.EnabledChanged, Sub(sender, e) PerbaruiPlaceholder(kotak, lbl)
+        AddHandler lbl.Click, Sub(sender, e)
+                                  If kotak.Enabled Then kotak.Focus()
+                              End Sub
+
+        Me.Controls.Add(lbl)
+        PerbaruiPlaceholder(kotak, lbl)
+        lbl.BringToFront()
+        Return lbl
+    End Function
+
+    Private Sub PerbaruiPlaceholder(kotak As TextBox, lbl As Label)
+        ' Placeholder hanya terlihat ketika kolom aktif dan belum berisi teks.
+        lbl.Visible = kotak.Enabled AndAlso String.IsNullOrEmpty(kotak.Text)
+        If lbl.Visible Then lbl.BringToFront()
+    End Sub
+
+    Private Sub GayaTombol(b As Button, teks As String, area As Rectangle)
         b.Text = teks
         b.Bounds = area
         b.FlatStyle = FlatStyle.Flat
         b.FlatAppearance.BorderSize = 0
+        b.UseVisualStyleBackColor = False
         b.Font = New Font("Segoe UI", 10.0F, FontStyle.Bold)
         b.Cursor = Cursors.Hand
-        b.Tag = utama
         WarnaTombol(b)
         AddHandler b.EnabledChanged, Sub(s, e) WarnaTombol(b)
     End Sub
 
     Private Sub WarnaTombol(b As Button)
-        Dim utama As Boolean = CBool(b.Tag)
         If Not b.Enabled Then
             b.BackColor = warnaPasir
-            b.ForeColor = ColorTranslator.FromHtml("#A89B92")
-        ElseIf utama Then
-            b.BackColor = warnaUtama
-            b.ForeColor = Color.White
+            b.ForeColor = warnaTeksRedup
+            b.FlatAppearance.MouseOverBackColor = warnaPasir
+            b.FlatAppearance.MouseDownBackColor = warnaPasir
+        ElseIf String.Equals(b.Name, "btnSimpan", StringComparison.OrdinalIgnoreCase) Then
+            b.BackColor = Tema.TombolSimpan
+            b.ForeColor = Tema.TeksTerang
+            b.FlatAppearance.MouseOverBackColor = Tema.TombolSimpanHover
+            b.FlatAppearance.MouseDownBackColor = Tema.TombolSimpanTekan
+        ElseIf String.Equals(b.Name, "btnBatal", StringComparison.OrdinalIgnoreCase) Then
+            b.BackColor = Tema.TombolBatal
+            b.ForeColor = Tema.TeksTerang
+            b.FlatAppearance.MouseOverBackColor = Tema.TombolBatalHover
+            b.FlatAppearance.MouseDownBackColor = Tema.TombolBatalTekan
         Else
-            b.BackColor = warnaPasir
-            b.ForeColor = warnaCoklat
+            b.BackColor = warnaUtama
+            b.ForeColor = Tema.TeksTerang
+            b.FlatAppearance.MouseOverBackColor = Tema.TombolHover
+            b.FlatAppearance.MouseDownBackColor = Tema.TombolTekan
         End If
     End Sub
 
@@ -133,6 +192,7 @@ Public Class UcPengaturanAkun
         If LicenseManager.UsageMode = LicenseUsageMode.Designtime Then Return
 
         TerapkanTampilan()
+        PasangPlaceholder()
 
         ' Sesuai enum('Owner','Karyawan') di tabel pengguna
         cmbRole.Items.Clear()
