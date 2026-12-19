@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="FitryHomeBakery/FitryHomeBakery.vbproj" />
+  <Project Path="FitryHomeBakery/FitryHomeBakery.vbproj">
+    <BuildType Project="Release" />
+  </Project>
 </Solution>
