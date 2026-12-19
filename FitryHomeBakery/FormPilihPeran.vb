@@ -21,7 +21,7 @@ Public Class FormPilihPeran
 
         ' Urutan kartu = urutan tampil dari atas ke bawah.
         TambahKartu("Owner", "O", "Saya Owner", "Melihat laporan dan mengelola seluruh data toko.")
-        TambahKartu("Karyawan", "K", "Saya Karyawan", "Mencatat transaksi dan melayani pesanan.")
+        TambahKartu("Kasir", "K", "Saya Kasir", "Mencatat transaksi dan melayani pesanan.")
         TambahKartu("Admin", "A", "Saya Admin", "Mengelola akun pengguna dan pengaturan sistem.")
 
         With btnLanjutkan

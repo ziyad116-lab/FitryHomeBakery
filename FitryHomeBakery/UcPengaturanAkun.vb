@@ -194,10 +194,11 @@ Public Class UcPengaturanAkun
         TerapkanTampilan()
         PasangPlaceholder()
 
-        ' Sesuai enum('Owner','Karyawan') di tabel pengguna
+        ' Sesuai enum('Owner','Kasir','Admin') di tabel pengguna
         cmbRole.Items.Clear()
         cmbRole.Items.Add("Owner")
-        cmbRole.Items.Add("Karyawan")
+        cmbRole.Items.Add("Kasir")
+        cmbRole.Items.Add("Admin")
         cmbRole.SelectedIndex = 1
 
         LoadData()

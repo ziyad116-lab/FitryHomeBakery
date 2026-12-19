@@ -192,7 +192,7 @@ Public Class FormMain
         Dim isOwner As Boolean = (role = "owner")
         Dim isAdmin As Boolean = (role = "admin")
 
-        ' Admin hanya mengelola akun; Owner & Karyawan memakai menu operasional.
+        ' Admin hanya mengelola akun; Owner & Kasir memakai menu operasional.
         Dim menuOperasional As Boolean = Not isAdmin
 
         btnBeranda.Visible = menuOperasional
@@ -212,7 +212,6 @@ Public Class FormMain
             AturPosisiMenu()
             btnPengaturanAkun.Top = btnBeranda.Top   ' rapatkan ke atas
         Else
-            ' Halaman awal Owner & Karyawan: Beranda
             TampilkanHalaman(Nothing, "Beranda", btnBeranda)
             AturPosisiMenu()
         End If

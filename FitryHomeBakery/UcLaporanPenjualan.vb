@@ -2,6 +2,7 @@
 Option Explicit On
 
 Imports System.Data
+Imports System.Windows.Forms
 Imports System.Globalization
 Imports System.Linq
 Imports MySqlConnector
@@ -75,15 +76,83 @@ Public Class UcLaporanPenjualan
     ' LOAD DAN INISIALISASI FILTER
     ' ============================================================
 
+    Private menataFilter As Boolean
+
+    Private Sub TataFilterRingkas(sender As Object, e As EventArgs)
+        If menataFilter OrElse Me.IsDisposed OrElse Me.Disposing Then Return
+        Dim lebar As Integer = pnlFilter.ClientSize.Width
+        If lebar <= 0 Then Return
+
+        menataFilter = True
+        Me.SuspendLayout()
+        pnlFilter.SuspendLayout()
+        Try
+            Dim labelFilter As Label() = {lblPeriode, lblDari, lblSampai, lblDasar,
+                                          lblProduk, lblJenis, lblStatus}
+            Dim isian As Control() = {cmbPeriode, dtpDari, dtpSampai, cmbDasar,
+                                      cmbProduk, cmbJenis, cmbStatus}
+            Dim unit As Integer = Math.Max(1, lblPeriode.PreferredSize.Height)
+            Dim tepi As Integer = unit
+            Dim sela As Integer = Math.Max(6, unit \ 2)
+            Dim jarak As Integer = Math.Max(2, unit \ 8)
+            Dim tinggiLabel As Integer = 0
+            Dim tinggiInput As Integer = 0
+            Dim minimum As Integer = TextRenderer.MeasureText("Mingguan", cmbPeriode.Font).Width + 2 * unit
+            minimum = Math.Max(minimum, TextRenderer.MeasureText("Tanggal Ambil", cmbDasar.Font).Width + 2 * unit)
+            minimum = Math.Max(minimum, TextRenderer.MeasureText("Siap Diambil", cmbStatus.Font).Width + 2 * unit)
+            minimum = Math.Max(minimum, TextRenderer.MeasureText("Semua Jenis", cmbJenis.Font).Width + 2 * unit)
+            minimum = Math.Max(minimum, TextRenderer.MeasureText("Semua Produk", cmbProduk.Font).Width + 2 * unit)
+            minimum = Math.Max(minimum, TextRenderer.MeasureText("00/00/0000", dtpDari.Font).Width + 3 * unit)
+            For i As Integer = 0 To isian.Length - 1
+                tinggiLabel = Math.Max(tinggiLabel, labelFilter(i).PreferredSize.Height)
+                tinggiInput = Math.Max(tinggiInput, isian(i).Height)
+                minimum = Math.Max(minimum, labelFilter(i).PreferredSize.Width + sela)
+            Next
+            Dim ruang As Integer = Math.Max(1, lebar - 2 * tepi)
+            Dim kolom As Integer = Math.Max(1, Math.Min(4, (ruang + sela) \ (minimum + sela)))
+            Dim langkah As Integer = (ruang + sela) \ kolom
+            Dim tinggiBaris As Integer = tinggiLabel + jarak + tinggiInput + sela
+            For i As Integer = 0 To isian.Length - 1
+                Dim x As Integer = tepi + (i Mod kolom) * langkah
+                Dim y As Integer = sela + (i \ kolom) * tinggiBaris
+                Dim w As Integer = Math.Max(1, langkah - sela)
+                labelFilter(i).Location = New System.Drawing.Point(x, y)
+                isian(i).SetBounds(x, y + tinggiLabel + jarak, w, isian(i).Height)
+            Next
+            Dim posisi As Integer = isian.Length
+            Dim kiri As Integer = tepi + (posisi Mod kolom) * langkah
+            Dim atas As Integer = sela + (posisi \ kolom) * tinggiBaris
+            Dim sisa As Integer = Math.Max(1, lebar - tepi - kiri)
+            Dim tinggiCek As Integer = Math.Max(tinggiInput,
+                TextRenderer.MeasureText(chkSertakanBatal.Text, chkSertakanBatal.Font,
+                    New System.Drawing.Size(Math.Max(1, sisa - 2 * unit), Integer.MaxValue),
+                    TextFormatFlags.WordBreak).Height + jarak * 2)
+            If posisi Mod kolom <> 0 Then
+                atas += Math.Max(0, tinggiBaris - sela - tinggiCek)
+            End If
+            chkSertakanBatal.SetBounds(kiri, atas, sisa, tinggiCek)
+            pnlFilter.Height = atas + tinggiCek + sela
+            pnlReportHost.Padding = New Padding(tepi, sela, tepi, sela)
+            cmbProduk.DropDownWidth = Math.Max(cmbProduk.Width, minimum * 2)
+        Finally
+            pnlFilter.ResumeLayout(True)
+            Me.ResumeLayout(True)
+            menataFilter = False
+        End Try
+    End Sub
+
     Private Sub UcLaporanPenjualan_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         If Me.DesignMode Then Return
+
+        RemoveHandler pnlFilter.SizeChanged, AddressOf TataFilterRingkas
+        AddHandler pnlFilter.SizeChanged, AddressOf TataFilterRingkas
+        TataFilterRingkas(Me, EventArgs.Empty)
 
         sedangMuat = True
 
         cmbPeriode.Items.Clear()
         cmbPeriode.Items.AddRange(New Object() {
-            "Hari Ini", "Minggu Ini", "Bulan Ini", "Bulan Lalu",
-            "3 Bulan Terakhir", "Tahun Ini", "Kustom"
+            "Harian", "Mingguan", "Bulanan", "Tahunan", "Kustom"
         })
 
         cmbDasar.Items.Clear()
@@ -98,7 +167,7 @@ Public Class UcLaporanPenjualan
             "Siap Diambil", "Selesai", "Dibatalkan"
         })
 
-        cmbPeriode.SelectedIndex = 2
+        cmbPeriode.SelectedItem = "Bulanan"
         cmbDasar.SelectedIndex = 0
         cmbJenis.SelectedIndex = 0
         cmbStatus.SelectedIndex = 0
@@ -183,42 +252,66 @@ Public Class UcLaporanPenjualan
         Dim sampai As Date = hariIni
 
         Select Case cmbPeriode.Text
-            Case "Hari Ini"
-                ' Gunakan tanggal hari ini.
 
-            Case "Minggu Ini"
-                ' Minggu dimulai pada hari Senin.
+            Case "Harian"
+                ' Mengambil transaksi hari ini.
+                dari = hariIni
+                sampai = hariIni
+
+            Case "Mingguan"
+                ' Senin pada minggu berjalan sampai hari ini.
                 dari = hariIni.AddDays(-((CInt(hariIni.DayOfWeek) + 6) Mod 7))
-                sampai = dari.AddDays(6)
+                sampai = hariIni
 
-            Case "Bulan Ini"
+            Case "Bulanan"
+                ' Tanggal pertama pada bulan berjalan sampai hari ini.
                 dari = New Date(hariIni.Year, hariIni.Month, 1)
-                sampai = dari.AddMonths(1).AddDays(-1)
+                sampai = hariIni
 
-            Case "Bulan Lalu"
-                dari = New Date(hariIni.Year, hariIni.Month, 1).AddMonths(-1)
-                sampai = dari.AddMonths(1).AddDays(-1)
-
-            Case "3 Bulan Terakhir"
-                dari = New Date(hariIni.Year, hariIni.Month, 1).AddMonths(-2)
-                sampai = New Date(hariIni.Year, hariIni.Month, 1).AddMonths(1).AddDays(-1)
-
-            Case "Tahun Ini"
+            Case "Tahunan"
+                ' Tanggal 1 Januari pada tahun berjalan sampai hari ini.
                 dari = New Date(hariIni.Year, 1, 1)
-                sampai = New Date(hariIni.Year, 12, 31)
+                sampai = hariIni
+
+            Case "Kustom"
+                ' Tanggal ditentukan secara manual oleh pengguna.
+                Return
 
             Case Else
                 Return
+
         End Select
 
         sedangAturTanggal = True
+
         Try
             dtpDari.Value = dari
             dtpSampai.Value = sampai
         Finally
             sedangAturTanggal = False
         End Try
+
     End Sub
+
+    ' Tampilkan rentang aktual pada field Ringkasan.Periode di Crystal Reports.
+    Private Function FormatRentangTanggal(dari As Date, sampai As Date) As String
+        If dari.Date = sampai.Date Then
+            Return dari.ToString("d MMMM yyyy", budayaId)
+        End If
+
+        If dari.Year = sampai.Year AndAlso dari.Month = sampai.Month Then
+            Return dari.ToString("%d", budayaId) & "–" &
+                   sampai.ToString("d MMMM yyyy", budayaId)
+        End If
+
+        If dari.Year = sampai.Year Then
+            Return dari.ToString("d MMMM", budayaId) & " – " &
+                   sampai.ToString("d MMMM yyyy", budayaId)
+        End If
+
+        Return dari.ToString("d MMMM yyyy", budayaId) & " – " &
+               sampai.ToString("d MMMM yyyy", budayaId)
+    End Function
 
     Private Sub cmbPeriode_SelectedIndexChanged(
         sender As Object, e As EventArgs
@@ -238,9 +331,7 @@ Public Class UcLaporanPenjualan
 
         sedangAturTanggal = True
         Try
-            If cmbPeriode.Items.Count > 0 Then
-                cmbPeriode.SelectedIndex = cmbPeriode.Items.Count - 1
-            End If
+            cmbPeriode.SelectedItem = "Kustom"
         Finally
             sedangAturTanggal = False
         End Try
@@ -602,7 +693,8 @@ Public Class UcLaporanPenjualan
         ringkasan("TanggalDari") = dtpDari.Value.Date
         ringkasan("TanggalSampai") = dtpSampai.Value.Date
         ringkasan("Berdasarkan") = cmbDasar.Text
-        ringkasan("Periode") = cmbPeriode.Text
+        ringkasan("Periode") = FormatRentangTanggal(
+            dtpDari.Value.Date, dtpSampai.Value.Date)
         ringkasan("FilterProduk") = If(cmbProduk.SelectedItem Is Nothing, "Semua Produk", cmbProduk.Text)
         ringkasan("FilterJenis") = cmbJenis.Text
         ringkasan("FilterStatus") = cmbStatus.Text

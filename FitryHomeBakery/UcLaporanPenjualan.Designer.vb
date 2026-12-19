@@ -51,6 +51,7 @@ Partial Class UcLaporanPenjualan
         Me.pnlHeader.Name = "pnlHeader"
         Me.pnlHeader.Size = New System.Drawing.Size(1098, 48)
         Me.pnlHeader.TabIndex = 0
+        Me.pnlHeader.Visible = False
         '
         'lblDeskripsiHalaman
         '
@@ -189,7 +190,7 @@ Partial Class UcLaporanPenjualan
         Me.cmbProduk.Location = New System.Drawing.Point(804, 44)
         Me.cmbProduk.Name = "cmbProduk"
         Me.cmbProduk.Size = New System.Drawing.Size(270, 36)
-        Me.cmbProduk.Anchor = CType(((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        Me.cmbProduk.Anchor = System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left
         Me.cmbProduk.TabIndex = 9
         '
         'lblJenis
@@ -236,7 +237,7 @@ Partial Class UcLaporanPenjualan
         '
         'chkSertakanBatal
         '
-        Me.chkSertakanBatal.AutoSize = True
+        Me.chkSertakanBatal.AutoSize = False
         Me.chkSertakanBatal.BackColor = Tema.Kartu
         Me.chkSertakanBatal.Font = New System.Drawing.Font("Segoe UI", 9.5!)
         Me.chkSertakanBatal.ForeColor = Tema.TeksUtama
