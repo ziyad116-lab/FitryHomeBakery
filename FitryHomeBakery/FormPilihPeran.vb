@@ -22,7 +22,7 @@ Public Class FormPilihPeran
         ' Urutan kartu = urutan tampil dari atas ke bawah.
         TambahKartu("Owner", "O", "Saya Owner", "Melihat laporan dan mengelola seluruh data toko.")
         TambahKartu("Kasir", "K", "Saya Kasir", "Mencatat transaksi dan melayani pesanan.")
-        TambahKartu("Admin", "A", "Saya Admin", "Mengelola akun pengguna dan pengaturan sistem.")
+        TambahKartu("Admin", "A", "Saya Admin", "Mengelola akun pengguna aplikasi")
 
         With btnLanjutkan
             .FlatStyle = FlatStyle.Flat
