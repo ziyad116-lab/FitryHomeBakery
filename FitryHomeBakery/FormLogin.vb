@@ -4,6 +4,20 @@ Imports System.Runtime.InteropServices
 
 Public Class FormLogin
 
+    ' Peran dipilih lebih dulu di FormPilihPeran, lalu diteruskan ke sini.
+    Private _peran As String = ""
+    Private _kembali As Boolean = False   ' True = pindah ke FormPilihPeran (jangan keluar aplikasi)
+    Private _selesai As Boolean = False   ' True = login berhasil, FormMain sudah dibuka
+
+    Public Sub New()
+        InitializeComponent()
+    End Sub
+
+    Public Sub New(peran As String)
+        Me.New()
+        _peran = peran
+    End Sub
+
     Private Const EM_SETMARGINS As Integer = &HD3
     Private Const EC_LEFTMARGIN As Integer = &H1
 
@@ -68,6 +82,15 @@ Public Class FormLogin
             .ForeColor = Tema.TeksUtama
             .BorderStyle = BorderStyle.FixedSingle
             .Font = New Font("Segoe UI", 11.0F, FontStyle.Regular)
+        End With
+
+        ' ----- Link Ganti peran -----
+        With lnkGantiPeran
+            .Text = ChrW(&H2190) & " Ganti peran"
+            .LinkColor = Tema.CoklatSedang
+            .ActiveLinkColor = Tema.CoklatTua
+            .VisitedLinkColor = Tema.CoklatSedang
+            .Cursor = Cursors.Hand
         End With
 
         ' ----- Checkbox -----
@@ -176,7 +199,7 @@ Public Class FormLogin
         End With
 
         With lblPetunjukLogin
-            .Text = "Masuk untuk mengelola pesanan dan data toko."
+            .Text = If(String.IsNullOrEmpty(_peran), "Silakan masuk untuk melanjutkan.", "Masuk sebagai " & _peran)
             .Font = New Font("Segoe UI", 9.5F, FontStyle.Regular)
             .ForeColor = Tema.TeksRedup
             .BackColor = Color.Transparent
@@ -205,8 +228,8 @@ Public Class FormLogin
 
         Dim lebarKonten As Integer = Math.Min(280, Math.Max(220, lebarPanel - 60))
         Dim kiri As Integer = (lebarPanel - lebarKonten) \ 2
-        Dim tinggiKonten As Integer = 365
-        Dim atas As Integer = Math.Max(24, (tinggiPanel - tinggiKonten) \ 2)
+        Dim tinggiKonten As Integer = 380
+        Dim atas As Integer = Math.Max(12, (tinggiPanel - tinggiKonten) \ 2)
 
         Label4.AutoSize = True
         Label4.Left = (lebarPanel - Label4.Width) \ 2
@@ -241,6 +264,9 @@ Public Class FormLogin
         btnLogin.Top = atas + 292
         btnLogin.Width = lebarKonten
         btnLogin.Height = 48
+
+        lnkGantiPeran.Left = (lebarPanel - lnkGantiPeran.Width) \ 2
+        lnkGantiPeran.Top = btnLogin.Top + btnLogin.Height + 12
 
     End Sub
 
@@ -298,12 +324,34 @@ Public Class FormLogin
 
             If AuthHelper.CekLogin(usernameInput, passwordInput, pesanError) Then
 
+                ' Peran yang dipilih di layar sebelumnya harus sama dengan peran akun.
+                If Not String.Equals(UserSession.CurrentRole, _peran,
+                                     StringComparison.OrdinalIgnoreCase) Then
+
+                    UserSession.CurrentUserId = 0
+                    UserSession.CurrentNama = ""
+                    UserSession.CurrentRole = ""
+
+                    MessageBox.Show(
+                        "Peran yang dipilih tidak sesuai dengan akun Anda.",
+                        "Login Gagal",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    )
+
+                    txtPassword.Clear()
+                    txtPassword.Focus()
+                    Exit Try
+                End If
+
                 txtUsername.Clear()
                 txtPassword.Clear()
 
                 Dim mainForm As New FormMain()
+                _selesai = True
                 mainForm.Show()
-                Me.Hide()
+                ' Tutup form login setelah handler ini selesai.
+                Me.BeginInvoke(New Action(AddressOf Me.Close))
 
             Else
 
@@ -334,6 +382,27 @@ Public Class FormLogin
 
     End Sub
 
+    Private Sub lnkGantiPeran_LinkClicked(
+        sender As Object,
+        e As LinkLabelLinkClickedEventArgs
+    ) Handles lnkGantiPeran.LinkClicked
+
+        KembaliKePilihPeran()
+
+    End Sub
+
+    ' Jika form ini dibuka tanpa peran (mis. kode lama "FormLogin.Show()"),
+    ' arahkan otomatis ke layar pilih peran.
+    Private Sub FormLogin_Shown(sender As Object, e As EventArgs) Handles Me.Shown
+        If String.IsNullOrEmpty(_peran) Then KembaliKePilihPeran()
+    End Sub
+
+    Private Sub KembaliKePilihPeran()
+        _kembali = True
+        FormPilihPeran.TampilUlang()
+        Me.Close()
+    End Sub
+
     Private Sub AturStatusLoading(isLoading As Boolean)
         btnLogin.Enabled = Not isLoading
         btnLogin.Text = If(isLoading, "MEMPROSES...", "MASUK")
@@ -344,6 +413,8 @@ Public Class FormLogin
         e As FormClosedEventArgs
     ) Handles Me.FormClosed
 
+        ' Keluar aplikasi hanya jika form login ditutup lewat tombol X.
+        If _kembali OrElse _selesai Then Return
         Application.Exit()
 
     End Sub

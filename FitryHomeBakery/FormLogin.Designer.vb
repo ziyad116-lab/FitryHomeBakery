@@ -29,6 +29,7 @@ Partial Class FormLogin
         Me.picLogo = New System.Windows.Forms.PictureBox()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.pnlForm = New System.Windows.Forms.Panel()
+        Me.lnkGantiPeran = New System.Windows.Forms.LinkLabel()
         Me.lblPetunjukLogin = New System.Windows.Forms.Label()
         Me.lblPassword = New System.Windows.Forms.Label()
         Me.lblUsername = New System.Windows.Forms.Label()
@@ -45,9 +46,10 @@ Partial Class FormLogin
         Me.txtUsername.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.txtUsername.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.txtUsername.HideSelection = False
-        Me.txtUsername.Location = New System.Drawing.Point(169, 233)
+        Me.txtUsername.Location = New System.Drawing.Point(113, 186)
+        Me.txtUsername.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.txtUsername.Name = "txtUsername"
-        Me.txtUsername.Size = New System.Drawing.Size(280, 30)
+        Me.txtUsername.Size = New System.Drawing.Size(187, 27)
         Me.txtUsername.TabIndex = 0
         '
         'txtPassword
@@ -55,9 +57,10 @@ Partial Class FormLogin
         Me.txtPassword.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.txtPassword.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtPassword.Location = New System.Drawing.Point(169, 311)
+        Me.txtPassword.Location = New System.Drawing.Point(113, 237)
+        Me.txtPassword.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.txtPassword.Name = "txtPassword"
-        Me.txtPassword.Size = New System.Drawing.Size(280, 30)
+        Me.txtPassword.Size = New System.Drawing.Size(187, 27)
         Me.txtPassword.TabIndex = 1
         Me.txtPassword.UseSystemPasswordChar = True
         '
@@ -70,9 +73,10 @@ Partial Class FormLogin
         Me.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnLogin.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnLogin.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
-        Me.btnLogin.Location = New System.Drawing.Point(169, 409)
+        Me.btnLogin.Location = New System.Drawing.Point(113, 301)
+        Me.btnLogin.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.btnLogin.Name = "btnLogin"
-        Me.btnLogin.Size = New System.Drawing.Size(280, 48)
+        Me.btnLogin.Size = New System.Drawing.Size(187, 31)
         Me.btnLogin.TabIndex = 3
         Me.btnLogin.Text = "MASUK"
         Me.btnLogin.UseVisualStyleBackColor = False
@@ -84,16 +88,18 @@ Partial Class FormLogin
         Me.pnlBranding.Controls.Add(Me.Label1)
         Me.pnlBranding.Dock = System.Windows.Forms.DockStyle.Left
         Me.pnlBranding.Location = New System.Drawing.Point(0, 0)
+        Me.pnlBranding.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.pnlBranding.Name = "pnlBranding"
-        Me.pnlBranding.Size = New System.Drawing.Size(411, 600)
+        Me.pnlBranding.Size = New System.Drawing.Size(274, 461)
         Me.pnlBranding.TabIndex = 4
         '
         'picLogo
         '
         Me.picLogo.BackColor = System.Drawing.Color.Transparent
-        Me.picLogo.Location = New System.Drawing.Point(78, 159)
+        Me.picLogo.Location = New System.Drawing.Point(52, 103)
+        Me.picLogo.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.picLogo.Name = "picLogo"
-        Me.picLogo.Size = New System.Drawing.Size(250, 250)
+        Me.picLogo.Size = New System.Drawing.Size(167, 162)
         Me.picLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
         Me.picLogo.TabIndex = 6
         Me.picLogo.TabStop = False
@@ -104,9 +110,10 @@ Partial Class FormLogin
         Me.Label1.BackColor = System.Drawing.Color.Transparent
         Me.Label1.Font = New System.Drawing.Font("Segoe UI", 19.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
-        Me.Label1.Location = New System.Drawing.Point(20, 265)
+        Me.Label1.Location = New System.Drawing.Point(13, 207)
+        Me.Label1.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(371, 42)
+        Me.Label1.Size = New System.Drawing.Size(247, 27)
         Me.Label1.TabIndex = 0
         Me.Label1.Text = "FITRY HOMEBAKERY"
         Me.Label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
@@ -115,6 +122,7 @@ Partial Class FormLogin
         'pnlForm
         '
         Me.pnlForm.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
+        Me.pnlForm.Controls.Add(Me.lnkGantiPeran)
         Me.pnlForm.Controls.Add(Me.lblPetunjukLogin)
         Me.pnlForm.Controls.Add(Me.lblPassword)
         Me.pnlForm.Controls.Add(Me.lblUsername)
@@ -124,10 +132,26 @@ Partial Class FormLogin
         Me.pnlForm.Controls.Add(Me.btnLogin)
         Me.pnlForm.Controls.Add(Me.txtUsername)
         Me.pnlForm.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.pnlForm.Location = New System.Drawing.Point(411, 0)
+        Me.pnlForm.Location = New System.Drawing.Point(274, 0)
+        Me.pnlForm.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.pnlForm.Name = "pnlForm"
-        Me.pnlForm.Size = New System.Drawing.Size(618, 600)
+        Me.pnlForm.Size = New System.Drawing.Size(412, 461)
         Me.pnlForm.TabIndex = 5
+        '
+        'lnkGantiPeran
+        '
+        Me.lnkGantiPeran.Anchor = System.Windows.Forms.AnchorStyles.None
+        Me.lnkGantiPeran.AutoSize = True
+        Me.lnkGantiPeran.BackColor = System.Drawing.Color.Transparent
+        Me.lnkGantiPeran.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lnkGantiPeran.LinkBehavior = System.Windows.Forms.LinkBehavior.HoverUnderline
+        Me.lnkGantiPeran.Location = New System.Drawing.Point(167, 344)
+        Me.lnkGantiPeran.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
+        Me.lnkGantiPeran.Name = "lnkGantiPeran"
+        Me.lnkGantiPeran.Size = New System.Drawing.Size(76, 17)
+        Me.lnkGantiPeran.TabIndex = 4
+        Me.lnkGantiPeran.TabStop = True
+        Me.lnkGantiPeran.Text = "Ganti peran"
         '
         'lblPetunjukLogin
         '
@@ -135,9 +159,10 @@ Partial Class FormLogin
         Me.lblPetunjukLogin.BackColor = System.Drawing.Color.Transparent
         Me.lblPetunjukLogin.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblPetunjukLogin.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
-        Me.lblPetunjukLogin.Location = New System.Drawing.Point(169, 159)
+        Me.lblPetunjukLogin.Location = New System.Drawing.Point(113, 149)
+        Me.lblPetunjukLogin.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblPetunjukLogin.Name = "lblPetunjukLogin"
-        Me.lblPetunjukLogin.Size = New System.Drawing.Size(280, 26)
+        Me.lblPetunjukLogin.Size = New System.Drawing.Size(187, 17)
         Me.lblPetunjukLogin.TabIndex = 6
         Me.lblPetunjukLogin.Text = "Masuk untuk mengelola pesanan dan data toko."
         Me.lblPetunjukLogin.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
@@ -149,9 +174,10 @@ Partial Class FormLogin
         Me.lblPassword.BackColor = System.Drawing.Color.Transparent
         Me.lblPassword.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblPassword.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
-        Me.lblPassword.Location = New System.Drawing.Point(169, 286)
+        Me.lblPassword.Location = New System.Drawing.Point(113, 221)
+        Me.lblPassword.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblPassword.Name = "lblPassword"
-        Me.lblPassword.Size = New System.Drawing.Size(101, 28)
+        Me.lblPassword.Size = New System.Drawing.Size(73, 19)
         Me.lblPassword.TabIndex = 5
         Me.lblPassword.Text = "Password"
         '
@@ -162,9 +188,10 @@ Partial Class FormLogin
         Me.lblUsername.BackColor = System.Drawing.Color.Transparent
         Me.lblUsername.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblUsername.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
-        Me.lblUsername.Location = New System.Drawing.Point(169, 208)
+        Me.lblUsername.Location = New System.Drawing.Point(113, 170)
+        Me.lblUsername.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblUsername.Name = "lblUsername"
-        Me.lblUsername.Size = New System.Drawing.Size(106, 28)
+        Me.lblUsername.Size = New System.Drawing.Size(76, 19)
         Me.lblUsername.TabIndex = 4
         Me.lblUsername.Text = "Username"
         '
@@ -175,9 +202,10 @@ Partial Class FormLogin
         Me.chkShowPass.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
         Me.chkShowPass.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.chkShowPass.ForeColor = System.Drawing.Color.FromArgb(CType(CType(122, Byte), Integer), CType(CType(104, Byte), Integer), CType(CType(92, Byte), Integer))
-        Me.chkShowPass.Location = New System.Drawing.Point(169, 362)
+        Me.chkShowPass.Location = New System.Drawing.Point(113, 270)
+        Me.chkShowPass.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.chkShowPass.Name = "chkShowPass"
-        Me.chkShowPass.Size = New System.Drawing.Size(208, 29)
+        Me.chkShowPass.Size = New System.Drawing.Size(146, 21)
         Me.chkShowPass.TabIndex = 2
         Me.chkShowPass.Text = "Tampilkan password"
         Me.chkShowPass.UseVisualStyleBackColor = False
@@ -189,21 +217,23 @@ Partial Class FormLogin
         Me.Label4.BackColor = System.Drawing.Color.Transparent
         Me.Label4.Font = New System.Drawing.Font("Segoe UI", 20.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
-        Me.Label4.Location = New System.Drawing.Point(191, 117)
+        Me.Label4.Location = New System.Drawing.Point(127, 111)
+        Me.Label4.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(325, 54)
+        Me.Label4.Size = New System.Drawing.Size(222, 37)
         Me.Label4.TabIndex = 1
         Me.Label4.Text = "Selamat Datang"
         '
         'FormLogin
         '
         Me.AcceptButton = Me.btnLogin
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
-        Me.ClientSize = New System.Drawing.Size(1029, 600)
+        Me.ClientSize = New System.Drawing.Size(686, 461)
         Me.Controls.Add(Me.pnlForm)
         Me.Controls.Add(Me.pnlBranding)
+        Me.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Name = "FormLogin"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Fitry Homebakery - Login"
@@ -227,4 +257,5 @@ Partial Class FormLogin
     Friend WithEvents lblUsername As Label
     Friend WithEvents lblPassword As Label
     Friend WithEvents lblPetunjukLogin As Label
+    Friend WithEvents lnkGantiPeran As LinkLabel
 End Class
