@@ -34,6 +34,7 @@ Partial Class FormLogin
         Me.lblUsername = New System.Windows.Forms.Label()
         Me.chkShowPass = New System.Windows.Forms.CheckBox()
         Me.Label4 = New System.Windows.Forms.Label()
+        Me.lnkGantiPeran = New System.Windows.Forms.LinkLabel()
         Me.pnlBranding.SuspendLayout()
         CType(Me.picLogo, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.pnlForm.SuspendLayout()
@@ -115,6 +116,7 @@ Partial Class FormLogin
         'pnlForm
         '
         Me.pnlForm.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
+        Me.pnlForm.Controls.Add(Me.lnkGantiPeran)
         Me.pnlForm.Controls.Add(Me.lblPetunjukLogin)
         Me.pnlForm.Controls.Add(Me.lblPassword)
         Me.pnlForm.Controls.Add(Me.lblUsername)
@@ -195,6 +197,20 @@ Partial Class FormLogin
         Me.Label4.TabIndex = 1
         Me.Label4.Text = "Selamat Datang"
         '
+        'lnkGantiPeran
+        '
+        Me.lnkGantiPeran.Anchor = System.Windows.Forms.AnchorStyles.None
+        Me.lnkGantiPeran.AutoSize = True
+        Me.lnkGantiPeran.BackColor = System.Drawing.Color.Transparent
+        Me.lnkGantiPeran.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lnkGantiPeran.LinkBehavior = System.Windows.Forms.LinkBehavior.HoverUnderline
+        Me.lnkGantiPeran.Location = New System.Drawing.Point(250, 475)
+        Me.lnkGantiPeran.Name = "lnkGantiPeran"
+        Me.lnkGantiPeran.Size = New System.Drawing.Size(120, 25)
+        Me.lnkGantiPeran.TabIndex = 4
+        Me.lnkGantiPeran.TabStop = True
+        Me.lnkGantiPeran.Text = "Ganti peran"
+        '
         'FormLogin
         '
         Me.AcceptButton = Me.btnLogin
@@ -227,4 +243,5 @@ Partial Class FormLogin
     Friend WithEvents lblUsername As Label
     Friend WithEvents lblPassword As Label
     Friend WithEvents lblPetunjukLogin As Label
+    Friend WithEvents lnkGantiPeran As LinkLabel
 End Class

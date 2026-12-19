@@ -188,22 +188,34 @@ Public Class FormMain
         RapikanBeranda(Nothing, EventArgs.Empty)
 
         ' === PENGATURAN HAK AKSES ROLE ===
-        Dim isOwner As Boolean = (UserSession.CurrentRole.Trim().ToLower() = "owner")
+        Dim role As String = UserSession.CurrentRole.Trim().ToLower()
+        Dim isOwner As Boolean = (role = "owner")
+        Dim isAdmin As Boolean = (role = "admin")
 
-        ' Menu yang tampil untuk SEMUA (Owner & Karyawan)
-        btnBeranda.Visible = True
-        btnMenuPesanan.Visible = True
-        btnPembayaran.Visible = True
+        ' Admin hanya mengelola akun; Owner & Karyawan memakai menu operasional.
+        Dim menuOperasional As Boolean = Not isAdmin
 
-        ' Menu yang HANYA tampil untuk Owner
+        btnBeranda.Visible = menuOperasional
+        btnMenuPesanan.Visible = menuOperasional
+        btnPembayaran.Visible = menuOperasional
+
+        ' Hanya Owner
         btnDataProduk.Visible = isOwner
         btnLaporan.Visible = isOwner
-        btnPengaturanAkun.Visible = isOwner
 
-        ' Halaman awal selalu Beranda
+        ' Hanya Admin (tambahkan "OrElse isOwner" bila Owner juga boleh)
+        btnPengaturanAkun.Visible = isAdmin
 
-        TampilkanHalaman(Nothing, "Beranda", btnBeranda)
-        AturPosisiMenu()
+        If isAdmin Then
+            ' Admin langsung masuk ke Pengaturan Akun (Beranda tidak dimuat).
+            TampilkanHalaman(New UcPengaturanAkun(), "Pengaturan Akun", btnPengaturanAkun)
+            AturPosisiMenu()
+            btnPengaturanAkun.Top = btnBeranda.Top   ' rapatkan ke atas
+        Else
+            ' Halaman awal Owner & Karyawan: Beranda
+            TampilkanHalaman(Nothing, "Beranda", btnBeranda)
+            AturPosisiMenu()
+        End If
     End Sub
 
     Private Sub RapikanBeranda(sender As Object, e As EventArgs)
@@ -479,8 +491,8 @@ Public Class FormMain
         UserSession.CurrentNama = ""
         UserSession.CurrentRole = ""
 
-        ' 2. Tampilkan FormLogin yang sebelumnya di-Hide
-        FormLogin.Show()
+        ' 2. Kembali ke layar pilih peran
+        FormPilihPeran.TampilUlang()
 
         ' 3. Hancurkan FormMain tanpa memicu FormClosed (Application.Exit)
         Me.Dispose()
