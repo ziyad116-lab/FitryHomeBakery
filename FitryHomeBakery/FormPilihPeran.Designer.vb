@@ -41,16 +41,18 @@ Partial Class FormPilihPeran
         Me.pnlBranding.Controls.Add(Me.lblBrand)
         Me.pnlBranding.Dock = System.Windows.Forms.DockStyle.Left
         Me.pnlBranding.Location = New System.Drawing.Point(0, 0)
+        Me.pnlBranding.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.pnlBranding.Name = "pnlBranding"
-        Me.pnlBranding.Size = New System.Drawing.Size(411, 600)
+        Me.pnlBranding.Size = New System.Drawing.Size(274, 461)
         Me.pnlBranding.TabIndex = 4
         '
         'picLogo
         '
         Me.picLogo.BackColor = System.Drawing.Color.Transparent
-        Me.picLogo.Location = New System.Drawing.Point(78, 159)
+        Me.picLogo.Location = New System.Drawing.Point(52, 103)
+        Me.picLogo.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.picLogo.Name = "picLogo"
-        Me.picLogo.Size = New System.Drawing.Size(250, 250)
+        Me.picLogo.Size = New System.Drawing.Size(167, 162)
         Me.picLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
         Me.picLogo.TabIndex = 6
         Me.picLogo.TabStop = False
@@ -61,9 +63,10 @@ Partial Class FormPilihPeran
         Me.lblBrand.BackColor = System.Drawing.Color.Transparent
         Me.lblBrand.Font = New System.Drawing.Font("Segoe UI", 19.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblBrand.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
-        Me.lblBrand.Location = New System.Drawing.Point(20, 265)
+        Me.lblBrand.Location = New System.Drawing.Point(13, 207)
+        Me.lblBrand.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblBrand.Name = "lblBrand"
-        Me.lblBrand.Size = New System.Drawing.Size(371, 42)
+        Me.lblBrand.Size = New System.Drawing.Size(247, 27)
         Me.lblBrand.TabIndex = 0
         Me.lblBrand.Text = "FITRY HOMEBAKERY"
         Me.lblBrand.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
@@ -76,9 +79,10 @@ Partial Class FormPilihPeran
         Me.pnlForm.Controls.Add(Me.lblJudul)
         Me.pnlForm.Controls.Add(Me.btnLanjutkan)
         Me.pnlForm.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.pnlForm.Location = New System.Drawing.Point(411, 0)
+        Me.pnlForm.Location = New System.Drawing.Point(274, 0)
+        Me.pnlForm.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.pnlForm.Name = "pnlForm"
-        Me.pnlForm.Size = New System.Drawing.Size(618, 600)
+        Me.pnlForm.Size = New System.Drawing.Size(412, 461)
         Me.pnlForm.TabIndex = 5
         '
         'lblPetunjuk
@@ -87,9 +91,10 @@ Partial Class FormPilihPeran
         Me.lblPetunjuk.BackColor = System.Drawing.Color.Transparent
         Me.lblPetunjuk.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblPetunjuk.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
-        Me.lblPetunjuk.Location = New System.Drawing.Point(129, 100)
+        Me.lblPetunjuk.Location = New System.Drawing.Point(86, 100)
+        Me.lblPetunjuk.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblPetunjuk.Name = "lblPetunjuk"
-        Me.lblPetunjuk.Size = New System.Drawing.Size(360, 26)
+        Me.lblPetunjuk.Size = New System.Drawing.Size(240, 17)
         Me.lblPetunjuk.TabIndex = 1
         Me.lblPetunjuk.Text = "Pilih peran Anda untuk melanjutkan."
         Me.lblPetunjuk.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
@@ -101,9 +106,10 @@ Partial Class FormPilihPeran
         Me.lblJudul.BackColor = System.Drawing.Color.Transparent
         Me.lblJudul.Font = New System.Drawing.Font("Segoe UI", 20.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblJudul.ForeColor = System.Drawing.Color.FromArgb(CType(CType(81, Byte), Integer), CType(CType(70, Byte), Integer), CType(CType(62, Byte), Integer))
-        Me.lblJudul.Location = New System.Drawing.Point(147, 50)
+        Me.lblJudul.Location = New System.Drawing.Point(98, 67)
+        Me.lblJudul.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblJudul.Name = "lblJudul"
-        Me.lblJudul.Size = New System.Drawing.Size(325, 54)
+        Me.lblJudul.Size = New System.Drawing.Size(222, 37)
         Me.lblJudul.TabIndex = 0
         Me.lblJudul.Text = "Selamat Datang"
         '
@@ -114,9 +120,10 @@ Partial Class FormPilihPeran
         Me.btnLanjutkan.FlatAppearance.BorderSize = 0
         Me.btnLanjutkan.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnLanjutkan.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnLanjutkan.Location = New System.Drawing.Point(129, 450)
+        Me.btnLanjutkan.Location = New System.Drawing.Point(86, 327)
+        Me.btnLanjutkan.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.btnLanjutkan.Name = "btnLanjutkan"
-        Me.btnLanjutkan.Size = New System.Drawing.Size(360, 46)
+        Me.btnLanjutkan.Size = New System.Drawing.Size(240, 30)
         Me.btnLanjutkan.TabIndex = 2
         Me.btnLanjutkan.Text = "LANJUTKAN"
         Me.btnLanjutkan.UseVisualStyleBackColor = False
@@ -124,12 +131,13 @@ Partial Class FormPilihPeran
         'FormPilihPeran
         '
         Me.AcceptButton = Me.btnLanjutkan
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(243, Byte), Integer), CType(CType(237, Byte), Integer))
-        Me.ClientSize = New System.Drawing.Size(1029, 600)
+        Me.ClientSize = New System.Drawing.Size(686, 461)
         Me.Controls.Add(Me.pnlForm)
         Me.Controls.Add(Me.pnlBranding)
+        Me.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Name = "FormPilihPeran"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Fitry Homebakery - Pilih Peran"
