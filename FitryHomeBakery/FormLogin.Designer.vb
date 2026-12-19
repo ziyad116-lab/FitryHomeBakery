@@ -159,7 +159,7 @@ Partial Class FormLogin
         Me.lblPetunjukLogin.BackColor = System.Drawing.Color.Transparent
         Me.lblPetunjukLogin.Font = New System.Drawing.Font("Segoe UI", 9.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblPetunjukLogin.ForeColor = System.Drawing.Color.FromArgb(CType(CType(130, Byte), Integer), CType(CType(119, Byte), Integer), CType(CType(110, Byte), Integer))
-        Me.lblPetunjukLogin.Location = New System.Drawing.Point(113, 138)
+        Me.lblPetunjukLogin.Location = New System.Drawing.Point(113, 149)
         Me.lblPetunjukLogin.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblPetunjukLogin.Name = "lblPetunjukLogin"
         Me.lblPetunjukLogin.Size = New System.Drawing.Size(187, 17)
